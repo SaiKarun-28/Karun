@@ -6,6 +6,7 @@ import { GroqAdapter } from "@/server/providers/groq";
 import { ProviderError, ChatHistoryTurn, LLMRequest } from "@/server/providers/contract";
 import { retrieveChunks, buildSystemPrompt, ScoredChunk } from "@/server/retrieval/index";
 import { chatRateLimiter, rateLimit, RateLimitResult } from "@/server/ratelimit";
+import { portfolioAnswer } from "@/server/chat/portfolio-answer";
 
 export { rateLimit };
 
@@ -205,10 +206,12 @@ export async function handleChatRequest(
   } catch (err: unknown) {
     if (err instanceof ProviderError) {
       console.error(`[chat] provider failure code=${err.code}`);
+      const fallback = portfolioAnswer(parsed.message, chunks);
       return NextResponse.json({
-        answer: UNAVAILABLE_ANSWER,
-        sources: [],
+        answer: fallback?.answer ?? UNAVAILABLE_ANSWER,
+        sources: fallback?.sources ?? [],
         provider: null,
+        mode: fallback ? "portfolio" : "unavailable",
         requestId: crypto.randomUUID(),
       });
     }
