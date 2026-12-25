@@ -1,0 +1,56 @@
+{
+  "groups": [
+    {
+      "category": "Languages",
+      "items": [
+        { "name": "Python", "evidence": ["diabetes-risk-predictor-streamlit", "Research_Agent", "Tech-news-summarizer"] },
+        { "name": "SQL", "evidence": [] }
+      ]
+    },
+    {
+      "category": "Data Analysis",
+      "items": [
+        { "name": "Excel", "evidence": [] },
+        { "name": "Power BI", "evidence": ["PowerBI-TMDB-BoxOffice-Analytics"] },
+        { "name": "NumPy", "evidence": ["diabetes-risk-predictor-streamlit", "Employee-Attrition-Analysis-Python"] },
+        { "name": "pandas", "evidence": ["diabetes-risk-predictor-streamlit", "Employee-Attrition-Analysis-Python"] },
+        { "name": "Seaborn", "evidence": ["FUTURE_DS_03"] },
+        { "name": "Matplotlib", "evidence": ["FUTURE_DS_03", "Employee-Attrition-Analysis-Python"] }
+      ]
+    },
+    {
+      "category": "Machine Learning & Data Science",
+      "items": [
+        { "name": "Linear Regression", "evidence": ["engineer-salary-prediction"] },
+        { "name": "Logistic Regression", "evidence": ["diabetes-risk-predictor-streamlit"] },
+        { "name": "KNN", "evidence": [] },
+        { "name": "Decision Tree", "evidence": [] },
+        { "name": "Random Forest", "evidence": [] },
+        { "name": "CNN", "evidence": [] },
+        { "name": "RNN", "evidence": [] },
+        { "name": "Exploratory Data Analysis", "evidence": ["Employee-Attrition-Analysis-Python", "diabetes-risk-predictor-streamlit"] },
+        { "name": "Data Visualization", "evidence": ["Employee-Attrition-Analysis-Python", "PowerBI-TMDB-BoxOffice-Analytics"] },
+        { "name": "Model Evaluation", "evidence": ["diabetes-risk-predictor-streamlit", "Tech-news-summarizer"] }
+      ]
+    },
+    {
+      "category": "AI & Automation",
+      "items": [
+        { "name": "AI Agents", "evidence": ["Research_Agent"] },
+        { "name": "LangChain", "evidence": ["Research_Agent"] },
+        { "name": "NLP / Text Summarization", "evidence": ["Tech-news-summarizer"] },
+        { "name": "Retrieval-Augmented Generation", "evidence": [] },
+        { "name": "Workflow Automation", "evidence": ["SWYNEX-Smart-Task-Parser", "Message-Notification-Router"] }
+      ]
+    },
+    {
+      "category": "Tools & Platforms",
+      "items": [
+        { "name": "Git & GitHub", "evidence": [] },
+        { "name": "Jupyter Notebooks", "evidence": [] },
+        { "name": "Vercel", "evidence": [] },
+        { "name": "Hugging Face", "evidence": ["Tech-news-summarizer"] }
+      ]
+    }
+  ]
+}

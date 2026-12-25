@@ -1,0 +1,110 @@
+{
+  "overrides": [
+    { "id": "1492014829", "excluded": true },
+    { "id": "1265906081", "excluded": true },
+    { "id": "1172297565", "excluded": true },
+
+    {
+      "id": "1435406152",
+      "customTitle": "Type 2 Diabetes Risk Predictor",
+      "customDescription": "A Logistic Regression model trained on 15,000 synthetic patient records to predict the likelihood of a Type 2 diabetes diagnosis, with a Streamlit web app for interactive risk assessment and full coefficient interpretability.",
+      "category": "Machine Learning",
+      "featured": true
+    },
+    {
+      "id": "1391399065",
+      "customTitle": "AI Research Agent",
+      "customDescription": "An autonomous research assistant powered by LangChain, Groq LLMs, and dynamic tool calling. Gathers web information via DuckDuckGo, extracts context from Wikipedia, validates schemas with Pydantic, and produces formatted research reports.",
+      "category": "AI Agents",
+      "featured": true
+    },
+    {
+      "id": "1444188806",
+      "customTitle": "Tech News Summarizer",
+      "customDescription": "An AI-powered NLP tool that generates concise, fact-checked one-sentence summaries of technology news articles using a pre-trained BART model from HuggingFace, evaluated with ROUGE metrics.",
+      "category": "Generative AI",
+      "featured": true
+    },
+    {
+      "id": "1312916434",
+      "customTitle": "Employee Attrition Analysis",
+      "customDescription": "Exploratory data analysis using Python, Pandas, NumPy, and Matplotlib to uncover workforce trends and identify key attrition factors.",
+      "category": "Data Analysis"
+    },
+    {
+      "id": "1404978951",
+      "customTitle": "Engineer Salary Prediction",
+      "customDescription": "Predicting software engineer salaries using Linear Regression with Lasso-based feature selection, VIF analysis, and log-transformed targets.",
+      "category": "Machine Learning"
+    },
+    {
+      "id": "1445273342",
+      "customTitle": "SWYNEX Smart Task Parser",
+      "customDescription": "An AI-powered utility that converts natural language task descriptions into structured, categorised data for productivity applications.",
+      "category": "AI Automation"
+    },
+    {
+      "id": "1454947761",
+      "customTitle": "SWYNEX Final AI Application",
+      "customDescription": "Uses Gemini structured output to parse natural-language task descriptions into validated, structured task data.",
+      "category": "AI Automation"
+    },
+    {
+      "id": "1424766393",
+      "customTitle": "Thank Me Later",
+      "category": "AI Automation"
+    },
+    {
+      "id": "1304289614",
+      "customTitle": "Multi-Model Evidence Review System",
+      "customDescription": "Automates damage-claim evidence review by cross-referencing claim dialogue with Gemini Vision inspection of visual evidence and making supported, contradicted, or not-enough-information decisions.",
+      "category": "AI Automation"
+    },
+    {
+      "id": "1324857590",
+      "customTitle": "Power BI TMDB Box Office Analytics",
+      "category": "Data Analysis"
+    },
+    {
+      "id": "1323862773",
+      "customTitle": "Message Notification Router",
+      "category": "AI Automation"
+    },
+    {
+      "id": "1097551039",
+      "customTitle": "Superstore Sales Dashboard",
+      "customDescription": "Power BI dashboard analyzing sales performance for a global superstore chain.",
+      "category": "Data Analysis"
+    },
+    {
+      "id": "1107886510",
+      "customTitle": "Social Media Ads Campaign Dashboard",
+      "customDescription": "A social media ads campaign dashboard built as a data science and analytics internship project.",
+      "category": "Data Analysis"
+    },
+    {
+      "id": "1108466089",
+      "customTitle": "College Event Feedback Analysis",
+      "customDescription": "Analysis of student feedback from college events (Tech Fest, Cultural Night, Hackathon, Sports Day) including sentiment classification.",
+      "category": "Data Analysis"
+    },
+    {
+      "id": "1462428596",
+      "customTitle": "ResQAI",
+      "customDescription": "Web application with separate backend and frontend services.",
+      "category": "Applications"
+    },
+    {
+      "id": "1002115463",
+      "customTitle": "Road Accident Analysis",
+      "customDescription": "Jupyter notebook analysis of road accident and miles-driven datasets.",
+      "category": "Data Analysis"
+    },
+    {
+      "id": "1002105660",
+      "customTitle": "Deep Learning Notebooks",
+      "customDescription": "AICTE deep-learning notebooks covering ANN basics, emotion recognition, fruit image classification, and mask-detection CNN.",
+      "category": "Machine Learning"
+    }
+  ]
+}

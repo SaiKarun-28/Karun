@@ -1,0 +1,29 @@
+{
+  "name": "Karun",
+  "positioning": "Data Science & AI Automation",
+  "tagline": "Turning Data into Insights. Turning Ideas into Intelligent Automation.",
+  "bio": "I'm Karun, an entry-level data analytics and AI automation candidate based in the Greater Hyderabad Area.",
+  "github": {
+    "username": "SaiKarun-28",
+    "url": "https://github.com/SaiKarun-28"
+  },
+  "contact": {
+    "email": "isaikarun536@gmail.com",
+    "mobile": "+91 9346095605",
+    "linkedIn": "https://www.linkedin.com/in/karun-imiddisetty-664a54397?trk=contact-info"
+  },
+  "resume": {
+    "available": true,
+    "filePath": "/resume/Karun_Resume.pdf"
+  },
+  "focusAreas": [
+    "Data Science & Analytics",
+    "Machine Learning",
+    "Generative AI",
+    "AI Agents & Agentic Workflows",
+    "RAG Applications",
+    "API Integrations",
+    "Workflow Automation",
+    "Intelligent Application Development"
+  ]
+}

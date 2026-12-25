@@ -1,0 +1,42 @@
+{
+  "milestones": [
+    {
+      "id": "education-btech-iot",
+      "type": "education",
+      "title": "Bachelor of Technology in Internet of Things",
+      "institution": "Malla Reddy Engineering College and Management Sciences",
+      "period": "2022–2026",
+      "details": "CGPA 6.8/10",
+      "sourceUrl": "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf",
+      "verificationStatus": "source_verified",
+      "requiresOwnerConfirmation": false,
+      "sensitivity": "public_profile"
+    },
+    {
+      "id": "internship-msme-data-analyst",
+      "type": "internship",
+      "title": "Data Analyst Intern — MSME",
+      "organization": "MSME",
+      "period": "May 2025–June 2025",
+      "details": "Data preprocessing, analysis, and visualization using Python, SQL, and Power BI; preparing structured datasets and analytical findings; identifying patterns, trends, inconsistencies, and data-quality issues; preparing reports using defined processes.",
+      "sourceUrl": "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf",
+      "verificationStatus": "source_verified",
+      "requiresOwnerConfirmation": true,
+      "sensitivity": "public_profile",
+      "confirmationNotes": "Resume and portfolio differ in duration wording and named tools; confirm exact duration, organization name, role title, duties, and tools before using more specific claims."
+    },
+    {
+      "id": "internship-edunet-ai",
+      "type": "internship",
+      "title": "AI Intern — Edunet Foundation",
+      "organization": "Edunet Foundation",
+      "period": "June 2025–July 2025",
+      "details": "Microsoft Azure AI and Cognitive Services, applying analytical and problem-solving skills to AI-based solutions and technical requirements.",
+      "sourceUrl": "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf",
+      "verificationStatus": "source_verified",
+      "requiresOwnerConfirmation": true,
+      "sensitivity": "public_profile",
+      "confirmationNotes": "Confirm whether this was a completed internship, program, or training placement and confirm official organization/title wording."
+    }
+  ]
+}

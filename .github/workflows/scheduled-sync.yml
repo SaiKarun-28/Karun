@@ -1,0 +1,85 @@
+name: Scheduled Sync
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-publish:
+    name: Sync GitHub projects, certificates, and update knowledge base
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_USERNAME: SaiKarun-28
+      DATA_DIR: ${{ github.workspace }}/data
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+
+      - name: Run GitHub project sync
+        id: sync_github
+        run: |
+          python scripts/sync_github.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Run certificate sync
+        id: sync_certificates
+        run: |
+          python scripts/sync_certificates.py
+
+      - name: Run knowledge ingestion
+        id: ingest_knowledge
+        run: |
+          python scripts/ingest_knowledge.py
+
+      - name: Validate published content
+        id: validate
+        run: |
+          python scripts/validate_content.py
+
+      - name: Check for changes
+        id: changes
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "No changes detected"
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            echo "Changes detected"
+          fi
+
+      - name: Commit and push changes
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: automated sync $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
+          git push
+
+      - name: Trigger deployment workflow
+        if: steps.changes.outputs.changed == 'true'
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          event-type: portfolio-sync-complete
+          client-payload: '{"ref": "${{ github.sha }}", "source": "scheduled-sync"}'

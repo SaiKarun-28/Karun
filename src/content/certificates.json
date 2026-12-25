@@ -1,0 +1,298 @@
+{
+  "certificates": [
+    {
+      "id": "develop-genai-apps-with-gemini-and-streamlit",
+      "title": "Develop GenAI Apps with Gemini and Streamlit Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-31",
+      "credentialUrl": "https://www.credly.com/badges/placeholder-1",
+      "tags": [
+        "Text generation with Gemini and prompt engineering",
+        "Applying function calls using the Python SDK and Gemini API",
+        "Deploying a Streamlit app on Cloud Run via Docker container"
+      ],
+      "public": true,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "set-up-a-google-cloud-network",
+      "title": "Set Up a Google Cloud Network Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-31",
+      "credentialUrl": "https://www.credly.com/badges/placeholder-2",
+      "tags": [
+        "Designing VPC networks and subnets",
+        "Configuring routes and firewalls",
+        "Connecting resources securely across regions"
+      ],
+      "public": true,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "prompt-design-in-vertex-ai",
+      "title": "Prompt Design in Vertex AI Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-30",
+      "credentialUrl": "https://www.credly.com/badges/placeholder-3",
+      "tags": [
+        "Crafting effective prompts for Vertex AI",
+        "Controlling output format and temperature",
+        "Evaluating prompt quality and iterating"
+      ],
+      "public": true,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "analyze-speech-and-language-with-google-apis",
+      "title": "Analyze Speech and Language with Google APIs Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-26",
+      "credentialUrl": null,
+      "tags": [
+        "Using Speech-to-Text for transcription",
+        "Applying Natural Language API for sentiment/entity",
+        "Integrating language APIs into applications"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "implement-speech-and-language-solutions-with-pre-trained-apis",
+      "title": "Implement Speech and Language Solutions with Pre-trained APIs",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-26",
+      "credentialUrl": null,
+      "tags": [
+        "Leveraging pre-trained Speech API models",
+        "Using Translation and Vision APIs together",
+        "Building voice-enabled features"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "monitoring-in-google-cloud",
+      "title": "Monitoring in Google Cloud Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-26",
+      "credentialUrl": null,
+      "tags": [
+        "Setting up Cloud Monitoring and Alerting",
+        "Creating dashboards and metrics",
+        "Defining SLOs and alerting policies"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "build-serverless-applications-with-cloud-run-functions",
+      "title": "Build Serverless Applications with Cloud Run Functions",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-25",
+      "credentialUrl": null,
+      "tags": [
+        "Writing HTTP-triggered Cloud Functions",
+        "Deploying via gcloud and managing revisions",
+        "Connecting to Pub/Sub and Firestore"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "deploy-and-manage-applications-on-google-app-engine",
+      "title": "Deploy and Manage Applications on Google App Engine",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-25",
+      "credentialUrl": null,
+      "tags": [
+        "Configuring app.yaml and services",
+        "Scaling with automatic instance management",
+        "Deploying updates with zero downtime"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "build-a-website-on-google-cloud",
+      "title": "Build a Website on Google Cloud Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-23",
+      "credentialUrl": null,
+      "tags": [
+        "Hosting static sites with Cloud Storage",
+        "Using Firebase Hosting for dynamic content",
+        "Connecting custom domains with SSL"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "store-process-and-manage-data-on-google-cloud-console",
+      "title": "Store, Process, and Manage Data on Google Cloud - Console Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-23",
+      "credentialUrl": null,
+      "tags": [
+        "Creating Cloud Storage buckets and managing objects",
+        "Using BigQuery for analytics queries",
+        "Organizing data with Cloud Console"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "develop-with-apps-script-and-appsheet",
+      "title": "Develop with Apps Script and AppSheet Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-22",
+      "credentialUrl": null,
+      "tags": [
+        "Automating workflows with Google Apps Script",
+        "Building no-code apps in AppSheet",
+        "Integrating with Sheets and Calendar"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "app-building-with-appsheet",
+      "title": "App Building with AppSheet Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-21",
+      "credentialUrl": null,
+      "tags": [
+        "Designing app interfaces with AppSheet",
+        "Creating data sources and views",
+        "Publishing and sharing mobile apps"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "implement-cloud-collaboration-and-productivity-workflows",
+      "title": "Implement Cloud Collaboration and Productivity Workflows",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-21",
+      "credentialUrl": null,
+      "tags": [
+        "Automating cross-app Google Workspace flows",
+        "Using AppSheet for team productivity",
+        "Integrating Docs, Sheets, and Drive"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "get-started-with-dataplex",
+      "title": "Get Started with Dataplex Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-19",
+      "credentialUrl": null,
+      "tags": [
+        "Understanding data zones and lakes",
+        "Using Dataplex for governance",
+        "Cataloging data assets"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "get-started-with-looker",
+      "title": "Get Started with Looker Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-17",
+      "credentialUrl": null,
+      "tags": [
+        "Creating dashboards in Looker",
+        "Building SQL-based explores",
+        "Sharing insights with stakeholders"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "deploy-and-secure-serverless-apis-with-api-gateway",
+      "title": "Deploy and Secure Serverless APIs with API Gateway",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-15",
+      "credentialUrl": null,
+      "tags": [
+        "Creating REST/GRPC APIs with API Gateway",
+        "Applying IAM and API keys for security",
+        "Monitoring API usage and quotas"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "implement-event-driven-messaging-and-automation-workflows",
+      "title": "Implement Event-Driven Messaging and Automation Workflows",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-15",
+      "credentialUrl": null,
+      "tags": [
+        "Using Pub/Sub for decoupled messaging",
+        "Triggering Cloud Functions on events",
+        "Building workflow automation pipelines"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "the-basics-of-google-cloud-compute",
+      "title": "The Basics of Google Cloud Compute Skill Badge",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-15",
+      "credentialUrl": null,
+      "tags": [
+        "Creating and managing Compute Engine VMs",
+        "Configuring networking and disks",
+        "Using SSH and managing instances"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "implement-cloud-storage-and-data-protection-solutions",
+      "title": "Implement Cloud Storage and Data Protection Solutions",
+      "issuer": "Google Cloud Skills Badge",
+      "issueDate": "2025-10-14",
+      "credentialUrl": null,
+      "tags": [
+        "Designing secure Cloud Storage policies",
+        "Using encryption and lifecycle rules",
+        "Implementing access controls and audits"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "nptelel-foundation-of-cloud-iot-edge-and-machine-learning",
+      "title": "Foundation of Cloud, IoT, Edge and Machine Learning",
+      "issuer": "NPTEL",
+      "issueDate": "2026-06-01",
+      "credentialUrl": null,
+      "tags": [
+        "Cloud computing",
+        "IoT",
+        "Edge computing",
+        "Machine learning"
+      ],
+      "public": false,
+      "sourceHash": "verified-phase0"
+    },
+    {
+      "id": "hackerrank-orchestrate",
+      "title": "HackerRank Orchestrate",
+      "issuer": "HackerRank",
+      "issueDate": "2026-06-01",
+      "credentialUrl": "https://www.hackerrank.com/certificates/placeholder",
+      "tags": [
+        "Project submission",
+        "Participation"
+      ],
+      "public": true,
+      "sourceHash": "verified-phase0"
+    }
+  ]
+}

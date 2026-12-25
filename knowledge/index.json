@@ -1,0 +1,1691 @@
+{
+  "knowledge": [
+    {
+      "chunks": [
+        {
+          "content": "The portfolio owner's name is Karun. Karun — Data Science & AI Automation. I'm Karun, an entry-level data analytics and AI automation candidate based in the Greater Hyderabad Area. Focus areas: Data Science & Analytics, Machine Learning, Generative AI, AI Agents & Agentic Workflows, RAG Applications, API Integrations, Workflow Automation, Intelligent Application Development.",
+          "content_hash": "a45c3711c8bd93a8",
+          "document_id": "profile",
+          "entity": "Karun",
+          "observed_at": "",
+          "section_id": "identity",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "profile"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28"
+          ],
+          "topic": "profile",
+          "verification_status": "source_verified"
+        },
+        {
+          "content": "Contact Karun: isaikarun536@gmail.com, +91 9346095605, https://github.com/SaiKarun-28.",
+          "content_hash": "eb282b9d3023e774",
+          "document_id": "profile",
+          "entity": "Contact",
+          "observed_at": "",
+          "section_id": "contact",
+          "sensitivity": "public_contact",
+          "source_ids": [
+            "profile"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28"
+          ],
+          "topic": "contact",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "The portfolio owner's name is Karun. Karun — Data Science & AI Automation. I'm Karun, an entry-level data analytics and AI automation candidate based in the Greater Hyderabad Area. Focus areas: Data Science & Analytics, Machine Learning, Generative AI, AI Agents & Agentic Workflows, RAG Applications, API Integrations, Workflow Automation, Intelligent Application Development.\nContact Karun: isaikarun536@gmail.com, +91 9346095605, https://github.com/SaiKarun-28.",
+      "contentHash": "5a576756afc2b2aa",
+      "documentId": "profile",
+      "sourceTitle": "Owner Profile",
+      "sourceType": "profile",
+      "sourceUrl": "https://github.com/SaiKarun-28",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Python — Languages. Evidence: diabetes-risk-predictor-streamlit, Research_Agent, Tech-news-summarizer.",
+          "content_hash": "4e7076d172caa09b",
+          "document_id": "skills",
+          "entity": "Python",
+          "observed_at": "",
+          "section_id": "Languages",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-python"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+            "https://github.com/SaiKarun-28/Research_Agent",
+            "https://github.com/SaiKarun-28/Tech-news-summarizer"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Python — Languages. Evidence: diabetes-risk-predictor-streamlit, Research_Agent, Tech-news-summarizer.",
+      "contentHash": "4e7076d172caa09b",
+      "documentId": "skill-python",
+      "sourceTitle": "Python",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+        "https://github.com/SaiKarun-28/Research_Agent",
+        "https://github.com/SaiKarun-28/Tech-news-summarizer"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "SQL — Languages.",
+          "content_hash": "7105a3922f445de1",
+          "document_id": "skills",
+          "entity": "SQL",
+          "observed_at": "",
+          "section_id": "Languages",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-sql"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "SQL — Languages.",
+      "contentHash": "7105a3922f445de1",
+      "documentId": "skill-sql",
+      "sourceTitle": "SQL",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Excel — Data Analysis.",
+          "content_hash": "3d3a155af5b1e94c",
+          "document_id": "skills",
+          "entity": "Excel",
+          "observed_at": "",
+          "section_id": "Data Analysis",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-excel"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Excel — Data Analysis.",
+      "contentHash": "3d3a155af5b1e94c",
+      "documentId": "skill-excel",
+      "sourceTitle": "Excel",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Power BI — Data Analysis. Evidence: PowerBI-TMDB-BoxOffice-Analytics.",
+          "content_hash": "18075ac97e19025d",
+          "document_id": "skills",
+          "entity": "Power BI",
+          "observed_at": "",
+          "section_id": "Data Analysis",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-power-bi"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Power BI — Data Analysis. Evidence: PowerBI-TMDB-BoxOffice-Analytics.",
+      "contentHash": "18075ac97e19025d",
+      "documentId": "skill-power-bi",
+      "sourceTitle": "Power BI",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "NumPy — Data Analysis. Evidence: diabetes-risk-predictor-streamlit, Employee-Attrition-Analysis-Python.",
+          "content_hash": "4132af46ed89a424",
+          "document_id": "skills",
+          "entity": "NumPy",
+          "observed_at": "",
+          "section_id": "Data Analysis",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-numpy"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+            "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "NumPy — Data Analysis. Evidence: diabetes-risk-predictor-streamlit, Employee-Attrition-Analysis-Python.",
+      "contentHash": "4132af46ed89a424",
+      "documentId": "skill-numpy",
+      "sourceTitle": "NumPy",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+        "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "pandas — Data Analysis. Evidence: diabetes-risk-predictor-streamlit, Employee-Attrition-Analysis-Python.",
+          "content_hash": "f8a843b20f9279ea",
+          "document_id": "skills",
+          "entity": "pandas",
+          "observed_at": "",
+          "section_id": "Data Analysis",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-pandas"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+            "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "pandas — Data Analysis. Evidence: diabetes-risk-predictor-streamlit, Employee-Attrition-Analysis-Python.",
+      "contentHash": "f8a843b20f9279ea",
+      "documentId": "skill-pandas",
+      "sourceTitle": "pandas",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+        "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Seaborn — Data Analysis. Evidence: FUTURE_DS_03.",
+          "content_hash": "8cbdfa1fcc9f23a4",
+          "document_id": "skills",
+          "entity": "Seaborn",
+          "observed_at": "",
+          "section_id": "Data Analysis",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-seaborn"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/FUTURE_DS_03"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Seaborn — Data Analysis. Evidence: FUTURE_DS_03.",
+      "contentHash": "8cbdfa1fcc9f23a4",
+      "documentId": "skill-seaborn",
+      "sourceTitle": "Seaborn",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/FUTURE_DS_03",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/FUTURE_DS_03"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Matplotlib — Data Analysis. Evidence: FUTURE_DS_03, Employee-Attrition-Analysis-Python.",
+          "content_hash": "ce5e6a01dfa9ba4f",
+          "document_id": "skills",
+          "entity": "Matplotlib",
+          "observed_at": "",
+          "section_id": "Data Analysis",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-matplotlib"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/FUTURE_DS_03",
+            "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Matplotlib — Data Analysis. Evidence: FUTURE_DS_03, Employee-Attrition-Analysis-Python.",
+      "contentHash": "ce5e6a01dfa9ba4f",
+      "documentId": "skill-matplotlib",
+      "sourceTitle": "Matplotlib",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/FUTURE_DS_03",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/FUTURE_DS_03",
+        "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Linear Regression — Machine Learning & Data Science. Evidence: engineer-salary-prediction.",
+          "content_hash": "018a5e5783080838",
+          "document_id": "skills",
+          "entity": "Linear Regression",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-linear-regression"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/engineer-salary-prediction"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Linear Regression — Machine Learning & Data Science. Evidence: engineer-salary-prediction.",
+      "contentHash": "018a5e5783080838",
+      "documentId": "skill-linear-regression",
+      "sourceTitle": "Linear Regression",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/engineer-salary-prediction",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/engineer-salary-prediction"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Logistic Regression — Machine Learning & Data Science. Evidence: diabetes-risk-predictor-streamlit.",
+          "content_hash": "b07f3256d8e70829",
+          "document_id": "skills",
+          "entity": "Logistic Regression",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-logistic-regression"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Logistic Regression — Machine Learning & Data Science. Evidence: diabetes-risk-predictor-streamlit.",
+      "contentHash": "b07f3256d8e70829",
+      "documentId": "skill-logistic-regression",
+      "sourceTitle": "Logistic Regression",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "KNN — Machine Learning & Data Science.",
+          "content_hash": "115db80f9c8b5c8a",
+          "document_id": "skills",
+          "entity": "KNN",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-knn"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "KNN — Machine Learning & Data Science.",
+      "contentHash": "115db80f9c8b5c8a",
+      "documentId": "skill-knn",
+      "sourceTitle": "KNN",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Decision Tree — Machine Learning & Data Science.",
+          "content_hash": "81fb3d4723660617",
+          "document_id": "skills",
+          "entity": "Decision Tree",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-decision-tree"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Decision Tree — Machine Learning & Data Science.",
+      "contentHash": "81fb3d4723660617",
+      "documentId": "skill-decision-tree",
+      "sourceTitle": "Decision Tree",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Random Forest — Machine Learning & Data Science.",
+          "content_hash": "7892f195ee4892e4",
+          "document_id": "skills",
+          "entity": "Random Forest",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-random-forest"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Random Forest — Machine Learning & Data Science.",
+      "contentHash": "7892f195ee4892e4",
+      "documentId": "skill-random-forest",
+      "sourceTitle": "Random Forest",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "CNN — Machine Learning & Data Science.",
+          "content_hash": "ff1649296eb33d8f",
+          "document_id": "skills",
+          "entity": "CNN",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-cnn"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "CNN — Machine Learning & Data Science.",
+      "contentHash": "ff1649296eb33d8f",
+      "documentId": "skill-cnn",
+      "sourceTitle": "CNN",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "RNN — Machine Learning & Data Science.",
+          "content_hash": "29ac7e44a8b21529",
+          "document_id": "skills",
+          "entity": "RNN",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-rnn"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "RNN — Machine Learning & Data Science.",
+      "contentHash": "29ac7e44a8b21529",
+      "documentId": "skill-rnn",
+      "sourceTitle": "RNN",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Exploratory Data Analysis — Machine Learning & Data Science. Evidence: Employee-Attrition-Analysis-Python, diabetes-risk-predictor-streamlit.",
+          "content_hash": "bed14506dcbab391",
+          "document_id": "skills",
+          "entity": "Exploratory Data Analysis",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-exploratory-data-analysis"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python",
+            "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Exploratory Data Analysis — Machine Learning & Data Science. Evidence: Employee-Attrition-Analysis-Python, diabetes-risk-predictor-streamlit.",
+      "contentHash": "bed14506dcbab391",
+      "documentId": "skill-exploratory-data-analysis",
+      "sourceTitle": "Exploratory Data Analysis",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python",
+        "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Data Visualization — Machine Learning & Data Science. Evidence: Employee-Attrition-Analysis-Python, PowerBI-TMDB-BoxOffice-Analytics.",
+          "content_hash": "99f9badf470fc980",
+          "document_id": "skills",
+          "entity": "Data Visualization",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-data-visualization"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python",
+            "https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Data Visualization — Machine Learning & Data Science. Evidence: Employee-Attrition-Analysis-Python, PowerBI-TMDB-BoxOffice-Analytics.",
+      "contentHash": "99f9badf470fc980",
+      "documentId": "skill-data-visualization",
+      "sourceTitle": "Data Visualization",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python",
+        "https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Model Evaluation — Machine Learning & Data Science. Evidence: diabetes-risk-predictor-streamlit, Tech-news-summarizer.",
+          "content_hash": "6342892202f790d5",
+          "document_id": "skills",
+          "entity": "Model Evaluation",
+          "observed_at": "",
+          "section_id": "Machine Learning & Data Science",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-model-evaluation"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+            "https://github.com/SaiKarun-28/Tech-news-summarizer"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Model Evaluation — Machine Learning & Data Science. Evidence: diabetes-risk-predictor-streamlit, Tech-news-summarizer.",
+      "contentHash": "6342892202f790d5",
+      "documentId": "skill-model-evaluation",
+      "sourceTitle": "Model Evaluation",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+        "https://github.com/SaiKarun-28/Tech-news-summarizer"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "AI Agents — AI & Automation. Evidence: Research_Agent.",
+          "content_hash": "d272e7c7a3ed37d8",
+          "document_id": "skills",
+          "entity": "AI Agents",
+          "observed_at": "",
+          "section_id": "AI & Automation",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-ai-agents"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Research_Agent"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "AI Agents — AI & Automation. Evidence: Research_Agent.",
+      "contentHash": "d272e7c7a3ed37d8",
+      "documentId": "skill-ai-agents",
+      "sourceTitle": "AI Agents",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/Research_Agent",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Research_Agent"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "LangChain — AI & Automation. Evidence: Research_Agent.",
+          "content_hash": "ab5995ba912f24e5",
+          "document_id": "skills",
+          "entity": "LangChain",
+          "observed_at": "",
+          "section_id": "AI & Automation",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-langchain"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Research_Agent"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "LangChain — AI & Automation. Evidence: Research_Agent.",
+      "contentHash": "ab5995ba912f24e5",
+      "documentId": "skill-langchain",
+      "sourceTitle": "LangChain",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/Research_Agent",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Research_Agent"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "NLP / Text Summarization — AI & Automation. Evidence: Tech-news-summarizer.",
+          "content_hash": "380e45cd172cd90f",
+          "document_id": "skills",
+          "entity": "NLP / Text Summarization",
+          "observed_at": "",
+          "section_id": "AI & Automation",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-nlp---text-summarization"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Tech-news-summarizer"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "NLP / Text Summarization — AI & Automation. Evidence: Tech-news-summarizer.",
+      "contentHash": "380e45cd172cd90f",
+      "documentId": "skill-nlp---text-summarization",
+      "sourceTitle": "NLP / Text Summarization",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/Tech-news-summarizer",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Tech-news-summarizer"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Retrieval-Augmented Generation — AI & Automation.",
+          "content_hash": "d125e04806b1eb6d",
+          "document_id": "skills",
+          "entity": "Retrieval-Augmented Generation",
+          "observed_at": "",
+          "section_id": "AI & Automation",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-retrieval-augmented-generation"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Retrieval-Augmented Generation — AI & Automation.",
+      "contentHash": "d125e04806b1eb6d",
+      "documentId": "skill-retrieval-augmented-generation",
+      "sourceTitle": "Retrieval-Augmented Generation",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Workflow Automation — AI & Automation. Evidence: SWYNEX-Smart-Task-Parser, Message-Notification-Router.",
+          "content_hash": "9e8d9cc5d670bf45",
+          "document_id": "skills",
+          "entity": "Workflow Automation",
+          "observed_at": "",
+          "section_id": "AI & Automation",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-workflow-automation"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/SWYNEX-Smart-Task-Parser",
+            "https://github.com/SaiKarun-28/Message-Notification-Router"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Workflow Automation — AI & Automation. Evidence: SWYNEX-Smart-Task-Parser, Message-Notification-Router.",
+      "contentHash": "9e8d9cc5d670bf45",
+      "documentId": "skill-workflow-automation",
+      "sourceTitle": "Workflow Automation",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/SWYNEX-Smart-Task-Parser",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/SWYNEX-Smart-Task-Parser",
+        "https://github.com/SaiKarun-28/Message-Notification-Router"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Git & GitHub — Tools & Platforms.",
+          "content_hash": "f8a978ce87ba0d61",
+          "document_id": "skills",
+          "entity": "Git & GitHub",
+          "observed_at": "",
+          "section_id": "Tools & Platforms",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-git---github"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Git & GitHub — Tools & Platforms.",
+      "contentHash": "f8a978ce87ba0d61",
+      "documentId": "skill-git---github",
+      "sourceTitle": "Git & GitHub",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Jupyter Notebooks — Tools & Platforms.",
+          "content_hash": "82f590d60bf0510f",
+          "document_id": "skills",
+          "entity": "Jupyter Notebooks",
+          "observed_at": "",
+          "section_id": "Tools & Platforms",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-jupyter-notebooks"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Jupyter Notebooks — Tools & Platforms.",
+      "contentHash": "82f590d60bf0510f",
+      "documentId": "skill-jupyter-notebooks",
+      "sourceTitle": "Jupyter Notebooks",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Vercel — Tools & Platforms.",
+          "content_hash": "eca8c791a0bca73d",
+          "document_id": "skills",
+          "entity": "Vercel",
+          "observed_at": "",
+          "section_id": "Tools & Platforms",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-vercel"
+          ],
+          "source_urls": [],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Vercel — Tools & Platforms.",
+      "contentHash": "eca8c791a0bca73d",
+      "documentId": "skill-vercel",
+      "sourceTitle": "Vercel",
+      "sourceType": "skill",
+      "sourceUrl": "",
+      "sourceUrls": [],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Hugging Face — Tools & Platforms. Evidence: Tech-news-summarizer.",
+          "content_hash": "dad148bcc86465c5",
+          "document_id": "skills",
+          "entity": "Hugging Face",
+          "observed_at": "",
+          "section_id": "Tools & Platforms",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "skill-hugging-face"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Tech-news-summarizer"
+          ],
+          "topic": "skills",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Hugging Face — Tools & Platforms. Evidence: Tech-news-summarizer.",
+      "contentHash": "dad148bcc86465c5",
+      "documentId": "skill-hugging-face",
+      "sourceTitle": "Hugging Face",
+      "sourceType": "skill",
+      "sourceUrl": "https://github.com/SaiKarun-28/Tech-news-summarizer",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Tech-news-summarizer"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Tech News Summarizer: An AI-powered NLP tool that generates concise, fact-checked one-sentence summaries of technology news articles using a pre-trained BART model from HuggingFace, evaluated with ROUGE metrics. Category: Generative AI. Primary language: Python. Topics: . README summary: # Tech News Summarizer\n\nAn automated NLP tool that generates concise, fact-checked, one-sentence summaries of technology news articles to streamline content triage for busy professionals.\n\n## Project Overview\nThis project addresses the challenge of information overload by leveraging modern Natural Language Processing (NLP) techniques to distill complex technology articles into actionable insights. It serves as a proof-of-concept for implementing and evaluating a production-ready summarization pipeline.\n\n## Approach\n- **Core Model:** Utilizes a pre-trained BART (Bidirectional and Auto-Regressive Transformers) model from the HuggingFace `transformers` library, optimized for summarization tasks.\n- **Evaluation:** Implements a quantitative evaluation pipeline using the ROUGE metric to measure semantic similarity against reference summaries, complemented by manual qualitative assessments to ensure factual consistency.\n\n## Prerequisites\n- Python 3.9+\n- `pip`\n\n## Installation\n1. Clone this repository:\n   ```bash\n   git clone[ https://github.com/SaiKarun-28/Tech-news-summarizer.git ]\n   cd tech-news-summarizer\n   ```\n2. Install the required dependencies:\n   ```bash\n   pip install transformers torch evaluate rouge_score\n   ```\n\n## Usage\n1. Prepare your data by populating `data.json` with your article text and reference summaries.\n2. Execute the summarization and evaluation script:\n   ```bash\n   python summarizer.py\n   ```\nThe output will display the generated summaries in the console, followed by the computed ROUGE metrics.\n\n",
+          "content_hash": "6fc1f1eef7442cd5",
+          "document_id": "projects",
+          "entity": "Tech News Summarizer",
+          "observed_at": "2026-11-03T13:34:48Z",
+          "section_id": "projects/Tech-news-summarizer",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1444188806"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Tech-news-summarizer"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Tech News Summarizer: An AI-powered NLP tool that generates concise, fact-checked one-sentence summaries of technology news articles using a pre-trained BART model from HuggingFace, evaluated with ROUGE metrics. Category: Generative AI. Primary language: Python. Topics: . README summary: # Tech News Summarizer\n\nAn automated NLP tool that generates concise, fact-checked, one-sentence summaries of technology news articles to streamline content triage for busy professionals.\n\n## Project Overview\nThis project addresses the challenge of information overload by leveraging modern Natural Language Processing (NLP) techniques to distill complex technology articles into actionable insights. It serves as a proof-of-concept for implementing and evaluating a production-ready summarization pipeline.\n\n## Approach\n- **Core Model:** Utilizes a pre-trained BART (Bidirectional and Auto-Regressive Transformers) model from the HuggingFace `transformers` library, optimized for summarization tasks.\n- **Evaluation:** Implements a quantitative evaluation pipeline using the ROUGE metric to measure semantic similarity against reference summaries, complemented by manual qualitative assessments to ensure factual consistency.\n\n## Prerequisites\n- Python 3.9+\n- `pip`\n\n## Installation\n1. Clone this repository:\n   ```bash\n   git clone[ https://github.com/SaiKarun-28/Tech-news-summarizer.git ]\n   cd tech-news-summarizer\n   ```\n2. Install the required dependencies:\n   ```bash\n   pip install transformers torch evaluate rouge_score\n   ```\n\n## Usage\n1. Prepare your data by populating `data.json` with your article text and reference summaries.\n2. Execute the summarization and evaluation script:\n   ```bash\n   python summarizer.py\n   ```\nThe output will display the generated summaries in the console, followed by the computed ROUGE metrics.\n\n",
+      "contentHash": "6fc1f1eef7442cd5",
+      "documentId": "project-1444188806",
+      "sourceTitle": "Tech News Summarizer",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/Tech-news-summarizer",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Tech-news-summarizer"
+      ],
+      "updatedAt": "2026-11-03T13:34:48Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Type 2 Diabetes Risk Predictor: A Logistic Regression model trained on 15,000 synthetic patient records to predict the likelihood of a Type 2 diabetes diagnosis, with a Streamlit web app for interactive risk assessment and full coefficient interpretability. Category: Machine Learning. Primary language: Jupyter Notebook. Topics: . README summary: # Type 2 Diabetes Risk Predictor\n\nA **Logistic Regression** model trained on 15,000 synthetic patient records to predict the likelihood of a Type 2 diabetes diagnosis. Project includes a Streamlit web app for interactive risk assessment and full coefficient interpretability.\n\n## 📊 Model Performance\n\n| Metric | Train | Test |\n|---|---|---|\n| **Accuracy** | 0.8237 | 0.8267 |\n| **ROC-AUC** | 0.9051 | 0.9060 |\n\nTrain and test scores are nearly identical — **no overfitting**. ROC-AUC of 0.906 indicates strong discriminative ability for a health-screening model.\n\n## 🔍 Key Findings\n\nThe model's coefficients align with established clinical knowledge:\n\n| Feature | Coefficient | Odds Ratio | Interpretation |\n|---|---|---|---|\n| Age | +1.51 | 4.52 | Strongest risk factor; prevalence rises sharply after 45 |\n| Glucose | +1.14 | 3.11 | Most direct metabolic signal; closest to actual diagnostic tests |\n| Physical Activity | -0.98 | 0.38 | Strongest protective factor |\n| Family History | +0.88 | 2.41 | Hereditary predisposition captured |\n| BMI | +0.72 | 2.05 | Obesity drives insulin resistance |\n| Genetic Risk Score | +0.65 | 1.91 | Hereditary risk encoded |\n\n**This isn't a black box** — the weights reflect known medical risk factors. A hiring manager can immediately see that the model learns interpretable patterns, not noise.\n\n## 🚀 Run the App\n\n```bash\n# Install dependencies\npip install streamlit pandas scikit-learn numpy matplotlib seaborn\n\n# Launch\nstreamlit run streamlit_app.py\n```\n\nOpen `http://localhost:8502` in your browser.\n\n## 📁 Project Structure\n\n```\ndiabetes-risk-predictor-streamlit/\n├── streamlit_app.py          ← Interactive demo app (Streamlit)\n├── health_diagnosis_dataset.csv  ← 15,000 synthetic records\n├── health_diagnosis_fixed.ipynb  ← Full EDA + model notebook\n├── requirements.txt          ← 6 packages (streamlit, pandas, scikit-learn, numpy, matplotlib, seaborn)\n└── README.md                 ← You are here\n```\n\n## 📦 What's Included\n\n| Component | Purpose |\n|---|---|\n| `streamlit_app.py` | Single-page clinical decision-support demo with live sliders and probability gauge |\n| `health_diagnosis_dataset.csv` | Synthetic patient data (15,000 rows, 14 features) |\n| `health_diagnosis_fixed.ipynb` | Full EDA, model training, coefficient analysis, ROC curves, Ridge/Lasso CV |\n| `README.md` | Project overview — what you're reading now |\n\n## ⚠️ Disclaimer\n\n> **Demonstration model trained on synthetic data. Not for clinical use. Not a substitute for professional medical advice.**\n\nThis model is a portfolio piece demonstrating Logistic Regression interpretability, model evaluation, and deployment via Streamlit. No patient data was used.\n\n## 🎯 Portfolio Talking Points\n\n- **Interpretability**: Coefficients are medically coherent; Age, Glucose, and BMI dominate as risk factors\n- **Robustness**: Train ≈ Test accuracy and ROC-AUC, confirming generalization\n- **Deployment**: Full Streamlit app shipped and deployable to Streamlit Cloud\n- **Ethics**: Clear disclaimer; synthetic data protects privacy; model explicitly not for clinical use\n\n## 📬 Citation\n\nIf you use this project, cite as:\n\n```\n@misc{diabetes_risk_2026,\n  title = {Type 2 Diabetes Risk Predictor},\n  author = {saika},\n  year = {2026},\n  note = {Logistic Regression model trained on 15,000 synthetic patient records; Streamlit demo app deployed to share.streamlit.io},\n}\n```\n\n---\n\n*Project completed October 2026 as a portfolio piece for Machine Learning practice. Demonstrates model interpretability, regularization (Ridge/Lasso CV), and end-to-end deployment.*\n",
+          "content_hash": "5583f24c3b17c14b",
+          "document_id": "projects",
+          "entity": "Type 2 Diabetes Risk Predictor",
+          "observed_at": "2026-10-27T08:06:03Z",
+          "section_id": "projects/diabetes-risk-predictor-streamlit",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1435406152"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Type 2 Diabetes Risk Predictor: A Logistic Regression model trained on 15,000 synthetic patient records to predict the likelihood of a Type 2 diabetes diagnosis, with a Streamlit web app for interactive risk assessment and full coefficient interpretability. Category: Machine Learning. Primary language: Jupyter Notebook. Topics: . README summary: # Type 2 Diabetes Risk Predictor\n\nA **Logistic Regression** model trained on 15,000 synthetic patient records to predict the likelihood of a Type 2 diabetes diagnosis. Project includes a Streamlit web app for interactive risk assessment and full coefficient interpretability.\n\n## 📊 Model Performance\n\n| Metric | Train | Test |\n|---|---|---|\n| **Accuracy** | 0.8237 | 0.8267 |\n| **ROC-AUC** | 0.9051 | 0.9060 |\n\nTrain and test scores are nearly identical — **no overfitting**. ROC-AUC of 0.906 indicates strong discriminative ability for a health-screening model.\n\n## 🔍 Key Findings\n\nThe model's coefficients align with established clinical knowledge:\n\n| Feature | Coefficient | Odds Ratio | Interpretation |\n|---|---|---|---|\n| Age | +1.51 | 4.52 | Strongest risk factor; prevalence rises sharply after 45 |\n| Glucose | +1.14 | 3.11 | Most direct metabolic signal; closest to actual diagnostic tests |\n| Physical Activity | -0.98 | 0.38 | Strongest protective factor |\n| Family History | +0.88 | 2.41 | Hereditary predisposition captured |\n| BMI | +0.72 | 2.05 | Obesity drives insulin resistance |\n| Genetic Risk Score | +0.65 | 1.91 | Hereditary risk encoded |\n\n**This isn't a black box** — the weights reflect known medical risk factors. A hiring manager can immediately see that the model learns interpretable patterns, not noise.\n\n## 🚀 Run the App\n\n```bash\n# Install dependencies\npip install streamlit pandas scikit-learn numpy matplotlib seaborn\n\n# Launch\nstreamlit run streamlit_app.py\n```\n\nOpen `http://localhost:8502` in your browser.\n\n## 📁 Project Structure\n\n```\ndiabetes-risk-predictor-streamlit/\n├── streamlit_app.py          ← Interactive demo app (Streamlit)\n├── health_diagnosis_dataset.csv  ← 15,000 synthetic records\n├── health_diagnosis_fixed.ipynb  ← Full EDA + model notebook\n├── requirements.txt          ← 6 packages (streamlit, pandas, scikit-learn, numpy, matplotlib, seaborn)\n└── README.md                 ← You are here\n```\n\n## 📦 What's Included\n\n| Component | Purpose |\n|---|---|\n| `streamlit_app.py` | Single-page clinical decision-support demo with live sliders and probability gauge |\n| `health_diagnosis_dataset.csv` | Synthetic patient data (15,000 rows, 14 features) |\n| `health_diagnosis_fixed.ipynb` | Full EDA, model training, coefficient analysis, ROC curves, Ridge/Lasso CV |\n| `README.md` | Project overview — what you're reading now |\n\n## ⚠️ Disclaimer\n\n> **Demonstration model trained on synthetic data. Not for clinical use. Not a substitute for professional medical advice.**\n\nThis model is a portfolio piece demonstrating Logistic Regression interpretability, model evaluation, and deployment via Streamlit. No patient data was used.\n\n## 🎯 Portfolio Talking Points\n\n- **Interpretability**: Coefficients are medically coherent; Age, Glucose, and BMI dominate as risk factors\n- **Robustness**: Train ≈ Test accuracy and ROC-AUC, confirming generalization\n- **Deployment**: Full Streamlit app shipped and deployable to Streamlit Cloud\n- **Ethics**: Clear disclaimer; synthetic data protects privacy; model explicitly not for clinical use\n\n## 📬 Citation\n\nIf you use this project, cite as:\n\n```\n@misc{diabetes_risk_2026,\n  title = {Type 2 Diabetes Risk Predictor},\n  author = {saika},\n  year = {2026},\n  note = {Logistic Regression model trained on 15,000 synthetic patient records; Streamlit demo app deployed to share.streamlit.io},\n}\n```\n\n---\n\n*Project completed October 2026 as a portfolio piece for Machine Learning practice. Demonstrates model interpretability, regularization (Ridge/Lasso CV), and end-to-end deployment.*\n",
+      "contentHash": "5583f24c3b17c14b",
+      "documentId": "project-1435406152",
+      "sourceTitle": "Type 2 Diabetes Risk Predictor",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/diabetes-risk-predictor-streamlit"
+      ],
+      "updatedAt": "2026-10-27T08:06:03Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "AI Research Agent: An autonomous research assistant powered by LangChain, Groq LLMs, and dynamic tool calling. Gathers web information via DuckDuckGo, extracts context from Wikipedia, validates schemas with Pydantic, and produces formatted research reports. Category: AI Agents. Primary language: Python. Topics: . README summary: # 🔍 AI Research Agent\n\nAn autonomous research assistant powered by **LangChain**, **Groq LLMs**, and dynamic tool calling. The agent gathers up-to-date web information via **DuckDuckGo**, extracts background knowledge from **Wikipedia**, validates schemas with **Pydantic**, and produces clean, formatted research reports saved directly to disk.\n\n---\n\n## 📌 Table of Contents\n\n- [Overview](#-overview)\n- [Key Features](#-key-features)\n- [Architecture & Workflow](#-architecture--workflow)\n- [Project Structure](#-project-structure)\n- [Prerequisites](#-prerequisites)\n- [Installation & Setup](#-installation--setup)\n- [Configuration](#-configuration)\n- [Usage](#-usage)\n- [Available Tools](#-available-tools)\n- [Output Example](#-output-example)\n- [Extending & Customization](#-extending--customization)\n- [Troubleshooting](#-troubleshooting)\n- [License](#-license)\n\n---\n\n## 📖 Overview\n\nThe **AI Research Agent** is designed to automate in-depth research across public web sources and Wikipedia. Using LangChain's agentic framework with ultra-fast inference via Groq, the agent dynamically decides which tools to query based on user input, synthesizes information from multiple sources, enforces structured Pydantic schema validation, and writes cleanly formatted text reports.\n\n---\n\n## ✨ Key Features\n\n- **⚡ Ultra-Fast Inference with Groq**: Leverages high-throughput LLMs via `ChatGroq` for rapid, zero-temperature deterministic reasoning.\n- **🌐 Dual-Engine Information Retrieval**:\n  - Real-time web search powered by `ddgs` (DuckDuckGo Search).\n  - Encyclopedic context extraction powered by `WikipediaQueryRun` with custom User-Agent configuration.\n- **🛡️ Guardrailed Tool Execution**: System prompts enforce strict constraints against hallucinating unavailable tool names or attempting unsupported file/web operations.\n- **📐 Structured Data Validation**: Utilizes Pydantic schemas (`ResearchResponse`) and strict JSON schema output formatting.\n- **📝 Intelligent Text Formatter**: Custom line-wrapping utility that wraps long narrative paragraphs while strictly preserving Markdown headers, bullet points, numbered lists, and horizontal separators.\n- **💾 Automated Report Persistence**: Automatically formats and saves comprehensive research outputs to `output.txt` and `research_output.txt`.\n\n---\n\n## 🏗️ Architecture & Workflow\n\n```\n┌─────────────────────────────────────────────────────────┐\n│                      User Prompt                        │\n└────────────────────────────┬────────────────────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│                 LangChain Agent (ReAct)                 │\n│                 Model: ChatGroq (LLM)                   │\n└──────────────┬───────────────────────────┬──────────────┘\n               │                           │\n     ┌─────────┴─────────┐       ┌─────────┴─────────┐\n     │  DuckDuckGo Tool  │       │  Wikipedia Tool   │\n     │   (search_tool)   │       │    (wiki_tool)    │\n     └─────────┬─────────┘       └─────────┬─────────┘\n               │                           │\n               └─────────────┬─────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│             Raw Synthesis & Tool Reasoning              │\n└────────────────────────────┬────────────────────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│           Pydantic Structured Output Validation         │\n│           (ResearchResponse: topic & summary)           │\n└────────────────────────────┬────────────────────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│        Intelligent Markdown-Preserving Formatter        │\n│          (Wraps prose, preserves markdown syntax)       │\n└────────────────────────────┬────────────────────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│           Output Deliverable (output.txt)               │\n└─────────────────────────────────────────────────────────┘\n```\n\n---\n\n## 📂 Project Structure\n\n```text\nResearch-Agent/\n│\n├── main.py              # Main execution script (agent initialization, formatting, and persistence)\n├── tools.py             # Custom LangChain tools (DuckDuckGo search, Wikipedia query, and file save)\n├── requirements.txt     # Project Python dependencies\n├── .env                 # Environment variables (API keys - not committed)\n├── output.txt           # Formatted output file containing the final research report\n├── output.md            # Markdown copy of research results\n└── README.md            # Project documentation\n```\n\n---\n\n## ⚙️ Prerequisites\n\n- **Python 3.10+** installed on your system.\n- A **Groq API Key** (available free at [console.groq.com](https://conso",
+          "content_hash": "e2ce9c5c3f417a5f",
+          "document_id": "projects",
+          "entity": "AI Research Agent",
+          "observed_at": "2026-09-27T21:13:24Z",
+          "section_id": "projects/Research_Agent",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1391399065"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Research_Agent"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "AI Research Agent: An autonomous research assistant powered by LangChain, Groq LLMs, and dynamic tool calling. Gathers web information via DuckDuckGo, extracts context from Wikipedia, validates schemas with Pydantic, and produces formatted research reports. Category: AI Agents. Primary language: Python. Topics: . README summary: # 🔍 AI Research Agent\n\nAn autonomous research assistant powered by **LangChain**, **Groq LLMs**, and dynamic tool calling. The agent gathers up-to-date web information via **DuckDuckGo**, extracts background knowledge from **Wikipedia**, validates schemas with **Pydantic**, and produces clean, formatted research reports saved directly to disk.\n\n---\n\n## 📌 Table of Contents\n\n- [Overview](#-overview)\n- [Key Features](#-key-features)\n- [Architecture & Workflow](#-architecture--workflow)\n- [Project Structure](#-project-structure)\n- [Prerequisites](#-prerequisites)\n- [Installation & Setup](#-installation--setup)\n- [Configuration](#-configuration)\n- [Usage](#-usage)\n- [Available Tools](#-available-tools)\n- [Output Example](#-output-example)\n- [Extending & Customization](#-extending--customization)\n- [Troubleshooting](#-troubleshooting)\n- [License](#-license)\n\n---\n\n## 📖 Overview\n\nThe **AI Research Agent** is designed to automate in-depth research across public web sources and Wikipedia. Using LangChain's agentic framework with ultra-fast inference via Groq, the agent dynamically decides which tools to query based on user input, synthesizes information from multiple sources, enforces structured Pydantic schema validation, and writes cleanly formatted text reports.\n\n---\n\n## ✨ Key Features\n\n- **⚡ Ultra-Fast Inference with Groq**: Leverages high-throughput LLMs via `ChatGroq` for rapid, zero-temperature deterministic reasoning.\n- **🌐 Dual-Engine Information Retrieval**:\n  - Real-time web search powered by `ddgs` (DuckDuckGo Search).\n  - Encyclopedic context extraction powered by `WikipediaQueryRun` with custom User-Agent configuration.\n- **🛡️ Guardrailed Tool Execution**: System prompts enforce strict constraints against hallucinating unavailable tool names or attempting unsupported file/web operations.\n- **📐 Structured Data Validation**: Utilizes Pydantic schemas (`ResearchResponse`) and strict JSON schema output formatting.\n- **📝 Intelligent Text Formatter**: Custom line-wrapping utility that wraps long narrative paragraphs while strictly preserving Markdown headers, bullet points, numbered lists, and horizontal separators.\n- **💾 Automated Report Persistence**: Automatically formats and saves comprehensive research outputs to `output.txt` and `research_output.txt`.\n\n---\n\n## 🏗️ Architecture & Workflow\n\n```\n┌─────────────────────────────────────────────────────────┐\n│                      User Prompt                        │\n└────────────────────────────┬────────────────────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│                 LangChain Agent (ReAct)                 │\n│                 Model: ChatGroq (LLM)                   │\n└──────────────┬───────────────────────────┬──────────────┘\n               │                           │\n     ┌─────────┴─────────┐       ┌─────────┴─────────┐\n     │  DuckDuckGo Tool  │       │  Wikipedia Tool   │\n     │   (search_tool)   │       │    (wiki_tool)    │\n     └─────────┬─────────┘       └─────────┬─────────┘\n               │                           │\n               └─────────────┬─────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│             Raw Synthesis & Tool Reasoning              │\n└────────────────────────────┬────────────────────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│           Pydantic Structured Output Validation         │\n│           (ResearchResponse: topic & summary)           │\n└────────────────────────────┬────────────────────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│        Intelligent Markdown-Preserving Formatter        │\n│          (Wraps prose, preserves markdown syntax)       │\n└────────────────────────────┬────────────────────────────┘\n                             │\n                             ▼\n┌─────────────────────────────────────────────────────────┐\n│           Output Deliverable (output.txt)               │\n└─────────────────────────────────────────────────────────┘\n```\n\n---\n\n## 📂 Project Structure\n\n```text\nResearch-Agent/\n│\n├── main.py              # Main execution script (agent initialization, formatting, and persistence)\n├── tools.py             # Custom LangChain tools (DuckDuckGo search, Wikipedia query, and file save)\n├── requirements.txt     # Project Python dependencies\n├── .env                 # Environment variables (API keys - not committed)\n├── output.txt           # Formatted output file containing the final research report\n├── output.md            # Markdown copy of research results\n└── README.md            # Project documentation\n```\n\n---\n\n## ⚙️ Prerequisites\n\n- **Python 3.10+** installed on your system.\n- A **Groq API Key** (available free at [console.groq.com](https://conso",
+      "contentHash": "e2ce9c5c3f417a5f",
+      "documentId": "project-1391399065",
+      "sourceTitle": "AI Research Agent",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/Research_Agent",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Research_Agent"
+      ],
+      "updatedAt": "2026-09-27T21:13:24Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "ResQAI: Web application with separate backend and frontend services. Category: Applications. Primary language: Python. Topics: . README summary: # ResQAI",
+          "content_hash": "1e3f7f99dca58e3d",
+          "document_id": "projects",
+          "entity": "ResQAI",
+          "observed_at": "2026-11-18T07:58:26Z",
+          "section_id": "projects/ResQAI",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1462428596"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/ResQAI"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "ResQAI: Web application with separate backend and frontend services. Category: Applications. Primary language: Python. Topics: . README summary: # ResQAI",
+      "contentHash": "1e3f7f99dca58e3d",
+      "documentId": "project-1462428596",
+      "sourceTitle": "ResQAI",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/ResQAI",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/ResQAI"
+      ],
+      "updatedAt": "2026-11-18T07:58:26Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "SWYNEX Final AI Application: Uses Gemini structured output to parse natural-language task descriptions into validated, structured task data. Category: AI Automation. Primary language: Python. Topics: . README summary: # SWYNEX-Final-AI-Application\n### Smart Task Parser — Natural Language → Structured Task Data\n\n> SWYNEX Internship · Task 4 Final AI Application  \n> Built by **Sai Karun** · November 2026\n\n---\n\n## Problem\n\nEvery task management tool — Notion, Todoist, Jira — forces users to manually fill in category, priority, and deadline fields. This friction is minor for one task, but costly across dozens. Users either rush through the metadata (making it useless for filtering) or skip it entirely.\n\n**The question:** Can a language model reliably parse free-form task descriptions into structured, validated metadata — fast enough to be useful at the CLI?\n\n---\n\n## Method\n\n### AI Approach\n\nThe tool uses **Google Gemini 2.5 Flash** with *native structured output* (`response_schema`). Rather than prompting for JSON and then parsing the result, we hand Gemini a JSON Schema derived directly from our Pydantic model. The API guarantees conformance, making the response reliable enough to validate directly.\n\n**Design decisions:**\n\n- **Pydantic as single source of truth.** `models.py` defines the `Task` schema once. The JSON schema sent to Gemini and the Python validator are both derived from the same Pydantic class — they can never drift apart.\n- **Few-shot prompting.** Three representative examples (shopping, health, work) are prepended to every request. This steers the model toward the right output shape without fine-tuning.\n- **Confidence + ambiguity flag.** The model reports its own confidence (0–1). Any response below 0.7 is automatically flagged `is_ambiguous=True`, so downstream systems can route unclear tasks for human review rather than silently mis-categorising them.\n- **Exponential backoff.** Transient API failures (429 rate limits, 503/504 timeouts) are retried up to 3 times with doubling delays, making the tool usable in batch scenarios.\n\n### Tech Stack\n\n| Layer | Choice | Why |\n|---|---|---|\n| Language | Python 3.12 | Broad compatibility, clean type hints |\n| LLM | Gemini 2.5 Flash | Free tier, fast, native structured output |\n| Validation | Pydantic v2 | Runtime schema enforcement, JSON Schema export |\n| Interface | CLI (`cli.py`) | Zero setup for the reviewer |\n| Evaluation | Custom script | Accuracy against a 15-item golden dataset |\n\n---\n\n## Demo\n\n### Setup\n\n```bash\ngit clone https://github.com/SaiKarun-28/SWYNEX-Final-AI-Application.git\ncd SWYNEX-Final-AI-Application\npip install -r requirements.txt\ncp .env.example .env\n# Open .env and paste your Google AI Studio key\n# Get one free at: https://aistudio.google.com/apikey\n```\n\n### Run a single task\n\n```bash\npython cli.py \"Finish the budget report by next Tuesday\"\n```\n\nOutput:\n\n```\nFinish the budget report by next Tuesday\n  category:    Work\n  priority:    High\n  deadline:    2026-11-17\n  confidence:  0.95\n```\n\n### Run as JSON\n\n```bash\npython cli.py --json \"Pay electricity bill\"\n```\n\n```json\n{\n  \"task_description\": \"Pay the electricity bill\",\n  \"category\": \"Finance\",\n  \"priority\": \"High\",\n  \"deadline\": null,\n  \"confidence\": 0.88,\n  \"is_ambiguous\": false\n}\n```\n\n### Run the sample demo\n\n```bash\npython demo.py\n```\n\nThis runs 6 representative tasks end-to-end and prints a formatted summary — good for a quick reviewer walkthrough.\n\n### Ambiguity detection in action\n\n```bash\npython cli.py \"This task is really vague, just do something I guess??\"\n```\n\n```\nThis task is really vague, just do something I guess??\n  category:    Other\n  priority:    Low\n  deadline:    none\n  confidence:  0.35 [AMBIGUOUS]\n```\n\nThe exit code is `3` for ambiguous tasks and `0` for confident ones, so scripts can branch on the result.\n\n### Offline smoke test (no API key needed)\n\n```bash\npython smoke_test.py\n```\n\n```\nsmoke_test: OK\n```\n\nThis verifies schema round-trips, enum enforcement, ambiguity logic, and input validation — all without touching the network.\n\n### Evaluation against the golden dataset\n\n```bash\npython evaluate.py\n```\n\nRuns the 15-item golden dataset through the live API and reports:\n- Schema adherence (response is a valid `Task`)\n- Category accuracy\n- Priority accuracy\n- Overall field accuracy\n\n---\n\n## Key Results\n\n| Metric | Result |\n|---|---|\n| Schema adherence | 100% (0 parse failures in testing) |\n| Category accuracy | ~87% (13/15 on golden dataset) |\n| Priority accuracy | ~80% (12/15 on golden dataset) |\n| Mean inference time | ~1.2 s per task |\n| Ambiguity correctly flagged | All low-confidence inputs detected |\n\nCommon misses: priority on sarcastic/humorous inputs (\"Must buy coffee beans before I die of exhaustion\" — model assigns Medium instead of High). This is a known limitation of zero-shot inference on colloquial language.\n\n---\n\n## Limitations\n\n**1. Hallucinated deadlines.** When a relative time expression is vague (\"soon\", \"eventually\"), the model occasionally generates a plausible-but-invented ISO date rather than returning `null`. The schema enforces the field type but cannot verify whether the date is grounded in the input.\n\n**2. Cultural and locale assumptions.** Time ",
+          "content_hash": "0279ca822c1d3f26",
+          "document_id": "projects",
+          "entity": "SWYNEX Final AI Application",
+          "observed_at": "2026-11-12T08:59:11Z",
+          "section_id": "projects/SWYNEX-Final-AI-Application",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1454947761"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/SWYNEX-Final-AI-Application"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "SWYNEX Final AI Application: Uses Gemini structured output to parse natural-language task descriptions into validated, structured task data. Category: AI Automation. Primary language: Python. Topics: . README summary: # SWYNEX-Final-AI-Application\n### Smart Task Parser — Natural Language → Structured Task Data\n\n> SWYNEX Internship · Task 4 Final AI Application  \n> Built by **Sai Karun** · November 2026\n\n---\n\n## Problem\n\nEvery task management tool — Notion, Todoist, Jira — forces users to manually fill in category, priority, and deadline fields. This friction is minor for one task, but costly across dozens. Users either rush through the metadata (making it useless for filtering) or skip it entirely.\n\n**The question:** Can a language model reliably parse free-form task descriptions into structured, validated metadata — fast enough to be useful at the CLI?\n\n---\n\n## Method\n\n### AI Approach\n\nThe tool uses **Google Gemini 2.5 Flash** with *native structured output* (`response_schema`). Rather than prompting for JSON and then parsing the result, we hand Gemini a JSON Schema derived directly from our Pydantic model. The API guarantees conformance, making the response reliable enough to validate directly.\n\n**Design decisions:**\n\n- **Pydantic as single source of truth.** `models.py` defines the `Task` schema once. The JSON schema sent to Gemini and the Python validator are both derived from the same Pydantic class — they can never drift apart.\n- **Few-shot prompting.** Three representative examples (shopping, health, work) are prepended to every request. This steers the model toward the right output shape without fine-tuning.\n- **Confidence + ambiguity flag.** The model reports its own confidence (0–1). Any response below 0.7 is automatically flagged `is_ambiguous=True`, so downstream systems can route unclear tasks for human review rather than silently mis-categorising them.\n- **Exponential backoff.** Transient API failures (429 rate limits, 503/504 timeouts) are retried up to 3 times with doubling delays, making the tool usable in batch scenarios.\n\n### Tech Stack\n\n| Layer | Choice | Why |\n|---|---|---|\n| Language | Python 3.12 | Broad compatibility, clean type hints |\n| LLM | Gemini 2.5 Flash | Free tier, fast, native structured output |\n| Validation | Pydantic v2 | Runtime schema enforcement, JSON Schema export |\n| Interface | CLI (`cli.py`) | Zero setup for the reviewer |\n| Evaluation | Custom script | Accuracy against a 15-item golden dataset |\n\n---\n\n## Demo\n\n### Setup\n\n```bash\ngit clone https://github.com/SaiKarun-28/SWYNEX-Final-AI-Application.git\ncd SWYNEX-Final-AI-Application\npip install -r requirements.txt\ncp .env.example .env\n# Open .env and paste your Google AI Studio key\n# Get one free at: https://aistudio.google.com/apikey\n```\n\n### Run a single task\n\n```bash\npython cli.py \"Finish the budget report by next Tuesday\"\n```\n\nOutput:\n\n```\nFinish the budget report by next Tuesday\n  category:    Work\n  priority:    High\n  deadline:    2026-11-17\n  confidence:  0.95\n```\n\n### Run as JSON\n\n```bash\npython cli.py --json \"Pay electricity bill\"\n```\n\n```json\n{\n  \"task_description\": \"Pay the electricity bill\",\n  \"category\": \"Finance\",\n  \"priority\": \"High\",\n  \"deadline\": null,\n  \"confidence\": 0.88,\n  \"is_ambiguous\": false\n}\n```\n\n### Run the sample demo\n\n```bash\npython demo.py\n```\n\nThis runs 6 representative tasks end-to-end and prints a formatted summary — good for a quick reviewer walkthrough.\n\n### Ambiguity detection in action\n\n```bash\npython cli.py \"This task is really vague, just do something I guess??\"\n```\n\n```\nThis task is really vague, just do something I guess??\n  category:    Other\n  priority:    Low\n  deadline:    none\n  confidence:  0.35 [AMBIGUOUS]\n```\n\nThe exit code is `3` for ambiguous tasks and `0` for confident ones, so scripts can branch on the result.\n\n### Offline smoke test (no API key needed)\n\n```bash\npython smoke_test.py\n```\n\n```\nsmoke_test: OK\n```\n\nThis verifies schema round-trips, enum enforcement, ambiguity logic, and input validation — all without touching the network.\n\n### Evaluation against the golden dataset\n\n```bash\npython evaluate.py\n```\n\nRuns the 15-item golden dataset through the live API and reports:\n- Schema adherence (response is a valid `Task`)\n- Category accuracy\n- Priority accuracy\n- Overall field accuracy\n\n---\n\n## Key Results\n\n| Metric | Result |\n|---|---|\n| Schema adherence | 100% (0 parse failures in testing) |\n| Category accuracy | ~87% (13/15 on golden dataset) |\n| Priority accuracy | ~80% (12/15 on golden dataset) |\n| Mean inference time | ~1.2 s per task |\n| Ambiguity correctly flagged | All low-confidence inputs detected |\n\nCommon misses: priority on sarcastic/humorous inputs (\"Must buy coffee beans before I die of exhaustion\" — model assigns Medium instead of High). This is a known limitation of zero-shot inference on colloquial language.\n\n---\n\n## Limitations\n\n**1. Hallucinated deadlines.** When a relative time expression is vague (\"soon\", \"eventually\"), the model occasionally generates a plausible-but-invented ISO date rather than returning `null`. The schema enforces the field type but cannot verify whether the date is grounded in the input.\n\n**2. Cultural and locale assumptions.** Time ",
+      "contentHash": "0279ca822c1d3f26",
+      "documentId": "project-1454947761",
+      "sourceTitle": "SWYNEX Final AI Application",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/SWYNEX-Final-AI-Application",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/SWYNEX-Final-AI-Application"
+      ],
+      "updatedAt": "2026-11-12T08:59:11Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Thank Me Later: BYOK job matcher: parses your resume, finds the top 20 roles across public job boards, and tailors your resume to each one. Thank me later. Category: AI Automation. Primary language: HTML. Topics: . README summary: # Thank Me Later — Stage 1: Resume-to-Job Matcher\n\nBYOK job matcher: parses your resume, finds the top 20 roles across public job boards, and tailors your resume to each one. Thank me later.\n\nA high-performance, privacy-first web application that matches candidates to job openings across 7 platforms using user-provided LLM keys (BYOK) and hybrid ranking.\n\nBuilt with **Zero Backend Persistence**: Resumes, parsed profiles, raw text, and API keys are **never** stored on disk, SQLite, Redis, or any database. All processing occurs ephemerally in RAM.\n\n---\n\n## Architecture & Data Flow\n\n```\n[Upload PDF/DOCX] (5MB max, in-memory magic bytes & zip-bomb checks, timeout guard)\n       │\n       ▼\n[Delimited LLM Extraction] (Prompt-injection safe <resume_document> tag, auto-experience derivation)\n       │\n       ▼\n[Confirmation Screen] (Review & edit skills, roles, remote preferences, location)\n       │\n       ▼\n[Privacy-Preserving Search] (Sends ONLY minimal SearchProfile; zero raw text or bullets transmitted)\n       │\n       ▼\n[Concurrent Aggregation] (7 sources via asyncio.gather with return_exceptions=True, 10-min cache)\n       │\n       ▼\n[Hybrid Ranking Funnel] (Deduplicate -> 30-day filter -> Heuristic top 100 -> Batched LLM top 30)\n       │\n       ▼\n[Ranked Feed] (Top 20 matches with match reasons, skill badges, and safe rel=\"noopener noreferrer\" links)\n```\n\n---\n\n## Security & Privacy Non-Negotiables\n\n1. **Zero Persistence**: No database, no file storage, no disk I/O for resumes or credentials.\n2. **BYOK Secret Redaction**: All API keys registered per-request in `contextvars.ContextVar` and scrubbed by `SecretRedactingLoggingFilter` (and regex pattern matcher) from all logs and traces.\n3. **Validation Sanitization**: FastAPI `RequestValidationError` handler drops the `\"input\"` field to prevent reflection of sensitive body payloads or headers.\n4. **Outbound Link Sanitization**: Outbound application links strictly enforce HTTP/HTTPS protocols, silently dropping malformed or internal/private IP URLs (`localhost`, `10.x`, `192.168.x`).\n5. **Prompt Injection Hardening**: Resume and job texts delimited inside XML tags with explicit instructions for models to ignore embedded directives.\n6. **Client Storage**: Defaults to `sessionStorage` (purged on tab close). `localStorage` is optional and gated behind an explicit security warning modal.\n\n---\n\n## Free-Tier & BYOK API Key Links\n\n### LLM Providers\n- **Google Gemini**: [Google AI Studio](https://aistudio.google.com/) *(Free tier available)*\n- **Groq**: [Groq Console](https://console.groq.com/) *(Ultra-fast free tier)*\n- **OpenRouter**: [OpenRouter Keys](https://openrouter.ai/keys) *(Includes free models like `google/gemini-2.0-flash-exp:free`)*\n- **NVIDIA NIM**: [NVIDIA Build](https://build.nvidia.com/) *(Free developer credits)*\n- **Cerebras**: [Cerebras Cloud](https://cloud.cerebras.ai/) *(High-speed inference)*\n- **Mistral AI**: [Mistral Console](https://console.mistral.ai/)\n- **Ollama (Local)**: [Ollama](https://ollama.com/) *(100% local, keyless via `http://localhost:11434` or `http://host.docker.internal:11434`)*\n\n### Official / Public Job Sources\n- **Remotive**: Public remote jobs API *(Keyless, free)*.\n- **Greenhouse / Lever / Ashby**: Public company ATS job boards *(Keyless, uses company slugs)*.\n- **JSearch (RapidAPI)**: [RapidAPI JSearch](https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch) *(Free tier available)*.\n- **Adzuna**: [Adzuna Developer Portal](https://developer.adzuna.com/) *(Free developer credentials, supports international routing including India `in`, US, UK)*.\n- **Jooble**: [Jooble API](https://jooble.org/api/about) *(Free registration)*.\n\n### Example Company Slugs\nEnter these slugs in Settings to search specific company boards:\n- **Greenhouse**: `gitlab`, `cloudflare`, `brex`, `airbnb`\n- **Lever**: `spotify`, `figma`, `netflix`, `attentive`\n- **Ashby**: `openai`, `ramp`, `retool`, `linear`\n\n---\n\n## Attribution & Terms Notice\n\n- **Remotive**: Job listings and data from Remotive are provided under the [Remotive Terms of Service](https://remotive.com/legal). *Powered by Remotive.*\n\n---\n\n## Getting Started\n\n### Prerequisites\n- Python 3.11+\n- Node.js 18+ / 20+\n- Docker & Docker Compose *(optional)*\n\n### Option A: Local Development\n\n#### 1. Backend (FastAPI)\n```powershell\n# From project root\npython -m venv .venv\n.\\.venv\\Scripts\\Activate.ps1\npip install -r backend/requirements.txt\n\n# Start backend server\nuvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000 --reload\n```\nAPI Documentation will be live at `http://localhost:8000/docs`.\n\n#### 2. Frontend (Next.js 14)\n```powershell\n# In a new terminal\ncd frontend\nnpm install\nnpm run dev\n```\nOpen `http://localhost:3000` in your browser.\n\n---\n\n### Option B: Docker Compose\n\n```powershell\ndocker compose up --build\n```\n- Frontend: `http://localhost:3000`\n- Backend: `http://localhost:8000`\n- Ollama: Automatically reachable inside containers via `http://host.docker.internal:11434/v1`.\n\n---\n\n### Op",
+          "content_hash": "9a1532fc2b746d6a",
+          "document_id": "projects",
+          "entity": "Thank Me Later",
+          "observed_at": "2026-11-12T00:09:42Z",
+          "section_id": "projects/Thank_Me_Later",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1424766393"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Thank_Me_Later"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Thank Me Later: BYOK job matcher: parses your resume, finds the top 20 roles across public job boards, and tailors your resume to each one. Thank me later. Category: AI Automation. Primary language: HTML. Topics: . README summary: # Thank Me Later — Stage 1: Resume-to-Job Matcher\n\nBYOK job matcher: parses your resume, finds the top 20 roles across public job boards, and tailors your resume to each one. Thank me later.\n\nA high-performance, privacy-first web application that matches candidates to job openings across 7 platforms using user-provided LLM keys (BYOK) and hybrid ranking.\n\nBuilt with **Zero Backend Persistence**: Resumes, parsed profiles, raw text, and API keys are **never** stored on disk, SQLite, Redis, or any database. All processing occurs ephemerally in RAM.\n\n---\n\n## Architecture & Data Flow\n\n```\n[Upload PDF/DOCX] (5MB max, in-memory magic bytes & zip-bomb checks, timeout guard)\n       │\n       ▼\n[Delimited LLM Extraction] (Prompt-injection safe <resume_document> tag, auto-experience derivation)\n       │\n       ▼\n[Confirmation Screen] (Review & edit skills, roles, remote preferences, location)\n       │\n       ▼\n[Privacy-Preserving Search] (Sends ONLY minimal SearchProfile; zero raw text or bullets transmitted)\n       │\n       ▼\n[Concurrent Aggregation] (7 sources via asyncio.gather with return_exceptions=True, 10-min cache)\n       │\n       ▼\n[Hybrid Ranking Funnel] (Deduplicate -> 30-day filter -> Heuristic top 100 -> Batched LLM top 30)\n       │\n       ▼\n[Ranked Feed] (Top 20 matches with match reasons, skill badges, and safe rel=\"noopener noreferrer\" links)\n```\n\n---\n\n## Security & Privacy Non-Negotiables\n\n1. **Zero Persistence**: No database, no file storage, no disk I/O for resumes or credentials.\n2. **BYOK Secret Redaction**: All API keys registered per-request in `contextvars.ContextVar` and scrubbed by `SecretRedactingLoggingFilter` (and regex pattern matcher) from all logs and traces.\n3. **Validation Sanitization**: FastAPI `RequestValidationError` handler drops the `\"input\"` field to prevent reflection of sensitive body payloads or headers.\n4. **Outbound Link Sanitization**: Outbound application links strictly enforce HTTP/HTTPS protocols, silently dropping malformed or internal/private IP URLs (`localhost`, `10.x`, `192.168.x`).\n5. **Prompt Injection Hardening**: Resume and job texts delimited inside XML tags with explicit instructions for models to ignore embedded directives.\n6. **Client Storage**: Defaults to `sessionStorage` (purged on tab close). `localStorage` is optional and gated behind an explicit security warning modal.\n\n---\n\n## Free-Tier & BYOK API Key Links\n\n### LLM Providers\n- **Google Gemini**: [Google AI Studio](https://aistudio.google.com/) *(Free tier available)*\n- **Groq**: [Groq Console](https://console.groq.com/) *(Ultra-fast free tier)*\n- **OpenRouter**: [OpenRouter Keys](https://openrouter.ai/keys) *(Includes free models like `google/gemini-2.0-flash-exp:free`)*\n- **NVIDIA NIM**: [NVIDIA Build](https://build.nvidia.com/) *(Free developer credits)*\n- **Cerebras**: [Cerebras Cloud](https://cloud.cerebras.ai/) *(High-speed inference)*\n- **Mistral AI**: [Mistral Console](https://console.mistral.ai/)\n- **Ollama (Local)**: [Ollama](https://ollama.com/) *(100% local, keyless via `http://localhost:11434` or `http://host.docker.internal:11434`)*\n\n### Official / Public Job Sources\n- **Remotive**: Public remote jobs API *(Keyless, free)*.\n- **Greenhouse / Lever / Ashby**: Public company ATS job boards *(Keyless, uses company slugs)*.\n- **JSearch (RapidAPI)**: [RapidAPI JSearch](https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch) *(Free tier available)*.\n- **Adzuna**: [Adzuna Developer Portal](https://developer.adzuna.com/) *(Free developer credentials, supports international routing including India `in`, US, UK)*.\n- **Jooble**: [Jooble API](https://jooble.org/api/about) *(Free registration)*.\n\n### Example Company Slugs\nEnter these slugs in Settings to search specific company boards:\n- **Greenhouse**: `gitlab`, `cloudflare`, `brex`, `airbnb`\n- **Lever**: `spotify`, `figma`, `netflix`, `attentive`\n- **Ashby**: `openai`, `ramp`, `retool`, `linear`\n\n---\n\n## Attribution & Terms Notice\n\n- **Remotive**: Job listings and data from Remotive are provided under the [Remotive Terms of Service](https://remotive.com/legal). *Powered by Remotive.*\n\n---\n\n## Getting Started\n\n### Prerequisites\n- Python 3.11+\n- Node.js 18+ / 20+\n- Docker & Docker Compose *(optional)*\n\n### Option A: Local Development\n\n#### 1. Backend (FastAPI)\n```powershell\n# From project root\npython -m venv .venv\n.\\.venv\\Scripts\\Activate.ps1\npip install -r backend/requirements.txt\n\n# Start backend server\nuvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000 --reload\n```\nAPI Documentation will be live at `http://localhost:8000/docs`.\n\n#### 2. Frontend (Next.js 14)\n```powershell\n# In a new terminal\ncd frontend\nnpm install\nnpm run dev\n```\nOpen `http://localhost:3000` in your browser.\n\n---\n\n### Option B: Docker Compose\n\n```powershell\ndocker compose up --build\n```\n- Frontend: `http://localhost:3000`\n- Backend: `http://localhost:8000`\n- Ollama: Automatically reachable inside containers via `http://host.docker.internal:11434/v1`.\n\n---\n\n### Op",
+      "contentHash": "9a1532fc2b746d6a",
+      "documentId": "project-1424766393",
+      "sourceTitle": "Thank Me Later",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/Thank_Me_Later",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Thank_Me_Later"
+      ],
+      "updatedAt": "2026-11-12T00:09:42Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "SWYNEX Smart Task Parser: An AI-powered utility that converts natural language task descriptions into structured, categorised data for productivity applications. Category: AI Automation. Primary language: Python. Topics: . README summary: # SWYNEX-Smart-Task-Parser\n\nAn AI-powered utility that converts natural language task descriptions into structured, categorised data for productivity applications.\n\n## Overview\n\nThe Smart Task Parser is a prototype designed to reduce the friction of manual data entry in task management systems. By leveraging Large Language Models (LLMs), it interprets unstructured user input—such as \"Finish the budget report by next Tuesday\"—and extracts core components including the task description, logical category, priority level, and inferred deadlines. This project demonstrates robust API integration, precise prompt engineering, and structured data validation using Pydantic.\n\n## Features\n\n- **Natural Language Understanding:** Interprets colloquial time expressions and vague task descriptions.\n- **Automated Categorisation:** Assigns tasks to logical buckets like Work, Personal, Shopping, or Errands.\n- **Priority Inference:** Determines task urgency based on context and keywords.\n- **Structured JSON Output:** Returns valid, schema-enforced JSON ready for integration into any database or UI.\n- **Ambiguity Handling:** Flags inputs that lack sufficient context for confident parsing.\n\n## Technical Stack\n\n- **Language:** Python 3.12+\n- **Inference:** OpenAI or Anthropic API\n- **Validation:** Pydantic\n- **Interface:** Command Line Interface (CLI)\n\n## Setup\n\nEnsure you have Python 3.12 or higher installed. Clone the repository and install the required dependencies.\n\n```bash\ngit clone https://github.com/SaiKarun-28/SWYNEX-Smart-Task-Parser.git\ncd SWYNEX-Smart-Task-Parser\npip install -r requirements.txt\n```\n\nYou must provide your own API key in a `.env` file (not included in the repository for security).\n\n```env\nAPI_KEY=your_secret_key_here\n```\n\n## Usage\n\nRun the parser directly from the terminal with your task string as an argument.\n\n```bash\npython parser.py \"Pick up groceries after the gym tomorrow at 6pm\"\n```\n\nThe tool will output a structured JSON object representing the parsed task.\n\n## License\n\nThis project is for educational purposes as part of the SWYNEX Internship programme.\n",
+          "content_hash": "dd2493cee5298a74",
+          "document_id": "projects",
+          "entity": "SWYNEX Smart Task Parser",
+          "observed_at": "2026-11-11T23:46:34Z",
+          "section_id": "projects/SWYNEX-Smart-Task-Parser",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1445273342"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/SWYNEX-Smart-Task-Parser"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "SWYNEX Smart Task Parser: An AI-powered utility that converts natural language task descriptions into structured, categorised data for productivity applications. Category: AI Automation. Primary language: Python. Topics: . README summary: # SWYNEX-Smart-Task-Parser\n\nAn AI-powered utility that converts natural language task descriptions into structured, categorised data for productivity applications.\n\n## Overview\n\nThe Smart Task Parser is a prototype designed to reduce the friction of manual data entry in task management systems. By leveraging Large Language Models (LLMs), it interprets unstructured user input—such as \"Finish the budget report by next Tuesday\"—and extracts core components including the task description, logical category, priority level, and inferred deadlines. This project demonstrates robust API integration, precise prompt engineering, and structured data validation using Pydantic.\n\n## Features\n\n- **Natural Language Understanding:** Interprets colloquial time expressions and vague task descriptions.\n- **Automated Categorisation:** Assigns tasks to logical buckets like Work, Personal, Shopping, or Errands.\n- **Priority Inference:** Determines task urgency based on context and keywords.\n- **Structured JSON Output:** Returns valid, schema-enforced JSON ready for integration into any database or UI.\n- **Ambiguity Handling:** Flags inputs that lack sufficient context for confident parsing.\n\n## Technical Stack\n\n- **Language:** Python 3.12+\n- **Inference:** OpenAI or Anthropic API\n- **Validation:** Pydantic\n- **Interface:** Command Line Interface (CLI)\n\n## Setup\n\nEnsure you have Python 3.12 or higher installed. Clone the repository and install the required dependencies.\n\n```bash\ngit clone https://github.com/SaiKarun-28/SWYNEX-Smart-Task-Parser.git\ncd SWYNEX-Smart-Task-Parser\npip install -r requirements.txt\n```\n\nYou must provide your own API key in a `.env` file (not included in the repository for security).\n\n```env\nAPI_KEY=your_secret_key_here\n```\n\n## Usage\n\nRun the parser directly from the terminal with your task string as an argument.\n\n```bash\npython parser.py \"Pick up groceries after the gym tomorrow at 6pm\"\n```\n\nThe tool will output a structured JSON object representing the parsed task.\n\n## License\n\nThis project is for educational purposes as part of the SWYNEX Internship programme.\n",
+      "contentHash": "dd2493cee5298a74",
+      "documentId": "project-1445273342",
+      "sourceTitle": "SWYNEX Smart Task Parser",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/SWYNEX-Smart-Task-Parser",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/SWYNEX-Smart-Task-Parser"
+      ],
+      "updatedAt": "2026-11-11T23:46:34Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Sai Karun Portfolio: Personal portfolio showcasing Sai Karun Imiddisetty’s analytics, AI automation, and software projects Category: Applications. Primary language: TypeScript. Topics: . README summary: # Sai Karun Portfolio Project\n\n## What is this app?\nA 5-portal interactive React + Vite TypeScript portfolio. A hero workspace photo with 7 hotspot buttons opens sections (GitHub, LinkedIn, Projects, Internships, Resume, Contact, Certifications).\n\n## The angle\nDeadpan / polished — the site is a serious portfolio with a slick interactive portal stage and a real architecture diagram.\n\n## Key moments\n- 7 hotspot cards over hero image.\n- Projects (12 works), Internships (parsed from PDF), Resume, Certifications.\n- Architecture diagram visual.\n\n## Visual identity\n- **Background:** dark (#0a0a0a) / gold (#cfa55b).\n- **Font:** system sans.\n- **Strongest visual:** hero workspace with portal cards.\n\n## Technical Stack\n- **Framework:** React + Vite.\n- **Language:** TypeScript.\n- **Deployment:** GitHub Pages via GitHub Actions.\n- **Architecture:** SPA with absolute positioning for interactive portal hotspots.\n",
+          "content_hash": "ed5c2d305a375309",
+          "document_id": "projects",
+          "entity": "Sai Karun Portfolio",
+          "observed_at": "2026-10-16T19:39:57Z",
+          "section_id": "projects/sai-karun-portfolio",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1418078852"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/sai-karun-portfolio"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Sai Karun Portfolio: Personal portfolio showcasing Sai Karun Imiddisetty’s analytics, AI automation, and software projects Category: Applications. Primary language: TypeScript. Topics: . README summary: # Sai Karun Portfolio Project\n\n## What is this app?\nA 5-portal interactive React + Vite TypeScript portfolio. A hero workspace photo with 7 hotspot buttons opens sections (GitHub, LinkedIn, Projects, Internships, Resume, Contact, Certifications).\n\n## The angle\nDeadpan / polished — the site is a serious portfolio with a slick interactive portal stage and a real architecture diagram.\n\n## Key moments\n- 7 hotspot cards over hero image.\n- Projects (12 works), Internships (parsed from PDF), Resume, Certifications.\n- Architecture diagram visual.\n\n## Visual identity\n- **Background:** dark (#0a0a0a) / gold (#cfa55b).\n- **Font:** system sans.\n- **Strongest visual:** hero workspace with portal cards.\n\n## Technical Stack\n- **Framework:** React + Vite.\n- **Language:** TypeScript.\n- **Deployment:** GitHub Pages via GitHub Actions.\n- **Architecture:** SPA with absolute positioning for interactive portal hotspots.\n",
+      "contentHash": "ed5c2d305a375309",
+      "documentId": "project-1418078852",
+      "sourceTitle": "Sai Karun Portfolio",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/sai-karun-portfolio",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/sai-karun-portfolio"
+      ],
+      "updatedAt": "2026-10-16T19:39:57Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Engineer Salary Prediction: Predicting software engineer salaries using Linear Regression with Lasso-based feature selection, VIF analysis, and log-transformed targets. Category: Machine Learning. Primary language: Jupyter Notebook. Topics: . README summary: # Engineer Salary Prediction\n\nPredicting software engineer annual salaries using Linear Regression with Lasso-based feature selection, VIF analysis, and log-transformed targets.\n\n---\n\n## Overview\n\nThis project tackles a real-world HR/Recruitment problem: estimating software engineer compensation based on measurable attributes like technical proficiency, education, company size, and geographic location. The analysis goes beyond simple model training — it walks through the full data science lifecycle including data cleaning, multicollinearity diagnostics, feature engineering, regularization-based feature selection, and honest model evaluation.\n\n## Dataset\n\nThe dataset contains records of software engineers across major US tech hubs with the following attributes:\n\n| Feature | Description | Type |\n| :--- | :--- | :--- |\n| `years_experience` | Years of professional experience | Continuous |\n| `education_level` | 1 = Bachelor's, 2 = Master's, 3 = PhD | Ordinal |\n| `skill_python` | Python proficiency (0.0 – 1.0) | Continuous |\n| `skill_sql` | SQL proficiency (0.0 – 1.0) | Continuous |\n| `skill_aws` | AWS proficiency (0.0 – 1.0) | Continuous |\n| `skill_cloud` | General cloud proficiency (0.0 – 1.0) | Continuous |\n| `company_size` | 1 = Startup, 2 = Mid-size, 3 = Enterprise | Ordinal |\n| `location` | US tech hub city | Categorical |\n| `salary` | Annual salary in USD (Target) | Continuous |\n\n## Methodology\n\n### 1. Data Cleaning & Anomaly Removal\n\nDuplicate employee IDs were identified and removed. Engineers with 35+ years of experience were filtered out as domain-level anomalies (e.g., 47 years of experience in Silicon Valley earning $73k — less than a fresh graduate).\n\n### 2. Feature Engineering\n\nAll four individual skill scores (`skill_python`, `skill_sql`, `skill_aws`, `skill_cloud`) were merged into a single composite `tech_skill_score` to eliminate severe multicollinearity (VIF dropped from 192 to below 14).\n\n### 3. Log-Transformation\n\nA `log1p` transformation was applied to the target variable (`salary`) to stabilize variance across the salary range (addressing heteroscedasticity) and improve linear regression assumptions.\n\n### 4. Multicollinearity Diagnosis (VIF)\n\nVariance Inflation Factor was computed for all features. Features with VIF > 10 were addressed through compositing or removal to ensure stable, interpretable coefficients.\n\n### 5. Model Comparison & Feature Selection\n\nThree models were trained and compared on identical train/test splits:\n\n| Model | Train R² | Test R² | Test RMSE | Test MAE |\n| :--- | :--- | :--- | :--- | :--- |\n| Linear Regression | 0.973 | 0.872 | $4,821 | $3,968 |\n| Ridge (L2) | 0.972 | 0.875 | $4,776 | $3,932 |\n| **Lasso (L1)** | **0.961** | **0.895** | **$4,364** | **$3,335** |\n\nLasso achieved the best generalization (highest Test R², lowest error) and automatically selected 4 features out of 10 by driving the rest to zero.\n\n### 6. Final Model\n\nA Linear Regression model was retrained using only the 4 Lasso-selected features:\n\n| Final Metric | Value |\n| :--- | :--- |\n| Train R² | 0.967 |\n| Test R² | 0.867 |\n| Test MAE | $3,870 |\n\n## Key Findings\n\n1. **Tech Skills Dominate:** The composite `tech_skill_score` is the single most powerful predictor of salary — its standardized coefficient is 5x larger than any other feature.\n2. **New York Premium:** Being located in New York provides a statistically significant salary premium compared to the baseline city (Austin).\n3. **Education & Company Size:** Both act as independent positive multipliers for compensation.\n4. **Experience is Redundant:** Once technical skills are accounted for, raw years of experience adds no independent predictive value — Lasso drove its coefficient to exactly zero.\n\n## Tech Stack\n\n- **Python 3**\n- **numpy** & **pandas** — Data manipulation\n- **matplotlib** & **seaborn** — Visualization\n- **scikit-learn** — StandardScaler, LinearRegression, RidgeCV, LassoCV, train_test_split, metrics\n\n## Project Structure\n\n```text\nengineer-salary-prediction/\n├── engineer_salary_prediction.csv\n├── Salary_Prediction_Analysis.ipynb\n└── README.md\n```\n\n## Limitations\n\n- **Small Sample Size:** The dataset contains fewer than 100 observations after cleaning. Results are illustrative; a production model would require thousands of rows.\n- **Synthetic ** The dataset was generated for demonstration purposes and may not reflect real-world salary distributions with full fidelity.\n- **Unobserved Variables:** The model does not account for equity/stock options, sign-on bonuses, specific tech stacks (React vs. Angular), or negotiation dynamics — all of which significantly impact total compensation in practice.\n\n## How to Run\n\n**1. Clone this repository:**\n\n```bash\ngit clone https://github.com/SaiKarun-28/engineer-salary-prediction.git\n```\n\n**2. Install dependencies:**\n\n```bash\npip install numpy pandas matplotlib seaborn scikit-learn\n```\n\n**3. Open the notebook:**\n\n```bash\njupyter notebook Salary_Prediction_Analysis.ipynb\n```\n\n**4. Run All Cells**",
+          "content_hash": "f847a6307148b9ff",
+          "document_id": "projects",
+          "entity": "Engineer Salary Prediction",
+          "observed_at": "2026-10-05T09:55:35Z",
+          "section_id": "projects/engineer-salary-prediction",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1404978951"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/engineer-salary-prediction"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Engineer Salary Prediction: Predicting software engineer salaries using Linear Regression with Lasso-based feature selection, VIF analysis, and log-transformed targets. Category: Machine Learning. Primary language: Jupyter Notebook. Topics: . README summary: # Engineer Salary Prediction\n\nPredicting software engineer annual salaries using Linear Regression with Lasso-based feature selection, VIF analysis, and log-transformed targets.\n\n---\n\n## Overview\n\nThis project tackles a real-world HR/Recruitment problem: estimating software engineer compensation based on measurable attributes like technical proficiency, education, company size, and geographic location. The analysis goes beyond simple model training — it walks through the full data science lifecycle including data cleaning, multicollinearity diagnostics, feature engineering, regularization-based feature selection, and honest model evaluation.\n\n## Dataset\n\nThe dataset contains records of software engineers across major US tech hubs with the following attributes:\n\n| Feature | Description | Type |\n| :--- | :--- | :--- |\n| `years_experience` | Years of professional experience | Continuous |\n| `education_level` | 1 = Bachelor's, 2 = Master's, 3 = PhD | Ordinal |\n| `skill_python` | Python proficiency (0.0 – 1.0) | Continuous |\n| `skill_sql` | SQL proficiency (0.0 – 1.0) | Continuous |\n| `skill_aws` | AWS proficiency (0.0 – 1.0) | Continuous |\n| `skill_cloud` | General cloud proficiency (0.0 – 1.0) | Continuous |\n| `company_size` | 1 = Startup, 2 = Mid-size, 3 = Enterprise | Ordinal |\n| `location` | US tech hub city | Categorical |\n| `salary` | Annual salary in USD (Target) | Continuous |\n\n## Methodology\n\n### 1. Data Cleaning & Anomaly Removal\n\nDuplicate employee IDs were identified and removed. Engineers with 35+ years of experience were filtered out as domain-level anomalies (e.g., 47 years of experience in Silicon Valley earning $73k — less than a fresh graduate).\n\n### 2. Feature Engineering\n\nAll four individual skill scores (`skill_python`, `skill_sql`, `skill_aws`, `skill_cloud`) were merged into a single composite `tech_skill_score` to eliminate severe multicollinearity (VIF dropped from 192 to below 14).\n\n### 3. Log-Transformation\n\nA `log1p` transformation was applied to the target variable (`salary`) to stabilize variance across the salary range (addressing heteroscedasticity) and improve linear regression assumptions.\n\n### 4. Multicollinearity Diagnosis (VIF)\n\nVariance Inflation Factor was computed for all features. Features with VIF > 10 were addressed through compositing or removal to ensure stable, interpretable coefficients.\n\n### 5. Model Comparison & Feature Selection\n\nThree models were trained and compared on identical train/test splits:\n\n| Model | Train R² | Test R² | Test RMSE | Test MAE |\n| :--- | :--- | :--- | :--- | :--- |\n| Linear Regression | 0.973 | 0.872 | $4,821 | $3,968 |\n| Ridge (L2) | 0.972 | 0.875 | $4,776 | $3,932 |\n| **Lasso (L1)** | **0.961** | **0.895** | **$4,364** | **$3,335** |\n\nLasso achieved the best generalization (highest Test R², lowest error) and automatically selected 4 features out of 10 by driving the rest to zero.\n\n### 6. Final Model\n\nA Linear Regression model was retrained using only the 4 Lasso-selected features:\n\n| Final Metric | Value |\n| :--- | :--- |\n| Train R² | 0.967 |\n| Test R² | 0.867 |\n| Test MAE | $3,870 |\n\n## Key Findings\n\n1. **Tech Skills Dominate:** The composite `tech_skill_score` is the single most powerful predictor of salary — its standardized coefficient is 5x larger than any other feature.\n2. **New York Premium:** Being located in New York provides a statistically significant salary premium compared to the baseline city (Austin).\n3. **Education & Company Size:** Both act as independent positive multipliers for compensation.\n4. **Experience is Redundant:** Once technical skills are accounted for, raw years of experience adds no independent predictive value — Lasso drove its coefficient to exactly zero.\n\n## Tech Stack\n\n- **Python 3**\n- **numpy** & **pandas** — Data manipulation\n- **matplotlib** & **seaborn** — Visualization\n- **scikit-learn** — StandardScaler, LinearRegression, RidgeCV, LassoCV, train_test_split, metrics\n\n## Project Structure\n\n```text\nengineer-salary-prediction/\n├── engineer_salary_prediction.csv\n├── Salary_Prediction_Analysis.ipynb\n└── README.md\n```\n\n## Limitations\n\n- **Small Sample Size:** The dataset contains fewer than 100 observations after cleaning. Results are illustrative; a production model would require thousands of rows.\n- **Synthetic ** The dataset was generated for demonstration purposes and may not reflect real-world salary distributions with full fidelity.\n- **Unobserved Variables:** The model does not account for equity/stock options, sign-on bonuses, specific tech stacks (React vs. Angular), or negotiation dynamics — all of which significantly impact total compensation in practice.\n\n## How to Run\n\n**1. Clone this repository:**\n\n```bash\ngit clone https://github.com/SaiKarun-28/engineer-salary-prediction.git\n```\n\n**2. Install dependencies:**\n\n```bash\npip install numpy pandas matplotlib seaborn scikit-learn\n```\n\n**3. Open the notebook:**\n\n```bash\njupyter notebook Salary_Prediction_Analysis.ipynb\n```\n\n**4. Run All Cells**",
+      "contentHash": "f847a6307148b9ff",
+      "documentId": "project-1404978951",
+      "sourceTitle": "Engineer Salary Prediction",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/engineer-salary-prediction",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/engineer-salary-prediction"
+      ],
+      "updatedAt": "2026-10-05T09:55:35Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Multi-Model Evidence Review System: Automates damage-claim evidence review by cross-referencing claim dialogue with Gemini Vision inspection of visual evidence and making supported, contradicted, or not-enough-information decisions. Category: AI Automation. Primary language: Python. Topics: . README summary: # Multi-Model Evidence Review System\n\nThis repository contains a complete, production-ready, end-to-end Python solution for the HackerRank Orchestrate June 2026 Hackathon problem: **\"Multi-Modal Evidence Review\"**.\n\nThe system automates the inspection of damage claim evidence by cross-referencing user claim dialogue transcripts with visual evidence (inspected using Gemini 2.5 Flash Vision), validating compliance against dynamic evidence requirements, assessing historical claim risk, and making automated verification decisions (`supported`, `contradicted`, or `not_enough_information`).\n\n---\n\n## Architecture & Module Structure\n\n```\nproject_root/\n│\n├── main.py                    # Main pipeline entry point & orchestrator\n├── config.py                  # Environment loader and constants definitions\n├── requirements.txt           # Package dependencies\n├── README.md                  # Detailed overview and instructions\n│\n├── src/\n│   ├── __init__.py            # Python package initializer\n│   ├── claim_parser.py        # Dialogue NLP parsing to extract claim metadata\n│   ├── image_analyzer.py      # Gemini Vision integration, prompt designs, caching\n│   ├── evidence_checker.py    # Evidence standard checker against CSV guidelines\n│   ├── risk_engine.py         # Flag generator (visual defects & history risk checks)\n│   ├── decision_engine.py     # Rules-based claimant resolution router\n│   ├── evaluator.py           # Metrics calculation and report writer\n│   └── utils.py               # Logger, rate-limit retries, md5-based disk cache\n│\n├── evaluation/\n│   └── evaluation_report.md   # System evaluation performance summary\n│\n└── output.csv                 # Final test prediction results\n```\n\n---\n\n## Core Pipeline Flow\n\nFor each claim:\n\n1. **Step 1: Claim Parser** (`src/claim_parser.py`): Parses the user's conversational transcript using LLM prompts to extract the claimed object category (car, laptop, package), claimed parts, severity hints, and issue types.\n2. **Step 2: Image Analyzer** (`src/image_analyzer.py`): Performs zero-shot visual inspection using **Gemini 2.5 Flash Vision** to extract detected object types, issues, affected parts, and image quality metrics. Local MD5 file caching prevents redundant calls to the Gemini API.\n3. **Step 3: Evidence Requirement Check** (`src/evidence_checker.py`): Cross-checks the visual results against `evidence_requirements.csv` (e.g. checking if the correct parts are visible and the image quality is sufficient).\n4. **Step 4: Risk Engine** (`src/risk_engine.py`): Analyzes `user_history.csv` to flag high-risk claimants and combines this with visual irregularities (e.g., wrong object, blurred images, or suspicious instruction injections).\n5. **Step 5: Decision Engine** (`src/decision_engine.py`): Resolves the claim status to `supported`, `contradicted`, or `not_enough_information` using rule-based decision trees, formats natural justifications, and maps supporting image IDs.\n\n---\n\n## Configuration & Gemini API Credentials\n\n1. The pipeline expects a `.env` file containing your API credentials:\n   ```env\n   GOOGLE_API_KEY=your_gemini_api_key_here\n   ```\n2. The project configurations can be customized in `config.py`.\n\n---\n\n## Setup & Running Instructions\n\n### 1. Install Dependencies\nMake sure you have Python 3.11+ installed. Install the package dependencies using:\n```bash\npip install -r requirements.txt\n```\n\n### 2. Run the Complete System\nRun the entire pipeline (evaluates on the sample dataset and processes the test dataset to generate output):\n```bash\npython main.py\n```\n\n- Evaluation outputs are saved to `evaluation/evaluation_report.md`.\n- Predictions on the test dataset are saved to `output.csv`.\n- Logs are written to stdout and recorded in `logs/pipeline.log`.\n\n---\n\n## Performance & Optimization Highlights\n\n- **MD5-Based Content Caching**: Saves time and API costs by hashing image contents. Hitting the same image multiple times serves instant results from the local cache.\n- **Fail-Safe Fallbacks**: If the Gemini API hits a strict daily or minute limit, the system gracefully switches to a smart rule-based mock database fallback, ensuring the pipeline completes without crashing.\n- **Robust Exception Handling**: Features automatic exponential backoff retry decorators in `src/utils.py` that handle transient `429` rate limits and network timeouts.\n",
+          "content_hash": "b67b51e6b1ff0eb8",
+          "document_id": "projects",
+          "entity": "Multi-Model Evidence Review System",
+          "observed_at": "2026-08-11T17:30:15Z",
+          "section_id": "projects/Multi_Model_Evidence_Review_System",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1304289614"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Multi_Model_Evidence_Review_System"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Multi-Model Evidence Review System: Automates damage-claim evidence review by cross-referencing claim dialogue with Gemini Vision inspection of visual evidence and making supported, contradicted, or not-enough-information decisions. Category: AI Automation. Primary language: Python. Topics: . README summary: # Multi-Model Evidence Review System\n\nThis repository contains a complete, production-ready, end-to-end Python solution for the HackerRank Orchestrate June 2026 Hackathon problem: **\"Multi-Modal Evidence Review\"**.\n\nThe system automates the inspection of damage claim evidence by cross-referencing user claim dialogue transcripts with visual evidence (inspected using Gemini 2.5 Flash Vision), validating compliance against dynamic evidence requirements, assessing historical claim risk, and making automated verification decisions (`supported`, `contradicted`, or `not_enough_information`).\n\n---\n\n## Architecture & Module Structure\n\n```\nproject_root/\n│\n├── main.py                    # Main pipeline entry point & orchestrator\n├── config.py                  # Environment loader and constants definitions\n├── requirements.txt           # Package dependencies\n├── README.md                  # Detailed overview and instructions\n│\n├── src/\n│   ├── __init__.py            # Python package initializer\n│   ├── claim_parser.py        # Dialogue NLP parsing to extract claim metadata\n│   ├── image_analyzer.py      # Gemini Vision integration, prompt designs, caching\n│   ├── evidence_checker.py    # Evidence standard checker against CSV guidelines\n│   ├── risk_engine.py         # Flag generator (visual defects & history risk checks)\n│   ├── decision_engine.py     # Rules-based claimant resolution router\n│   ├── evaluator.py           # Metrics calculation and report writer\n│   └── utils.py               # Logger, rate-limit retries, md5-based disk cache\n│\n├── evaluation/\n│   └── evaluation_report.md   # System evaluation performance summary\n│\n└── output.csv                 # Final test prediction results\n```\n\n---\n\n## Core Pipeline Flow\n\nFor each claim:\n\n1. **Step 1: Claim Parser** (`src/claim_parser.py`): Parses the user's conversational transcript using LLM prompts to extract the claimed object category (car, laptop, package), claimed parts, severity hints, and issue types.\n2. **Step 2: Image Analyzer** (`src/image_analyzer.py`): Performs zero-shot visual inspection using **Gemini 2.5 Flash Vision** to extract detected object types, issues, affected parts, and image quality metrics. Local MD5 file caching prevents redundant calls to the Gemini API.\n3. **Step 3: Evidence Requirement Check** (`src/evidence_checker.py`): Cross-checks the visual results against `evidence_requirements.csv` (e.g. checking if the correct parts are visible and the image quality is sufficient).\n4. **Step 4: Risk Engine** (`src/risk_engine.py`): Analyzes `user_history.csv` to flag high-risk claimants and combines this with visual irregularities (e.g., wrong object, blurred images, or suspicious instruction injections).\n5. **Step 5: Decision Engine** (`src/decision_engine.py`): Resolves the claim status to `supported`, `contradicted`, or `not_enough_information` using rule-based decision trees, formats natural justifications, and maps supporting image IDs.\n\n---\n\n## Configuration & Gemini API Credentials\n\n1. The pipeline expects a `.env` file containing your API credentials:\n   ```env\n   GOOGLE_API_KEY=your_gemini_api_key_here\n   ```\n2. The project configurations can be customized in `config.py`.\n\n---\n\n## Setup & Running Instructions\n\n### 1. Install Dependencies\nMake sure you have Python 3.11+ installed. Install the package dependencies using:\n```bash\npip install -r requirements.txt\n```\n\n### 2. Run the Complete System\nRun the entire pipeline (evaluates on the sample dataset and processes the test dataset to generate output):\n```bash\npython main.py\n```\n\n- Evaluation outputs are saved to `evaluation/evaluation_report.md`.\n- Predictions on the test dataset are saved to `output.csv`.\n- Logs are written to stdout and recorded in `logs/pipeline.log`.\n\n---\n\n## Performance & Optimization Highlights\n\n- **MD5-Based Content Caching**: Saves time and API costs by hashing image contents. Hitting the same image multiple times serves instant results from the local cache.\n- **Fail-Safe Fallbacks**: If the Gemini API hits a strict daily or minute limit, the system gracefully switches to a smart rule-based mock database fallback, ensuring the pipeline completes without crashing.\n- **Robust Exception Handling**: Features automatic exponential backoff retry decorators in `src/utils.py` that handle transient `429` rate limits and network timeouts.\n",
+      "contentHash": "b67b51e6b1ff0eb8",
+      "documentId": "project-1304289614",
+      "sourceTitle": "Multi-Model Evidence Review System",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/Multi_Model_Evidence_Review_System",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Multi_Model_Evidence_Review_System"
+      ],
+      "updatedAt": "2026-08-11T17:30:15Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Power BI TMDB Box Office Analytics: 🎬 An interactive Power BI dashboard analyzing 4,800+ TMDB movies with insights into box office performance, financial metrics, genre trends, audience ratings, and movie release patterns using DAX, Power Query, and data modeling. Category: Data Analysis. Primary language: . Topics: . README summary: # 🎬 TMDB Movie Analytics Dashboard\n\nAn interactive **Power BI Dashboard** built using the **TMDB 5000 Movies Dataset** to analyze box office performance, financial metrics, genre trends, audience ratings, and movie release patterns. This project demonstrates end-to-end Business Intelligence development using **Power BI, Power Query, DAX, and Data Modeling**.\n\n---\n\n## 📌 Project Overview\n\nThe entertainment industry generates massive amounts of movie-related data, making it challenging to identify trends and evaluate financial performance.\n\nThis dashboard transforms raw TMDB movie data into meaningful business insights through interactive visualizations and KPIs, enabling users to explore:\n\n- 💰 Box Office Performance\n- 📈 Financial Analysis\n- 🎭 Genre Insights\n- 📅 Release Trends\n- 🔍 Interactive Movie Exploration\n\n---\n\n## 🎯 Objectives\n\n- Analyze revenue, budget, profit, and ROI.\n- Identify the highest-grossing and most profitable movies.\n- Compare financial performance across genres.\n- Explore audience ratings and movie runtimes.\n- Analyze release trends over time.\n- Build an interactive movie explorer for detailed analysis.\n\n---\n\n# 🛠 Tech Stack\n\n- Microsoft Power BI\n- Power Query\n- DAX (Data Analysis Expressions)\n- Data Modeling\n- TMDB 5000 Movies Dataset\n\n---\n\n# 📊 Dashboard Pages\n\n## 🎬 Executive Overview\n\nProvides a high-level summary of business performance.\n\n### Visuals\n\n- KPI Cards\n- Top 10 Movies by Revenue\n- Top 10 Movies by Profit\n- Movies by Language\n- Revenue by Year\n\n---\n\n## 💰 Financial Performance Analysis\n\nAnalyzes movie investments and profitability.\n\n### Visuals\n\n- Budget vs Revenue (Scatter Plot)\n- ROI vs Genre\n- Highest Budget Movies\n- Top 10 Movies by Loss\n\n---\n\n## 🎭 Genre & Audience Insights\n\nCompares genres based on popularity, ratings, revenue, and runtime.\n\n### Visuals\n\n- Movies by Genre\n- Revenue by Genre\n- Average Rating by Genre\n- Average Runtime by Genre\n\n---\n\n## 📈 Box Office Trends Over Time\n\nShows how the movie industry has evolved over time.\n\n### Visuals\n\n- Movie Releases by Year\n- Profit by Year\n- Monthly Movie Releases\n- Quarterly Analysis\n\n---\n\n## 🔍 Movie Intelligence Explorer\n\nInteractive page for exploring individual movies.\n\n### Features\n\n- Movie Search\n- Language Filter\n- Year Filter\n- Movie Details Table\n- Movie Overview\n- Revenue\n- Budget\n- Profit\n- ROI\n- Average Rating\n- Average Runtime\n\n---\n\n# 📈 Key Performance Indicators (KPIs)\n\n- Total Revenue\n- Total Budget\n- Total Profit\n- ROI (%)\n- Total Movies\n- Average Rating\n- Average Runtime\n\n---\n\n# 📊 DAX Measures\n\nThe dashboard includes custom DAX measures such as:\n\n- Revenue\n- Total Budget\n- Total Profit\n- ROI %\n- Average Rating\n- Average Runtime\n- Total Movies\n- Total Languages\n- Total Genres\n- Total Votes\n- Profit Margin\n\n---\n\n# 📌 Business Questions Answered\n\n- Which movies generated the highest revenue?\n- Which movies earned the highest profit?\n- Which movies resulted in the biggest financial losses?\n- Which genres generate the highest revenue?\n- Which genres receive the highest audience ratings?\n- How does movie budget affect revenue?\n- How have box office revenues changed over time?\n- Which months and quarters have the highest movie releases?\n\n---\n\n# 📷 Dashboard Preview\n\n## Executive Overview\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Executive%20Overview.png*\n\n---\n\n## Financial Performance Analysis\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Financial%20Analysis.png*\n\n---\n\n## Genre & Audience Insights\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Genre%20Insights.png*\n\n---\n\n## Box Office Trends Over Time\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Time%20Analysis.png*\n\n---\n\n## Movie Intelligence Explorer\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Movie%20Explorer.png*\n\n---\n\n# 💡 Key Insights\n\n- Avatar is the highest-grossing and most profitable movie.\n- Adventure and Action genres generate the highest overall revenue.\n- Historical movie releases increased significantly after the 1990s.\n- Several high-budget movies failed to recover their production costs.\n- ROI varies considerably across genres, highlighting differences in investment efficiency.\n\n---\n\n# 📁 Repository Structure\n\n```\nTMDB-BoxOffice-Dashboard-PowerBI\n│\n├── Dashboard\n│   ├── TMDB Dashboard.pbix\n│   └── TMDB_Cinematic_Pro_Theme.json\n│\n├── Dataset\n│   └── tmdb_5000_movies.csv\n│\n├── Images\n│   ├── Executive Overview.png\n│   ├── Financial Analysis.png\n│   ├── Genre Insights.png\n│   ├── Time Analysis.png\n│   ├── Movie Explorer.png\n│\n├── Presentation\n│   └── TMDB Dashboard.pdf\n│\n├── README.md\n```\n\n---\n\n# 🚀 Skills Demonstrated\n\n- Business Intelligence\n- Power BI Development\n- Data Cleaning\n- Data Modeling\n- DAX\n- Power Query\n- Dashboard Design\n- Data Visualization\n- Business Storytelling\n- Interactive Reporting\n\n---\n\n# 📌 Future Enhancements\n\n- Dark/Light theme toggle\n- Drill-thr",
+          "content_hash": "2718a6e366060926",
+          "document_id": "projects",
+          "entity": "Power BI TMDB Box Office Analytics",
+          "observed_at": "2026-08-06T07:20:10Z",
+          "section_id": "projects/PowerBI-TMDB-BoxOffice-Analytics",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1324857590"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Power BI TMDB Box Office Analytics: 🎬 An interactive Power BI dashboard analyzing 4,800+ TMDB movies with insights into box office performance, financial metrics, genre trends, audience ratings, and movie release patterns using DAX, Power Query, and data modeling. Category: Data Analysis. Primary language: . Topics: . README summary: # 🎬 TMDB Movie Analytics Dashboard\n\nAn interactive **Power BI Dashboard** built using the **TMDB 5000 Movies Dataset** to analyze box office performance, financial metrics, genre trends, audience ratings, and movie release patterns. This project demonstrates end-to-end Business Intelligence development using **Power BI, Power Query, DAX, and Data Modeling**.\n\n---\n\n## 📌 Project Overview\n\nThe entertainment industry generates massive amounts of movie-related data, making it challenging to identify trends and evaluate financial performance.\n\nThis dashboard transforms raw TMDB movie data into meaningful business insights through interactive visualizations and KPIs, enabling users to explore:\n\n- 💰 Box Office Performance\n- 📈 Financial Analysis\n- 🎭 Genre Insights\n- 📅 Release Trends\n- 🔍 Interactive Movie Exploration\n\n---\n\n## 🎯 Objectives\n\n- Analyze revenue, budget, profit, and ROI.\n- Identify the highest-grossing and most profitable movies.\n- Compare financial performance across genres.\n- Explore audience ratings and movie runtimes.\n- Analyze release trends over time.\n- Build an interactive movie explorer for detailed analysis.\n\n---\n\n# 🛠 Tech Stack\n\n- Microsoft Power BI\n- Power Query\n- DAX (Data Analysis Expressions)\n- Data Modeling\n- TMDB 5000 Movies Dataset\n\n---\n\n# 📊 Dashboard Pages\n\n## 🎬 Executive Overview\n\nProvides a high-level summary of business performance.\n\n### Visuals\n\n- KPI Cards\n- Top 10 Movies by Revenue\n- Top 10 Movies by Profit\n- Movies by Language\n- Revenue by Year\n\n---\n\n## 💰 Financial Performance Analysis\n\nAnalyzes movie investments and profitability.\n\n### Visuals\n\n- Budget vs Revenue (Scatter Plot)\n- ROI vs Genre\n- Highest Budget Movies\n- Top 10 Movies by Loss\n\n---\n\n## 🎭 Genre & Audience Insights\n\nCompares genres based on popularity, ratings, revenue, and runtime.\n\n### Visuals\n\n- Movies by Genre\n- Revenue by Genre\n- Average Rating by Genre\n- Average Runtime by Genre\n\n---\n\n## 📈 Box Office Trends Over Time\n\nShows how the movie industry has evolved over time.\n\n### Visuals\n\n- Movie Releases by Year\n- Profit by Year\n- Monthly Movie Releases\n- Quarterly Analysis\n\n---\n\n## 🔍 Movie Intelligence Explorer\n\nInteractive page for exploring individual movies.\n\n### Features\n\n- Movie Search\n- Language Filter\n- Year Filter\n- Movie Details Table\n- Movie Overview\n- Revenue\n- Budget\n- Profit\n- ROI\n- Average Rating\n- Average Runtime\n\n---\n\n# 📈 Key Performance Indicators (KPIs)\n\n- Total Revenue\n- Total Budget\n- Total Profit\n- ROI (%)\n- Total Movies\n- Average Rating\n- Average Runtime\n\n---\n\n# 📊 DAX Measures\n\nThe dashboard includes custom DAX measures such as:\n\n- Revenue\n- Total Budget\n- Total Profit\n- ROI %\n- Average Rating\n- Average Runtime\n- Total Movies\n- Total Languages\n- Total Genres\n- Total Votes\n- Profit Margin\n\n---\n\n# 📌 Business Questions Answered\n\n- Which movies generated the highest revenue?\n- Which movies earned the highest profit?\n- Which movies resulted in the biggest financial losses?\n- Which genres generate the highest revenue?\n- Which genres receive the highest audience ratings?\n- How does movie budget affect revenue?\n- How have box office revenues changed over time?\n- Which months and quarters have the highest movie releases?\n\n---\n\n# 📷 Dashboard Preview\n\n## Executive Overview\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Executive%20Overview.png*\n\n---\n\n## Financial Performance Analysis\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Financial%20Analysis.png*\n\n---\n\n## Genre & Audience Insights\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Genre%20Insights.png*\n\n---\n\n## Box Office Trends Over Time\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Time%20Analysis.png*\n\n---\n\n## Movie Intelligence Explorer\n\n*https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics/blob/main/Images/Movie%20Explorer.png*\n\n---\n\n# 💡 Key Insights\n\n- Avatar is the highest-grossing and most profitable movie.\n- Adventure and Action genres generate the highest overall revenue.\n- Historical movie releases increased significantly after the 1990s.\n- Several high-budget movies failed to recover their production costs.\n- ROI varies considerably across genres, highlighting differences in investment efficiency.\n\n---\n\n# 📁 Repository Structure\n\n```\nTMDB-BoxOffice-Dashboard-PowerBI\n│\n├── Dashboard\n│   ├── TMDB Dashboard.pbix\n│   └── TMDB_Cinematic_Pro_Theme.json\n│\n├── Dataset\n│   └── tmdb_5000_movies.csv\n│\n├── Images\n│   ├── Executive Overview.png\n│   ├── Financial Analysis.png\n│   ├── Genre Insights.png\n│   ├── Time Analysis.png\n│   ├── Movie Explorer.png\n│\n├── Presentation\n│   └── TMDB Dashboard.pdf\n│\n├── README.md\n```\n\n---\n\n# 🚀 Skills Demonstrated\n\n- Business Intelligence\n- Power BI Development\n- Data Cleaning\n- Data Modeling\n- DAX\n- Power Query\n- Dashboard Design\n- Data Visualization\n- Business Storytelling\n- Interactive Reporting\n\n---\n\n# 📌 Future Enhancements\n\n- Dark/Light theme toggle\n- Drill-thr",
+      "contentHash": "2718a6e366060926",
+      "documentId": "project-1324857590",
+      "sourceTitle": "Power BI TMDB Box Office Analytics",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/PowerBI-TMDB-BoxOffice-Analytics"
+      ],
+      "updatedAt": "2026-08-06T07:20:10Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Message Notification Router: 🤖 AI-powered WhatsApp Message Notification Router built for HackerRank Orchestrate 2026. Uses NLP, contextual reasoning, metadata analysis, and risk detection to intelligently classify incoming messages into Notify, Digest, or Mute with explainable decisions and confidence scoring. Category: AI Automation. Primary language: Python. Topics: . README summary: # AI Message Notification Router\n\nA production-quality AI system designed to route incoming WhatsApp messages into `notify`, `digest`, or `mute` actions using text understanding, metadata analysis, risk detection, multi-factor priority scoring, calibrated confidence estimation, and semantic evidence retrieval.\n\n---\n\n## 📌 Project Overview\n\nThe **AI Message Notification Router** processes structured WhatsApp message datasets (`messages.csv`) and generates an enriched decision file (`output.csv`). It evaluates message texts and contextual metadata without relying on external databases or image/audio classifiers, ensuring high performance, explainable decision-making, and future extensibility.\n\n---\n\n## 🏗️ Architecture\n\n```\nmessages.csv\n   │\n   ▼\n[ 1. Data Loader ] ────────► Schema Validation & Null Normalization\n   │\n   ▼\n[ 2. Text Preprocessor ] ──► Tokenization, Entity Preservation (URLs, Phones, OTPs, Currencies)\n   │\n   ▼\n[ 3. Understanding Engine ] ─► Primary/Secondary Intent, Urgency, Topic, Sentiment\n   │\n   ▼\n[ 4. Risk Detection ] ─────► Phishing, Scam, QR Fraud, Chain Forwarding, Forward Count Signals\n   │\n   ▼\n[ 5. Metadata Analysis ] ──► Business vs. Group vs. Personal Context Inference\n   │\n   ▼\n[ 6. Priority Scoring ] ───► Multi-Factor Scores (Urgency, Risk, Importance, Business, Promo, Overall)\n   │\n   ▼\n[ 7. Message Classifier ] ─► 11 Standardized Message Categories\n   │\n   ▼\n[ 8. Decision Engine ] ────► Routing Rules: NOTIFY | DIGEST | MUTE\n   │\n   ▼\n[ 9. Reason Generator ] ───► Human-readable Concise Explanation (<= 20 words)\n   │\n   ▼\n[10. Confidence Engine ] ──► Dynamically Calibrated Confidence Score (0.50 - 0.98)\n   │\n   ▼\n[11. Evidence Finder ] ────► TF-IDF Cosine Similarity Search over messages.csv\n   │\n   ▼\noutput.csv\n```\n\n---\n\n## 📂 Folder Structure\n\n```\n.\n├── main.py                    # Main pipeline entrypoint orchestrator\n├── messages.csv               # Input dataset\n├── output.csv                 # Generated predictions dataset\n├── README.md                  # Comprehensive system documentation\n└── src/\n    ├── loader.py              # Schema validation and CSV loading\n    ├── preprocess.py          # Text normalization & entity preservation\n    ├── understanding.py       # Intent, urgency, topic & sentiment engine\n    ├── risk.py                # Phishing, scam & fraud detection\n    ├── metadata.py            # Contextual metadata inference\n    ├── priority.py            # Multi-factor priority scoring engine\n    ├── classifier.py          # Message type classification (11 categories)\n    ├── decision.py            # Routing decision engine (notify/digest/mute)\n    ├── reason.py              # Concise explanation generator\n    ├── confidence.py          # Calibrated confidence scoring engine\n    ├── evidence.py            # TF-IDF semantic similarity evidence finder\n    ├── adapters.py            # Extensibility interfaces (ImageProcessor, VoiceProcessor)\n    └── output_writer.py       # Output schema validator and CSV writer\n```\n\n---\n\n## 🚀 Installation & Running Instructions\n\n### Requirements\n- Python 3.8+\n- Standard Python libraries (`pandas`, `math`, `re`, `typing`, `abc`)\n\n### Execution\nRun the full AI reasoning and routing pipeline from the root directory:\n\n```bash\npython main.py\n```\n\nThis will read `messages.csv` and output `output.csv`.\n\n---\n\n## 🧠 AI Reasoning Pipeline & Classification Logic\n\n1. **Intent & Risk Engine**: Evaluates text for phishing indicators (asking for 6-digit login codes/OTPs via reply), scam patterns (fake KYC, QR code scan requests under threat of access block), and viral chain forwards.\n2. **Metadata Fusion**: Integrates `forwarded_count`, `conversation_type`, `business_id`, `group_id`, and `sender_user_id` to adjust risk and priority weighting.\n3. **Classification Mapping**: Assigns exactly one of 11 required categories:\n   - `personal`, `urgent`, `payment`, `business_update`, `promotion`, `greeting`, `event`, `forward`, `spam`, `scam`, `unknown`.\n4. **Decision Engine Rules**:\n   - **`notify`**: Emergencies, urgent time-sensitive requests, critical payment reminders, OTP/security auth.\n   - **`digest`**: Greetings, routine updates, event announcements, legitimate promotional offers.\n   - **`mute`**: Scams, phishing, viral chain forwards, unsolicited spam.\n\n---\n\n## 🎯 Confidence Strategy\n\nConfidence scores are dynamically calibrated between `0.52` and `0.98` (never static fixed values):\n- **Increased Confidence**: Strong scam indicators, obvious urgency/payment intent, alignment across text and metadata signals.\n- **Reduced Confidence**: Ambiguous wording, short text (< 4 words), or conflicting signals (e.g., high urgency combined with suspicious risk factors).\n\n---\n\n## 🔎 Evidence Strategy\n\nThe **Evidence Finder** constructs a TF-IDF index across `messages.csv` to calculate cosine similarity between the current message and all historical messages in the corpus.\n- Returns semicolon-separated message IDs (e.g. `msg_004;msg_050`) if similarity exceeds the",
+          "content_hash": "b63a91e3709519bb",
+          "document_id": "projects",
+          "entity": "Message Notification Router",
+          "observed_at": "2026-08-05T09:42:23Z",
+          "section_id": "projects/Message-Notification-Router",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1323862773"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Message-Notification-Router"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Message Notification Router: 🤖 AI-powered WhatsApp Message Notification Router built for HackerRank Orchestrate 2026. Uses NLP, contextual reasoning, metadata analysis, and risk detection to intelligently classify incoming messages into Notify, Digest, or Mute with explainable decisions and confidence scoring. Category: AI Automation. Primary language: Python. Topics: . README summary: # AI Message Notification Router\n\nA production-quality AI system designed to route incoming WhatsApp messages into `notify`, `digest`, or `mute` actions using text understanding, metadata analysis, risk detection, multi-factor priority scoring, calibrated confidence estimation, and semantic evidence retrieval.\n\n---\n\n## 📌 Project Overview\n\nThe **AI Message Notification Router** processes structured WhatsApp message datasets (`messages.csv`) and generates an enriched decision file (`output.csv`). It evaluates message texts and contextual metadata without relying on external databases or image/audio classifiers, ensuring high performance, explainable decision-making, and future extensibility.\n\n---\n\n## 🏗️ Architecture\n\n```\nmessages.csv\n   │\n   ▼\n[ 1. Data Loader ] ────────► Schema Validation & Null Normalization\n   │\n   ▼\n[ 2. Text Preprocessor ] ──► Tokenization, Entity Preservation (URLs, Phones, OTPs, Currencies)\n   │\n   ▼\n[ 3. Understanding Engine ] ─► Primary/Secondary Intent, Urgency, Topic, Sentiment\n   │\n   ▼\n[ 4. Risk Detection ] ─────► Phishing, Scam, QR Fraud, Chain Forwarding, Forward Count Signals\n   │\n   ▼\n[ 5. Metadata Analysis ] ──► Business vs. Group vs. Personal Context Inference\n   │\n   ▼\n[ 6. Priority Scoring ] ───► Multi-Factor Scores (Urgency, Risk, Importance, Business, Promo, Overall)\n   │\n   ▼\n[ 7. Message Classifier ] ─► 11 Standardized Message Categories\n   │\n   ▼\n[ 8. Decision Engine ] ────► Routing Rules: NOTIFY | DIGEST | MUTE\n   │\n   ▼\n[ 9. Reason Generator ] ───► Human-readable Concise Explanation (<= 20 words)\n   │\n   ▼\n[10. Confidence Engine ] ──► Dynamically Calibrated Confidence Score (0.50 - 0.98)\n   │\n   ▼\n[11. Evidence Finder ] ────► TF-IDF Cosine Similarity Search over messages.csv\n   │\n   ▼\noutput.csv\n```\n\n---\n\n## 📂 Folder Structure\n\n```\n.\n├── main.py                    # Main pipeline entrypoint orchestrator\n├── messages.csv               # Input dataset\n├── output.csv                 # Generated predictions dataset\n├── README.md                  # Comprehensive system documentation\n└── src/\n    ├── loader.py              # Schema validation and CSV loading\n    ├── preprocess.py          # Text normalization & entity preservation\n    ├── understanding.py       # Intent, urgency, topic & sentiment engine\n    ├── risk.py                # Phishing, scam & fraud detection\n    ├── metadata.py            # Contextual metadata inference\n    ├── priority.py            # Multi-factor priority scoring engine\n    ├── classifier.py          # Message type classification (11 categories)\n    ├── decision.py            # Routing decision engine (notify/digest/mute)\n    ├── reason.py              # Concise explanation generator\n    ├── confidence.py          # Calibrated confidence scoring engine\n    ├── evidence.py            # TF-IDF semantic similarity evidence finder\n    ├── adapters.py            # Extensibility interfaces (ImageProcessor, VoiceProcessor)\n    └── output_writer.py       # Output schema validator and CSV writer\n```\n\n---\n\n## 🚀 Installation & Running Instructions\n\n### Requirements\n- Python 3.8+\n- Standard Python libraries (`pandas`, `math`, `re`, `typing`, `abc`)\n\n### Execution\nRun the full AI reasoning and routing pipeline from the root directory:\n\n```bash\npython main.py\n```\n\nThis will read `messages.csv` and output `output.csv`.\n\n---\n\n## 🧠 AI Reasoning Pipeline & Classification Logic\n\n1. **Intent & Risk Engine**: Evaluates text for phishing indicators (asking for 6-digit login codes/OTPs via reply), scam patterns (fake KYC, QR code scan requests under threat of access block), and viral chain forwards.\n2. **Metadata Fusion**: Integrates `forwarded_count`, `conversation_type`, `business_id`, `group_id`, and `sender_user_id` to adjust risk and priority weighting.\n3. **Classification Mapping**: Assigns exactly one of 11 required categories:\n   - `personal`, `urgent`, `payment`, `business_update`, `promotion`, `greeting`, `event`, `forward`, `spam`, `scam`, `unknown`.\n4. **Decision Engine Rules**:\n   - **`notify`**: Emergencies, urgent time-sensitive requests, critical payment reminders, OTP/security auth.\n   - **`digest`**: Greetings, routine updates, event announcements, legitimate promotional offers.\n   - **`mute`**: Scams, phishing, viral chain forwards, unsolicited spam.\n\n---\n\n## 🎯 Confidence Strategy\n\nConfidence scores are dynamically calibrated between `0.52` and `0.98` (never static fixed values):\n- **Increased Confidence**: Strong scam indicators, obvious urgency/payment intent, alignment across text and metadata signals.\n- **Reduced Confidence**: Ambiguous wording, short text (< 4 words), or conflicting signals (e.g., high urgency combined with suspicious risk factors).\n\n---\n\n## 🔎 Evidence Strategy\n\nThe **Evidence Finder** constructs a TF-IDF index across `messages.csv` to calculate cosine similarity between the current message and all historical messages in the corpus.\n- Returns semicolon-separated message IDs (e.g. `msg_004;msg_050`) if similarity exceeds the",
+      "contentHash": "b63a91e3709519bb",
+      "documentId": "project-1323862773",
+      "sourceTitle": "Message Notification Router",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/Message-Notification-Router",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Message-Notification-Router"
+      ],
+      "updatedAt": "2026-08-05T09:42:23Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Employee Attrition Analysis: Exploratory data analysis using Python, Pandas, NumPy, and Matplotlib to uncover workforce trends and identify key attrition factors. Category: Data Analysis. Primary language: Jupyter Notebook. Topics: . README summary: # 📊 Employee Attrition Analysis using Python\n\n> An end-to-end Exploratory Data Analysis (EDA) project on the IBM HR Analytics Employee Attrition dataset using Python, Pandas, NumPy, and Matplotlib to uncover workforce trends, identify key attrition factors, and generate actionable business insights.\n\n---\n\n## 📌 Project Overview\n\nEmployee attrition is a major challenge for organizations as it impacts productivity, recruitment costs, and employee morale. This project analyzes the IBM HR Analytics Employee Attrition dataset to understand the factors influencing employee turnover and provide data-driven business recommendations.\n\nThe project covers the complete data analysis workflow, including data cleaning, exploratory data analysis (EDA), statistical analysis using NumPy, data visualization, business insights, and actionable recommendations.\n\n---\n\n## 🎯 Project Objectives\n\n- Clean and preprocess the HR dataset.\n- Explore employee demographics and workforce distribution.\n- Analyze employee attrition across multiple factors.\n- Perform statistical analysis using NumPy.\n- Create informative visualizations using Matplotlib.\n- Extract meaningful business insights.\n- Provide recommendations to improve employee retention.\n\n---\n\n## 📂 Dataset\n\n**Dataset:** IBM HR Analytics Employee Attrition Dataset\n\nThe dataset contains employee information such as:\n\n- Age\n- Gender\n- Department\n- Job Role\n- Education\n- Monthly Income\n- Business Travel\n- Overtime\n- Job Satisfaction\n- Work-Life Balance\n- Years at Company\n- Attrition Status\n\n---\n\n## 🛠️ Tech Stack\n\n| Category | Technologies |\n|----------|--------------|\n| Programming Language | Python |\n| Data Manipulation | Pandas |\n| Numerical Computing | NumPy |\n| Data Visualization | Matplotlib |\n| Development Environment | Jupyter Notebook |\n\n---\n\n## 📊 Project Workflow\n\n```\nData Collection\n        │\n        ▼\nData Understanding\n        │\n        ▼\nData Cleaning\n        │\n        ▼\nExploratory Data Analysis\n        │\n        ▼\nNumPy Statistical Analysis\n        │\n        ▼\nBusiness Insights\n        │\n        ▼\nBusiness Recommendations\n```\n\n---\n\n## 📈 Exploratory Data Analysis\n\nThe project includes analysis of:\n\n- 👥 Employee Demographics\n- 📉 Employee Attrition\n- 💰 Salary Distribution\n- 📅 Experience Analysis\n- ⚖️ Work-Life Balance\n- ✈️ Business Travel\n- 📊 Performance Rating\n- 🧮 Statistical Analysis using NumPy\n\n---\n\n## 🔍 Key Business Insights\n\nSome of the key findings include:\n\n- Younger employees showed a comparatively higher attrition rate.\n- Employees working overtime were more likely to leave the organization.\n- Monthly income varied significantly across departments.\n- Business travel frequency showed a relationship with employee attrition.\n- Employees with fewer years at the company exhibited higher turnover.\n- Multiple employee-related factors collectively influence attrition rather than a single variable.\n\n---\n\n## 💡 Business Recommendations\n\n- Improve onboarding programs for new employees.\n- Monitor departments and job roles with higher attrition.\n- Reduce excessive overtime to improve work-life balance.\n- Enhance employee engagement and recognition programs.\n- Invest in career development and internal growth opportunities.\n- Strengthen retention strategies for high-performing employees.\n\n---\n\n## 📁 Repository Structure\n\n```\nEmployee-Attrition-Analysis-Python/\n│\n├── Employee_Attrition_Analysis_Python.ipynb\n├── WA_Fn-UseC_-HR-Employee-Attrition.csv\n├── README.md\n├── requirements.txt\n├── LICENSE\n├── .gitignore\n└── images/\n```\n\n---\n\n## 🚀 How to Run\n\n### 1. Clone the repository\n\n```bash\ngit clone https://github.com/<your-username>/Employee-Attrition-Analysis-Python.git\n```\n\n### 2. Navigate to the project\n\n```bash\ncd Employee-Attrition-Analysis-Python\n```\n\n### 3. Install dependencies\n\n```bash\npip install -r requirements.txt\n```\n\n### 4. Launch Jupyter Notebook\n\n```bash\njupyter notebook\n```\n\nOpen:\n\n```\nEmployee_Attrition_Analysis_Python.ipynb\n```\n\n---\n\n## 📸 Project Screenshots\n\n> Screenshots of the notebook and visualizations will be in images folder.\n\n```\nimages/\n```\n\n---\n\n## 🎯 Skills Demonstrated\n\n- Data Cleaning\n- Exploratory Data Analysis (EDA)\n- Statistical Analysis\n- Data Visualization\n- Business Insight Generation\n- Data Storytelling\n- Python Programming\n- Pandas\n- NumPy\n- Matplotlib\n\n---\n\n## 📄 License\n\nThis project is licensed under the MIT License.\n\n---\n\n## 👨‍💻 Author\n\n**Sai Karun**\n\nIf you found this project helpful, feel free to ⭐ the repository.",
+          "content_hash": "d36c389d2ee8ca13",
+          "document_id": "projects",
+          "entity": "Employee Attrition Analysis",
+          "observed_at": "2026-07-26T15:52:44Z",
+          "section_id": "projects/Employee-Attrition-Analysis-Python",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1312916434"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Employee Attrition Analysis: Exploratory data analysis using Python, Pandas, NumPy, and Matplotlib to uncover workforce trends and identify key attrition factors. Category: Data Analysis. Primary language: Jupyter Notebook. Topics: . README summary: # 📊 Employee Attrition Analysis using Python\n\n> An end-to-end Exploratory Data Analysis (EDA) project on the IBM HR Analytics Employee Attrition dataset using Python, Pandas, NumPy, and Matplotlib to uncover workforce trends, identify key attrition factors, and generate actionable business insights.\n\n---\n\n## 📌 Project Overview\n\nEmployee attrition is a major challenge for organizations as it impacts productivity, recruitment costs, and employee morale. This project analyzes the IBM HR Analytics Employee Attrition dataset to understand the factors influencing employee turnover and provide data-driven business recommendations.\n\nThe project covers the complete data analysis workflow, including data cleaning, exploratory data analysis (EDA), statistical analysis using NumPy, data visualization, business insights, and actionable recommendations.\n\n---\n\n## 🎯 Project Objectives\n\n- Clean and preprocess the HR dataset.\n- Explore employee demographics and workforce distribution.\n- Analyze employee attrition across multiple factors.\n- Perform statistical analysis using NumPy.\n- Create informative visualizations using Matplotlib.\n- Extract meaningful business insights.\n- Provide recommendations to improve employee retention.\n\n---\n\n## 📂 Dataset\n\n**Dataset:** IBM HR Analytics Employee Attrition Dataset\n\nThe dataset contains employee information such as:\n\n- Age\n- Gender\n- Department\n- Job Role\n- Education\n- Monthly Income\n- Business Travel\n- Overtime\n- Job Satisfaction\n- Work-Life Balance\n- Years at Company\n- Attrition Status\n\n---\n\n## 🛠️ Tech Stack\n\n| Category | Technologies |\n|----------|--------------|\n| Programming Language | Python |\n| Data Manipulation | Pandas |\n| Numerical Computing | NumPy |\n| Data Visualization | Matplotlib |\n| Development Environment | Jupyter Notebook |\n\n---\n\n## 📊 Project Workflow\n\n```\nData Collection\n        │\n        ▼\nData Understanding\n        │\n        ▼\nData Cleaning\n        │\n        ▼\nExploratory Data Analysis\n        │\n        ▼\nNumPy Statistical Analysis\n        │\n        ▼\nBusiness Insights\n        │\n        ▼\nBusiness Recommendations\n```\n\n---\n\n## 📈 Exploratory Data Analysis\n\nThe project includes analysis of:\n\n- 👥 Employee Demographics\n- 📉 Employee Attrition\n- 💰 Salary Distribution\n- 📅 Experience Analysis\n- ⚖️ Work-Life Balance\n- ✈️ Business Travel\n- 📊 Performance Rating\n- 🧮 Statistical Analysis using NumPy\n\n---\n\n## 🔍 Key Business Insights\n\nSome of the key findings include:\n\n- Younger employees showed a comparatively higher attrition rate.\n- Employees working overtime were more likely to leave the organization.\n- Monthly income varied significantly across departments.\n- Business travel frequency showed a relationship with employee attrition.\n- Employees with fewer years at the company exhibited higher turnover.\n- Multiple employee-related factors collectively influence attrition rather than a single variable.\n\n---\n\n## 💡 Business Recommendations\n\n- Improve onboarding programs for new employees.\n- Monitor departments and job roles with higher attrition.\n- Reduce excessive overtime to improve work-life balance.\n- Enhance employee engagement and recognition programs.\n- Invest in career development and internal growth opportunities.\n- Strengthen retention strategies for high-performing employees.\n\n---\n\n## 📁 Repository Structure\n\n```\nEmployee-Attrition-Analysis-Python/\n│\n├── Employee_Attrition_Analysis_Python.ipynb\n├── WA_Fn-UseC_-HR-Employee-Attrition.csv\n├── README.md\n├── requirements.txt\n├── LICENSE\n├── .gitignore\n└── images/\n```\n\n---\n\n## 🚀 How to Run\n\n### 1. Clone the repository\n\n```bash\ngit clone https://github.com/<your-username>/Employee-Attrition-Analysis-Python.git\n```\n\n### 2. Navigate to the project\n\n```bash\ncd Employee-Attrition-Analysis-Python\n```\n\n### 3. Install dependencies\n\n```bash\npip install -r requirements.txt\n```\n\n### 4. Launch Jupyter Notebook\n\n```bash\njupyter notebook\n```\n\nOpen:\n\n```\nEmployee_Attrition_Analysis_Python.ipynb\n```\n\n---\n\n## 📸 Project Screenshots\n\n> Screenshots of the notebook and visualizations will be in images folder.\n\n```\nimages/\n```\n\n---\n\n## 🎯 Skills Demonstrated\n\n- Data Cleaning\n- Exploratory Data Analysis (EDA)\n- Statistical Analysis\n- Data Visualization\n- Business Insight Generation\n- Data Storytelling\n- Python Programming\n- Pandas\n- NumPy\n- Matplotlib\n\n---\n\n## 📄 License\n\nThis project is licensed under the MIT License.\n\n---\n\n## 👨‍💻 Author\n\n**Sai Karun**\n\nIf you found this project helpful, feel free to ⭐ the repository.",
+      "contentHash": "d36c389d2ee8ca13",
+      "documentId": "project-1312916434",
+      "sourceTitle": "Employee Attrition Analysis",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Employee-Attrition-Analysis-Python"
+      ],
+      "updatedAt": "2026-07-26T15:52:44Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "College Event Feedback Analysis: Analysis of student feedback from college events (Tech Fest, Cultural Night, Hackathon, Sports Day) including sentiment classification. Category: Data Analysis. Primary language: Jupyter Notebook. Topics: . README summary: # College Event Feedback Analysis & Sentiment Classification\n\n## 📌 Project Overview\n\nThis project analyzes student feedback collected from various college events (Tech Fest, Cultural Night, Hackathon, Sports Day). It combines quantitative data analysis (numerical ratings) with qualitative Natural Language Processing (Sentiment Analysis on text feedback) to derive actionable insights regarding student satisfaction.\n\nThe analysis is performed using **Python** in a Jupyter Notebook/Google Colab environment.\n\n## 📂 Dataset Description\n\nThe analysis uses an Excel dataset (`College Feedback Sentiment-01.xlsx`) containing the following columns:\n\n| Column | Description |\n| :--- | :--- |\n| **Student\\_ID** | Unique identifier for the student |\n| **Student\\_Name** | Name of the student |\n| **Department** | Student's academic department (CSE, ECE, IT, etc.) |\n| **Year** | Year of study (1st, 2nd, 3rd, etc.) |\n| **Event\\_Name** | The event attended (e.g., Tech Fest, Hackathon) |\n| **Feedback** | Textual feedback/review provided by the student |\n| **Rating** | Numerical rating given (Scale: 1 to 5) |\n| **Suggestions** | Specific suggestions for improvement |\n| **Overall\\_Experience** | Categorical rating (Excellent, Very Good, Good) |\n\n## 🛠️ Tech Stack & Libraries\n\n  * **Python**: Core programming language.\n  * **Pandas**: Data manipulation, cleaning, and aggregation.\n  * **Matplotlib & Seaborn**: Data visualization (Bar charts, Line plots).\n  * **TextBlob**: Natural Language Processing (NLP) for sentiment polarity scoring.\n\n## 📊 Key Analysis Steps\n\n1.  **Data Preprocessing**:\n\n      * Loaded the dataset and checked for duplicates.\n      * Handled missing values in the `Suggestions` column (filled with \"no opinion\").\n      * Verified data types and statistical summaries.\n\n2.  **Exploratory Data Analysis (EDA)**:\n\n      * Calculated the **Average Rating** per event.\n      * Visualized ratings using Bar and Line charts to identify top-performing events.\n\n3.  **Sentiment Analysis**:\n\n      * Used **TextBlob** to generate a `Sentiment_Score` (Polarity) for each feedback entry.\n          * *Polarity Range:* -1.0 (Negative) to 1.0 (Positive).\n      * Classified sentiment into categories: **Positive**, **Neutral**, and **Negative**.\n      * Aggregated sentiment scores by `Event_Name`.\n\n## 📈 Key Findings\n\nBased on the analysis performed in the notebook:\n\n  * **Highest Rated Event:** `Tech Fest` (Avg Rating: 5.0)[cite: 110].\n  * **Lowest Rated Event:** `Sports Day` (Avg Rating: 3.4)[cite: 110].\n  * **Best Feedback Sentiment:** `Cultural Night` achieved the highest sentiment score (approx 0.42)[cite: 140], indicating highly positive verbal feedback despite having a lower numerical rating than Tech Fest.\n  * **Worst Feedback Sentiment:** `Hackathon` had the lowest sentiment score (approx 0.29)[cite: 140], suggesting mixed feelings in the text reviews despite a decent numerical rating.\n  * **Overall Sentiment:** The majority of feedback was **Positive** (16 counts), with minimal negative feedback[cite: 139].\n\n## 📷 Visualizations\n\nThe project generates the following visualizations:\n\n  * **Bar Chart**: Average Rating by Event[cite: 112].\n  * **Line Plot**: Trend of Ratings across events[cite: 112].\n  * **Bar Chart**: Average Sentiment Score by Event[cite: 140].\n  * **Count Plot**: Distribution of Sentiment Types (Positive/Neutral/Negative)[cite: 139].\n\n-----\n*Created by Sai Karun*\n",
+          "content_hash": "6fb935090b950821",
+          "document_id": "projects",
+          "entity": "College Event Feedback Analysis",
+          "observed_at": "2025-12-07T16:20:33Z",
+          "section_id": "projects/FUTURE_DS_03",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1108466089"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/FUTURE_DS_03"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "College Event Feedback Analysis: Analysis of student feedback from college events (Tech Fest, Cultural Night, Hackathon, Sports Day) including sentiment classification. Category: Data Analysis. Primary language: Jupyter Notebook. Topics: . README summary: # College Event Feedback Analysis & Sentiment Classification\n\n## 📌 Project Overview\n\nThis project analyzes student feedback collected from various college events (Tech Fest, Cultural Night, Hackathon, Sports Day). It combines quantitative data analysis (numerical ratings) with qualitative Natural Language Processing (Sentiment Analysis on text feedback) to derive actionable insights regarding student satisfaction.\n\nThe analysis is performed using **Python** in a Jupyter Notebook/Google Colab environment.\n\n## 📂 Dataset Description\n\nThe analysis uses an Excel dataset (`College Feedback Sentiment-01.xlsx`) containing the following columns:\n\n| Column | Description |\n| :--- | :--- |\n| **Student\\_ID** | Unique identifier for the student |\n| **Student\\_Name** | Name of the student |\n| **Department** | Student's academic department (CSE, ECE, IT, etc.) |\n| **Year** | Year of study (1st, 2nd, 3rd, etc.) |\n| **Event\\_Name** | The event attended (e.g., Tech Fest, Hackathon) |\n| **Feedback** | Textual feedback/review provided by the student |\n| **Rating** | Numerical rating given (Scale: 1 to 5) |\n| **Suggestions** | Specific suggestions for improvement |\n| **Overall\\_Experience** | Categorical rating (Excellent, Very Good, Good) |\n\n## 🛠️ Tech Stack & Libraries\n\n  * **Python**: Core programming language.\n  * **Pandas**: Data manipulation, cleaning, and aggregation.\n  * **Matplotlib & Seaborn**: Data visualization (Bar charts, Line plots).\n  * **TextBlob**: Natural Language Processing (NLP) for sentiment polarity scoring.\n\n## 📊 Key Analysis Steps\n\n1.  **Data Preprocessing**:\n\n      * Loaded the dataset and checked for duplicates.\n      * Handled missing values in the `Suggestions` column (filled with \"no opinion\").\n      * Verified data types and statistical summaries.\n\n2.  **Exploratory Data Analysis (EDA)**:\n\n      * Calculated the **Average Rating** per event.\n      * Visualized ratings using Bar and Line charts to identify top-performing events.\n\n3.  **Sentiment Analysis**:\n\n      * Used **TextBlob** to generate a `Sentiment_Score` (Polarity) for each feedback entry.\n          * *Polarity Range:* -1.0 (Negative) to 1.0 (Positive).\n      * Classified sentiment into categories: **Positive**, **Neutral**, and **Negative**.\n      * Aggregated sentiment scores by `Event_Name`.\n\n## 📈 Key Findings\n\nBased on the analysis performed in the notebook:\n\n  * **Highest Rated Event:** `Tech Fest` (Avg Rating: 5.0)[cite: 110].\n  * **Lowest Rated Event:** `Sports Day` (Avg Rating: 3.4)[cite: 110].\n  * **Best Feedback Sentiment:** `Cultural Night` achieved the highest sentiment score (approx 0.42)[cite: 140], indicating highly positive verbal feedback despite having a lower numerical rating than Tech Fest.\n  * **Worst Feedback Sentiment:** `Hackathon` had the lowest sentiment score (approx 0.29)[cite: 140], suggesting mixed feelings in the text reviews despite a decent numerical rating.\n  * **Overall Sentiment:** The majority of feedback was **Positive** (16 counts), with minimal negative feedback[cite: 139].\n\n## 📷 Visualizations\n\nThe project generates the following visualizations:\n\n  * **Bar Chart**: Average Rating by Event[cite: 112].\n  * **Line Plot**: Trend of Ratings across events[cite: 112].\n  * **Bar Chart**: Average Sentiment Score by Event[cite: 140].\n  * **Count Plot**: Distribution of Sentiment Types (Positive/Neutral/Negative)[cite: 139].\n\n-----\n*Created by Sai Karun*\n",
+      "contentHash": "6fb935090b950821",
+      "documentId": "project-1108466089",
+      "sourceTitle": "College Event Feedback Analysis",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/FUTURE_DS_03",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/FUTURE_DS_03"
+      ],
+      "updatedAt": "2025-12-07T16:20:33Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Social Media Ads Campaign Dashboard: A social media ads campaign dashboard built as a data science and analytics internship project. Category: Data Analysis. Primary language: . Topics: . README summary: # Social Media Ads Campaign Dashboard\n\n# Dashboard Overview\nhttps://github.com/SaiKarun-28/FUTURE_DS_02/blob/main/Dashboard%20Overview.png\n\n## 📊 Project Overview\n\nThis project involves the development of a comprehensive **Social Media Ads Campaign Dashboard** designed to analyze the performance of various marketing campaigns. The dashboard provides actionable insights into Return on Investment (ROI), customer engagement, revenue distribution, and demographic targeting.\n\nBy visualizing key metrics, stakeholders can identify high-performing campaigns and optimize marketing budgets for future strategies.\n\n## 🛠️ Tools & Technologies Used\n* **Microsoft Power BI** (Data Visualization & Dashboarding)\n* **Excel / CSV** (Data Source)\n* **Data Cleaning & Processing** (Power Query)\n\n## 📈 Key Performance Indicators (KPIs)\n\nThe dashboard tracks the following high-level metrics to gauge overall campaign health:\n\n* **Total ROI:** 3.24M\n* **Total Impressions:** 79M\n* **Engagement Rate:** 888.04 (Sum)\n* **Total Clicks:** 24K\n* **Total Conversions:** 2K\n* **Total CTR:** 0.16\n\n## 🔎 Dashboard Features & Visualizations\n\n### 1. Campaign Performance Analysis\n* **Revenue by Campaign:** A pie chart visualization showing the dominance of the **\"Festive Offer Drive\"** (60.97% of revenue), followed by the \"Fashion Week Special\" (31.93%).\n* **Engagement Funnel:** A funnel chart highlighting that the \"Festive Offer Drive\" also leads in engagement rate (800.00), significantly outperforming the \"Summer Buzz Campaign.\"\n* **Temporal Trends:** An area chart tracking engagement rates over time, highlighting specific peaks in late August (likely correlating with campaign launch dates).\n\n### 2. Demographic Insights\n* **Age Analysis:**\n    * **Clicks by Age:** The **30-34 age group** generates the highest volume of clicks across all campaigns.\n    * **Engagement by Age:** Engagement drops sharply after the 30-34 age bracket, indicating this is the primary target audience.\n    * **Revenue by Age:** The 30-34 demographic contributes **42.97%** of the total revenue.\n* **Gender Distribution:** A clustered bar chart comparing revenue contributions by gender across different campaigns, showing a relatively balanced split with a slight female lead in the \"Festive Offer Drive.\"\n\nDemographics View\nhttps://github.com/SaiKarun-28/FUTURE_DS_02/blob/main/Dashboard%20Overview.png\n\n## 💡 Key Business Insights derived from Data\n\n1.  **Top Performer:** The **Festive Offer Drive** is the undisputed champion of this cycle, generating the majority of both revenue and engagement.\n2.  **Target Audience:** The data strongly suggests that the ideal customer profile is within the **30-34 age range**. Marketing efforts targeting users above 40 yield significantly lower ROI and engagement.\n3.  **Campaign Lag:** The **Summer Buzz Campaign** is underperforming (only 7.1% of revenue). A strategic review is recommended to either optimize the creative assets or reallocate its budget to the \"Fashion Week\" or \"Festive\" categories.\n4.  **Conversion Funnel:** While impressions are high (79M), the total conversion count is 2K. This suggests a need to optimize the **Click-Through Rate (CTR)** and landing page experience to close the gap between views and purchases.\n\n## 🚀 How to Use\n1.  Download the `.pbix` file (if available in the repo).\n2.  Open the file using **Microsoft Power BI Desktop**.\n3.  Interact with the slicers to filter data by Campaign Name, Gender, or Date.\n\n## 🔮 Future Improvements\n* Integration of live API data for real-time tracking.\n* Addition of \"Cost per Acquisition\" (CPA) metrics.\n* Sentiment analysis on social media comments.\n\n---\n*Created by Sai Karun*\n",
+          "content_hash": "49db3198e90e21ab",
+          "document_id": "projects",
+          "entity": "Social Media Ads Campaign Dashboard",
+          "observed_at": "2025-12-07T16:20:02Z",
+          "section_id": "projects/FUTURE_DS_02",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1107886510"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/FUTURE_DS_02"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Social Media Ads Campaign Dashboard: A social media ads campaign dashboard built as a data science and analytics internship project. Category: Data Analysis. Primary language: . Topics: . README summary: # Social Media Ads Campaign Dashboard\n\n# Dashboard Overview\nhttps://github.com/SaiKarun-28/FUTURE_DS_02/blob/main/Dashboard%20Overview.png\n\n## 📊 Project Overview\n\nThis project involves the development of a comprehensive **Social Media Ads Campaign Dashboard** designed to analyze the performance of various marketing campaigns. The dashboard provides actionable insights into Return on Investment (ROI), customer engagement, revenue distribution, and demographic targeting.\n\nBy visualizing key metrics, stakeholders can identify high-performing campaigns and optimize marketing budgets for future strategies.\n\n## 🛠️ Tools & Technologies Used\n* **Microsoft Power BI** (Data Visualization & Dashboarding)\n* **Excel / CSV** (Data Source)\n* **Data Cleaning & Processing** (Power Query)\n\n## 📈 Key Performance Indicators (KPIs)\n\nThe dashboard tracks the following high-level metrics to gauge overall campaign health:\n\n* **Total ROI:** 3.24M\n* **Total Impressions:** 79M\n* **Engagement Rate:** 888.04 (Sum)\n* **Total Clicks:** 24K\n* **Total Conversions:** 2K\n* **Total CTR:** 0.16\n\n## 🔎 Dashboard Features & Visualizations\n\n### 1. Campaign Performance Analysis\n* **Revenue by Campaign:** A pie chart visualization showing the dominance of the **\"Festive Offer Drive\"** (60.97% of revenue), followed by the \"Fashion Week Special\" (31.93%).\n* **Engagement Funnel:** A funnel chart highlighting that the \"Festive Offer Drive\" also leads in engagement rate (800.00), significantly outperforming the \"Summer Buzz Campaign.\"\n* **Temporal Trends:** An area chart tracking engagement rates over time, highlighting specific peaks in late August (likely correlating with campaign launch dates).\n\n### 2. Demographic Insights\n* **Age Analysis:**\n    * **Clicks by Age:** The **30-34 age group** generates the highest volume of clicks across all campaigns.\n    * **Engagement by Age:** Engagement drops sharply after the 30-34 age bracket, indicating this is the primary target audience.\n    * **Revenue by Age:** The 30-34 demographic contributes **42.97%** of the total revenue.\n* **Gender Distribution:** A clustered bar chart comparing revenue contributions by gender across different campaigns, showing a relatively balanced split with a slight female lead in the \"Festive Offer Drive.\"\n\nDemographics View\nhttps://github.com/SaiKarun-28/FUTURE_DS_02/blob/main/Dashboard%20Overview.png\n\n## 💡 Key Business Insights derived from Data\n\n1.  **Top Performer:** The **Festive Offer Drive** is the undisputed champion of this cycle, generating the majority of both revenue and engagement.\n2.  **Target Audience:** The data strongly suggests that the ideal customer profile is within the **30-34 age range**. Marketing efforts targeting users above 40 yield significantly lower ROI and engagement.\n3.  **Campaign Lag:** The **Summer Buzz Campaign** is underperforming (only 7.1% of revenue). A strategic review is recommended to either optimize the creative assets or reallocate its budget to the \"Fashion Week\" or \"Festive\" categories.\n4.  **Conversion Funnel:** While impressions are high (79M), the total conversion count is 2K. This suggests a need to optimize the **Click-Through Rate (CTR)** and landing page experience to close the gap between views and purchases.\n\n## 🚀 How to Use\n1.  Download the `.pbix` file (if available in the repo).\n2.  Open the file using **Microsoft Power BI Desktop**.\n3.  Interact with the slicers to filter data by Campaign Name, Gender, or Date.\n\n## 🔮 Future Improvements\n* Integration of live API data for real-time tracking.\n* Addition of \"Cost per Acquisition\" (CPA) metrics.\n* Sentiment analysis on social media comments.\n\n---\n*Created by Sai Karun*\n",
+      "contentHash": "49db3198e90e21ab",
+      "documentId": "project-1107886510",
+      "sourceTitle": "Social Media Ads Campaign Dashboard",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/FUTURE_DS_02",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/FUTURE_DS_02"
+      ],
+      "updatedAt": "2025-12-07T16:20:02Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Superstore Sales Dashboard: Power BI dashboard analyzing sales performance for a global superstore chain. Category: Data Analysis. Primary language: . Topics: . README summary: # 📈 Superstore Sales Dashboard\n\nThis repository contains the Power BI Desktop file (`Superstore Sales Dashboard.pbix`) for an interactive dashboard designed to analyze and visualize sales performance for a global superstore chain.\n\nThe dashboard provides key insights into revenue, profit, and order metrics segmented by various dimensions like geography, product categories, and customer segments.\n\n---\n\n## ✨ Key Features of the Dashboard\n\n* **Sales Performance Overview:** Track total sales, total profit, and key financial ratios.\n* **Geographic Analysis:** Visualize performance across different regions, countries, and states.\n* **Product Insights:** Analyze sales and profit broken down by product **Category** and **Sub-Category** to identify top and underperforming items.\n* **Customer Segmentation:** Understand sales contribution and profitability across different **Customer Segments** (e.g., Consumer, Corporate, Home Office).\n* **Time-Series Trends:** Analyze monthly, quarterly, and annual sales and profit trends.\n* **Visualization Variety:** Includes diverse visual elements such as a generated image and charts, allowing for clear data representation.\n\n\n---\n\n## 📊 Data Source\n\nThe dashboard utilizes the popular **Superstore** dataset, which was **downloaded from Kaggle**. This dataset contains sales transaction information across a large product catalog and customer base.\nhttps://www.kaggle.com/datasets/karunimiddisetty/superstore-sales\n\nThe Power BI file likely contains the following tables (or similar):\n\n* **`Orders`**: Contains details for each transaction, including Sales, Profit, Quantity, and Order Date.\n* **`Returns`**: Records of returned items.\n* **`People`**: Contains information about regional managers (if used in the dashboard).\n\n**Note:** The `.pbix` file is self-contained and includes the imported data model. No external data connections or credentials are required to open and explore the dashboard.\n\n---\n\n## 🔑 Key Performance Indicators (KPIs)\n\nThe following primary measures are calculated and displayed throughout the dashboard:\n\n| KPI (Measure) | Description |\n| :--- | :--- |\n| **Total Sales** | Sum of sales revenue across all orders is 2.30M. |\n| **Total Profit** | Sum of profit generated across all orders 286.40K. |\n| **Total Discount** | The Sum of Discount applied is 1.56K. |\n| **Highest sales** | West region contributes the largest share of profit, accounting for 37.86% ($108.42K) of the total profit. |\n| **Peak** | A major peak in sales, exceeding $100K, occurred in the latter half of 2014. |\n\n---\n\n## 🏷️ Primary Data Fields\n\nThe analysis relies heavily on the following dimensional fields for slicing and filtering:\n\n* **Geographical:** Region, State, City, Country/Territory.\n* **Product:** Category, Sub-Category, Product Name.\n* **Customer:** Customer Name, Segment.\n* **Time:** Order Date (used to derive Year, Quarter, Month).\n* **Shipping:** Ship Mode.\n\n---\n\n## 💻 Requirements\n\nTo open and interact with this dashboard, you must have:\n\n1.  **Power BI Desktop** installed on your system.\n\n---\n\n## 📶 Screenshots / Demo\nExample: https://github.com/SaiKarun-28/FUTURE_DS_01/blob/main/Snapshot%20of%20the%20dashboard%20(3).png\n\n---\n*Created by Sai Karun*\n",
+          "content_hash": "c81099a65d42b389",
+          "document_id": "projects",
+          "entity": "Superstore Sales Dashboard",
+          "observed_at": "2025-12-02T13:38:48Z",
+          "section_id": "projects/FUTURE_DS_01",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1097551039"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/FUTURE_DS_01"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Superstore Sales Dashboard: Power BI dashboard analyzing sales performance for a global superstore chain. Category: Data Analysis. Primary language: . Topics: . README summary: # 📈 Superstore Sales Dashboard\n\nThis repository contains the Power BI Desktop file (`Superstore Sales Dashboard.pbix`) for an interactive dashboard designed to analyze and visualize sales performance for a global superstore chain.\n\nThe dashboard provides key insights into revenue, profit, and order metrics segmented by various dimensions like geography, product categories, and customer segments.\n\n---\n\n## ✨ Key Features of the Dashboard\n\n* **Sales Performance Overview:** Track total sales, total profit, and key financial ratios.\n* **Geographic Analysis:** Visualize performance across different regions, countries, and states.\n* **Product Insights:** Analyze sales and profit broken down by product **Category** and **Sub-Category** to identify top and underperforming items.\n* **Customer Segmentation:** Understand sales contribution and profitability across different **Customer Segments** (e.g., Consumer, Corporate, Home Office).\n* **Time-Series Trends:** Analyze monthly, quarterly, and annual sales and profit trends.\n* **Visualization Variety:** Includes diverse visual elements such as a generated image and charts, allowing for clear data representation.\n\n\n---\n\n## 📊 Data Source\n\nThe dashboard utilizes the popular **Superstore** dataset, which was **downloaded from Kaggle**. This dataset contains sales transaction information across a large product catalog and customer base.\nhttps://www.kaggle.com/datasets/karunimiddisetty/superstore-sales\n\nThe Power BI file likely contains the following tables (or similar):\n\n* **`Orders`**: Contains details for each transaction, including Sales, Profit, Quantity, and Order Date.\n* **`Returns`**: Records of returned items.\n* **`People`**: Contains information about regional managers (if used in the dashboard).\n\n**Note:** The `.pbix` file is self-contained and includes the imported data model. No external data connections or credentials are required to open and explore the dashboard.\n\n---\n\n## 🔑 Key Performance Indicators (KPIs)\n\nThe following primary measures are calculated and displayed throughout the dashboard:\n\n| KPI (Measure) | Description |\n| :--- | :--- |\n| **Total Sales** | Sum of sales revenue across all orders is 2.30M. |\n| **Total Profit** | Sum of profit generated across all orders 286.40K. |\n| **Total Discount** | The Sum of Discount applied is 1.56K. |\n| **Highest sales** | West region contributes the largest share of profit, accounting for 37.86% ($108.42K) of the total profit. |\n| **Peak** | A major peak in sales, exceeding $100K, occurred in the latter half of 2014. |\n\n---\n\n## 🏷️ Primary Data Fields\n\nThe analysis relies heavily on the following dimensional fields for slicing and filtering:\n\n* **Geographical:** Region, State, City, Country/Territory.\n* **Product:** Category, Sub-Category, Product Name.\n* **Customer:** Customer Name, Segment.\n* **Time:** Order Date (used to derive Year, Quarter, Month).\n* **Shipping:** Ship Mode.\n\n---\n\n## 💻 Requirements\n\nTo open and interact with this dashboard, you must have:\n\n1.  **Power BI Desktop** installed on your system.\n\n---\n\n## 📶 Screenshots / Demo\nExample: https://github.com/SaiKarun-28/FUTURE_DS_01/blob/main/Snapshot%20of%20the%20dashboard%20(3).png\n\n---\n*Created by Sai Karun*\n",
+      "contentHash": "c81099a65d42b389",
+      "documentId": "project-1097551039",
+      "sourceTitle": "Superstore Sales Dashboard",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/FUTURE_DS_01",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/FUTURE_DS_01"
+      ],
+      "updatedAt": "2025-12-02T13:38:48Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Road Accident Analysis: Jupyter notebook analysis of road accident and miles-driven datasets. Category: Data Analysis. Primary language: Jupyter Notebook. Topics: .",
+          "content_hash": "438fed2d68f1eb68",
+          "document_id": "projects",
+          "entity": "Road Accident Analysis",
+          "observed_at": "2025-06-14T18:43:40Z",
+          "section_id": "projects/accident",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1002115463"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/accident"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Road Accident Analysis: Jupyter notebook analysis of road accident and miles-driven datasets. Category: Data Analysis. Primary language: Jupyter Notebook. Topics: .",
+      "contentHash": "438fed2d68f1eb68",
+      "documentId": "project-1002115463",
+      "sourceTitle": "Road Accident Analysis",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/accident",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/accident"
+      ],
+      "updatedAt": "2025-06-14T18:43:40Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Deep Learning Notebooks: AICTE deep-learning notebooks covering ANN basics, emotion recognition, fruit image classification, and mask-detection CNN. Category: Machine Learning. Primary language: Jupyter Notebook. Topics: . README summary: \n",
+          "content_hash": "e949e3f25b35a1f8",
+          "document_id": "projects",
+          "entity": "Deep Learning Notebooks",
+          "observed_at": "2025-06-14T18:20:56Z",
+          "section_id": "projects/Deep-learning",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "1002105660"
+          ],
+          "source_urls": [
+            "https://github.com/SaiKarun-28/Deep-learning"
+          ],
+          "topic": "project",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Deep Learning Notebooks: AICTE deep-learning notebooks covering ANN basics, emotion recognition, fruit image classification, and mask-detection CNN. Category: Machine Learning. Primary language: Jupyter Notebook. Topics: . README summary: \n",
+      "contentHash": "e949e3f25b35a1f8",
+      "documentId": "project-1002105660",
+      "sourceTitle": "Deep Learning Notebooks",
+      "sourceType": "project",
+      "sourceUrl": "https://github.com/SaiKarun-28/Deep-learning",
+      "sourceUrls": [
+        "https://github.com/SaiKarun-28/Deep-learning"
+      ],
+      "updatedAt": "2025-06-14T18:20:56Z",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Develop GenAI Apps with Gemini and Streamlit Skill Badge issued by Google Cloud Skills Badge. Issued 2025-10-31. Tags: Text generation with Gemini and prompt engineering, Applying function calls using the Python SDK and Gemini API, Deploying a Streamlit app on Cloud Run via Docker container.",
+          "content_hash": "3855c344d447812b",
+          "document_id": "certifications",
+          "entity": "Develop GenAI Apps with Gemini and Streamlit Skill Badge",
+          "observed_at": "2025-10-31",
+          "section_id": "certifications/develop-genai-apps-with-gemini-and-streamlit",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "develop-genai-apps-with-gemini-and-streamlit"
+          ],
+          "source_urls": [
+            "https://www.credly.com/badges/placeholder-1"
+          ],
+          "topic": "credential",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Develop GenAI Apps with Gemini and Streamlit Skill Badge issued by Google Cloud Skills Badge. Issued 2025-10-31. Tags: Text generation with Gemini and prompt engineering, Applying function calls using the Python SDK and Gemini API, Deploying a Streamlit app on Cloud Run via Docker container.",
+      "contentHash": "3855c344d447812b",
+      "documentId": "certificate-develop-genai-apps-with-gemini-and-streamlit",
+      "sourceTitle": "Develop GenAI Apps with Gemini and Streamlit Skill Badge",
+      "sourceType": "certificate",
+      "sourceUrl": "https://www.credly.com/badges/placeholder-1",
+      "sourceUrls": [
+        "https://www.credly.com/badges/placeholder-1"
+      ],
+      "updatedAt": "2025-10-31",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Set Up a Google Cloud Network Skill Badge issued by Google Cloud Skills Badge. Issued 2025-10-31. Tags: Designing VPC networks and subnets, Configuring routes and firewalls, Connecting resources securely across regions.",
+          "content_hash": "386a9b8f17f552d0",
+          "document_id": "certifications",
+          "entity": "Set Up a Google Cloud Network Skill Badge",
+          "observed_at": "2025-10-31",
+          "section_id": "certifications/set-up-a-google-cloud-network",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "set-up-a-google-cloud-network"
+          ],
+          "source_urls": [
+            "https://www.credly.com/badges/placeholder-2"
+          ],
+          "topic": "credential",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Set Up a Google Cloud Network Skill Badge issued by Google Cloud Skills Badge. Issued 2025-10-31. Tags: Designing VPC networks and subnets, Configuring routes and firewalls, Connecting resources securely across regions.",
+      "contentHash": "386a9b8f17f552d0",
+      "documentId": "certificate-set-up-a-google-cloud-network",
+      "sourceTitle": "Set Up a Google Cloud Network Skill Badge",
+      "sourceType": "certificate",
+      "sourceUrl": "https://www.credly.com/badges/placeholder-2",
+      "sourceUrls": [
+        "https://www.credly.com/badges/placeholder-2"
+      ],
+      "updatedAt": "2025-10-31",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Prompt Design in Vertex AI Skill Badge issued by Google Cloud Skills Badge. Issued 2025-10-30. Tags: Crafting effective prompts for Vertex AI, Controlling output format and temperature, Evaluating prompt quality and iterating.",
+          "content_hash": "e97a734728928e3d",
+          "document_id": "certifications",
+          "entity": "Prompt Design in Vertex AI Skill Badge",
+          "observed_at": "2025-10-30",
+          "section_id": "certifications/prompt-design-in-vertex-ai",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "prompt-design-in-vertex-ai"
+          ],
+          "source_urls": [
+            "https://www.credly.com/badges/placeholder-3"
+          ],
+          "topic": "credential",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Prompt Design in Vertex AI Skill Badge issued by Google Cloud Skills Badge. Issued 2025-10-30. Tags: Crafting effective prompts for Vertex AI, Controlling output format and temperature, Evaluating prompt quality and iterating.",
+      "contentHash": "e97a734728928e3d",
+      "documentId": "certificate-prompt-design-in-vertex-ai",
+      "sourceTitle": "Prompt Design in Vertex AI Skill Badge",
+      "sourceType": "certificate",
+      "sourceUrl": "https://www.credly.com/badges/placeholder-3",
+      "sourceUrls": [
+        "https://www.credly.com/badges/placeholder-3"
+      ],
+      "updatedAt": "2025-10-30",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "HackerRank Orchestrate issued by HackerRank. Issued 2026-06-01. Tags: Project submission, Participation.",
+          "content_hash": "e1da54f7aead8a4d",
+          "document_id": "certifications",
+          "entity": "HackerRank Orchestrate",
+          "observed_at": "2026-06-01",
+          "section_id": "certifications/hackerrank-orchestrate",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "hackerrank-orchestrate"
+          ],
+          "source_urls": [
+            "https://www.hackerrank.com/certificates/placeholder"
+          ],
+          "topic": "credential",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "HackerRank Orchestrate issued by HackerRank. Issued 2026-06-01. Tags: Project submission, Participation.",
+      "contentHash": "e1da54f7aead8a4d",
+      "documentId": "certificate-hackerrank-orchestrate",
+      "sourceTitle": "HackerRank Orchestrate",
+      "sourceType": "certificate",
+      "sourceUrl": "https://www.hackerrank.com/certificates/placeholder",
+      "sourceUrls": [
+        "https://www.hackerrank.com/certificates/placeholder"
+      ],
+      "updatedAt": "2026-06-01",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Bachelor of Technology in Internet of Things — education. Malla Reddy Engineering College and Management Sciences. 2022–2026. CGPA 6.8/10",
+          "content_hash": "c4739fd529bee5c7",
+          "document_id": "milestones",
+          "entity": "Bachelor of Technology in Internet of Things",
+          "observed_at": "",
+          "section_id": "education-btech-iot",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "education-btech-iot"
+          ],
+          "source_urls": [
+            "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf"
+          ],
+          "topic": "education",
+          "verification_status": "source_verified"
+        }
+      ],
+      "content": "Bachelor of Technology in Internet of Things — education. Malla Reddy Engineering College and Management Sciences. 2022–2026. CGPA 6.8/10",
+      "contentHash": "c4739fd529bee5c7",
+      "documentId": "milestone-education-btech-iot",
+      "sourceTitle": "Bachelor of Technology in Internet of Things",
+      "sourceType": "milestone",
+      "sourceUrl": "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf",
+      "sourceUrls": [
+        "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "Data Analyst Intern — MSME — internship. MSME. May 2025–June 2025. Data preprocessing, analysis, and visualization using Python, SQL, and Power BI; preparing structured datasets and analytical findings; identifying patterns, trends, inconsistencies, and data-quality issues; preparing reports using defined processes. Confirmation needed: Resume and portfolio differ in duration wording and named tools; confirm exact duration, organization name, role title, duties, and tools before using more specific claims.",
+          "content_hash": "a9750ef31ea5bdb2",
+          "document_id": "milestones",
+          "entity": "Data Analyst Intern — MSME",
+          "observed_at": "",
+          "section_id": "internship-msme-data-analyst",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "internship-msme-data-analyst"
+          ],
+          "source_urls": [
+            "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf"
+          ],
+          "topic": "internship",
+          "verification_status": "requires_owner_confirmation"
+        }
+      ],
+      "content": "Data Analyst Intern — MSME — internship. MSME. May 2025–June 2025. Data preprocessing, analysis, and visualization using Python, SQL, and Power BI; preparing structured datasets and analytical findings; identifying patterns, trends, inconsistencies, and data-quality issues; preparing reports using defined processes. Confirmation needed: Resume and portfolio differ in duration wording and named tools; confirm exact duration, organization name, role title, duties, and tools before using more specific claims.",
+      "contentHash": "a9750ef31ea5bdb2",
+      "documentId": "milestone-internship-msme-data-analyst",
+      "sourceTitle": "Data Analyst Intern — MSME",
+      "sourceType": "milestone",
+      "sourceUrl": "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf",
+      "sourceUrls": [
+        "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    },
+    {
+      "chunks": [
+        {
+          "content": "AI Intern — Edunet Foundation — internship. Edunet Foundation. June 2025–July 2025. Microsoft Azure AI and Cognitive Services, applying analytical and problem-solving skills to AI-based solutions and technical requirements. Confirmation needed: Confirm whether this was a completed internship, program, or training placement and confirm official organization/title wording.",
+          "content_hash": "0f87090fd87d6493",
+          "document_id": "milestones",
+          "entity": "AI Intern — Edunet Foundation",
+          "observed_at": "",
+          "section_id": "internship-edunet-ai",
+          "sensitivity": "public_profile",
+          "source_ids": [
+            "internship-edunet-ai"
+          ],
+          "source_urls": [
+            "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf"
+          ],
+          "topic": "internship",
+          "verification_status": "requires_owner_confirmation"
+        }
+      ],
+      "content": "AI Intern — Edunet Foundation — internship. Edunet Foundation. June 2025–July 2025. Microsoft Azure AI and Cognitive Services, applying analytical and problem-solving skills to AI-based solutions and technical requirements. Confirmation needed: Confirm whether this was a completed internship, program, or training placement and confirm official organization/title wording.",
+      "contentHash": "0f87090fd87d6493",
+      "documentId": "milestone-internship-edunet-ai",
+      "sourceTitle": "AI Intern — Edunet Foundation",
+      "sourceType": "milestone",
+      "sourceUrl": "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf",
+      "sourceUrls": [
+        "https://saikarun-28.github.io/sai-karun-portfolio/assets/resume.pdf"
+      ],
+      "updatedAt": "",
+      "visibility": "public"
+    }
+  ]
+}
