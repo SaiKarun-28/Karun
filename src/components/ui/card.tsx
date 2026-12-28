@@ -13,7 +13,7 @@ const materialClasses: Record<string, string> = {
   heavy: "material-heavy",
   medium: "material-medium",
   light: "material-light",
-  editorial: "material-editorial",
+  editorial: "material-medium",
 };
 
 // Spring configs
@@ -26,19 +26,19 @@ export function Card({
   elevated = false,
   material = "medium",
   children,
+  ...props
 }: CardProps) {
   const matClass = materialClasses[material] || materialClasses.medium;
 
-  // Spring config: critically damped for UI, slight bounce for momentum interactions
   const springHover = { y: -4, scale: 1.005, transition: springConfig };
-  const springTap = { scale: 0.985, transition: springQuick };
+  const springTap = { scale: 0.99, transition: springQuick };
 
   return (
     <m.div
-      className={`relative rounded-xl border overflow-hidden motion-safe ${padded ? "p-6" : "p-4"} ${matClass} ${className}`}
+      className={`relative flex h-full flex-col rounded-xl border overflow-hidden motion-safe ${padded ? "p-6" : "p-4"} ${matClass} ${className}`}
       whileHover={elevated ? springHover : { y: -2, transition: springConfig }}
       whileTap={springTap}
-      layout
+      {...(props as Record<string, unknown>)}
     >
       {children}
     </m.div>
@@ -78,7 +78,7 @@ export function CardContent({
   children,
 }: HTMLAttributes<HTMLDivElement> & { children: React.ReactNode }) {
   return (
-    <div className={`mt-2 grid grid-cols-1 gap-4 ${className}`}>{children}</div>
+    <div className={`mt-2 flex flex-1 flex-col gap-3 ${className}`}>{children}</div>
   );
 }
 
@@ -88,7 +88,7 @@ export function CardFooter({
 }: HTMLAttributes<HTMLDivElement> & { children: React.ReactNode }) {
   return (
     <div
-      className={`mt-4 flex flex-row items-center justify-between gap-2 border-t border-border/50 pt-4 ${className}`}
+      className={`mt-auto flex flex-row items-center justify-between gap-2 border-t border-border/50 pt-4 ${className}`}
     >
       {children}
     </div>

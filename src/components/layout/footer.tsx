@@ -26,7 +26,7 @@ export function Footer() {
         transition={springConfig}
         className="py-10"
       >
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="section-shell">
           <m.div
             className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-sm"
             initial={{ opacity: 0, y: 10 }}
@@ -84,7 +84,7 @@ export function Footer() {
               )}
             </nav>
 
-            <div className="flex items-center gap-4">
+            <div className="flex items-center justify-center gap-4 md:pr-16">
               <p className="text-xs text-muted-foreground">
                 &copy; 2026 Karun.
               </p>

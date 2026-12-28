@@ -33,15 +33,15 @@ const sizes: Record<string, string> = {
 const springConfig = { type: "spring" as const, stiffness: 300, damping: 25, mass: 0.8 };
 
 const variantHover: Record<string, object> = {
-  primary: { boxShadow: "0 0 0 1px rgba(56,189,248,0.4), 0 8px 32px -8px rgba(56,189,248,0.2)", scale: 1.01, y: -1 },
-  secondary: { backgroundColor: "var(--muted)", borderColor: "rgba(56,189,248,0.3)", scale: 1.01, y: -1 },
-  outline: { backgroundColor: "var(--muted)", borderColor: "rgba(56,189,248,0.4)", scale: 1.01, y: -1 },
+  primary: { boxShadow: "0 0 0 1px rgba(20,184,166,0.4), 0 8px 32px -8px rgba(20,184,166,0.28)", scale: 1.01, y: -1 },
+  secondary: { backgroundColor: "var(--muted)", borderColor: "rgba(20,184,166,0.35)", scale: 1.01, y: -1 },
+  outline: { backgroundColor: "var(--muted)", borderColor: "rgba(20,184,166,0.45)", scale: 1.01, y: -1 },
   ghost: { backgroundColor: "var(--muted)", scale: 1.01, y: -1 },
   destructive: { backgroundColor: "rgba(239,68,68,0.9)", scale: 1.01, y: -1 },
 };
 
 const variantTap: Record<string, object> = {
-  primary: { boxShadow: "0 0 0 1px rgba(56,189,248,0.3), 0 2px 8px -2px rgba(56,189,248,0.15)", scale: 0.97 },
+  primary: { boxShadow: "0 0 0 1px rgba(20,184,166,0.3), 0 2px 8px -2px rgba(20,184,166,0.2)", scale: 0.97 },
   secondary: { backgroundColor: "var(--muted)", scale: 0.97 },
   outline: { backgroundColor: "var(--muted)", scale: 0.97 },
   ghost: { backgroundColor: "var(--muted)", scale: 0.97 },

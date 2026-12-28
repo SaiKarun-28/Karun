@@ -200,9 +200,9 @@ export function Chatbot() {
             role="dialog"
             aria-modal="false"
             aria-label="Karun's AI Portfolio Assistant"
-            initial={prefersReducedMotion ? { opacity: 0, scale: 0.9, y: 20 } : { opacity: 0, scale: 0.9, y: 20 }}
-            animate={prefersReducedMotion ? { opacity: 1, scale: 1, y: 0 } : { opacity: 1, scale: 1, y: 0 }}
-            exit={prefersReducedMotion ? { opacity: 0, scale: 0.9, y: 20 } : { opacity: 0, scale: 0.9, y: 20 }}
+            initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.95, y: 16 }}
+            animate={prefersReducedMotion ? { opacity: 1 } : { opacity: 1, scale: 1, y: 0 }}
+            exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.95, y: 16 }}
             transition={springPanel}
             style={{ transformOrigin: "bottom right" }}
             className="fixed inset-x-3 bottom-[5.25rem] z-[60] flex h-[min(34rem,calc(100dvh-7rem))] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl sm:inset-x-auto sm:bottom-24 sm:right-7 sm:w-[420px] glow-teal"
@@ -387,12 +387,9 @@ export function Chatbot() {
                   type="text"
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter" && !e.shiftKey) e.preventDefault();
-                  }}
-                  placeholder="Ask about the portfolio&hellip;"
+                  placeholder="Ask about the portfolio…"
                   autoComplete="off"
-                  className="min-w-0 flex-1 rounded-lg border border-border bg-[#101218] px-4 py-2.5 text-sm text-foreground placeholder:text-[#777] focus-visible-ring disabled:opacity-50"
+                  className="min-w-0 flex-1 rounded-lg border border-border bg-[#101218] px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/70 focus-visible-ring disabled:opacity-50"
                   disabled={loading}
                 />
                 <Button

@@ -35,7 +35,8 @@ export function Skills() {
         <m.div
           variants={groupVariants}
           initial="hidden"
-          animate="visible"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
           className="mb-14"
         >
           <div className="section-accent mb-4">
@@ -52,7 +53,8 @@ export function Skills() {
         <m.div
           variants={containerVariants}
           initial="hidden"
-          animate="visible"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.1 }}
           className="grid gap-10 lg:grid-cols-2"
         >
           {groups.map((group, groupIndex) => (

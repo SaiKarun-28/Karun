@@ -25,7 +25,7 @@ function buildContactLinks(profile: ProfileData): ContactLink[] {
       label: "Email",
       hint: "Send a message",
       ariaLabel: "Email Karun",
-      href: `https://mail.google.com/mail/?view=cm&fs=1&to=isaikarun536@gmail.com`,
+      href: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.contact.email)}`,
       icon: "✉",
     });
   }
@@ -149,7 +149,7 @@ export function Contact() {
                         </span>
 <span className="block text-sm text-muted-foreground">
   {link.label === "Phone" && phoneRevealed ? (
-    <span className="select-all font-mono text-foreground">9346095605</span>
+    <span className="select-all font-mono text-foreground">{profile.contact?.mobile ?? link.hint}</span>
   ) : (
     link.hint
   )}

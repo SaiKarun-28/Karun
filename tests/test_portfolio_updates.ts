@@ -71,10 +71,10 @@ describe("Hero presents the primary View Projects action", () => {
     assert.ok(content.includes('href="#projects"'), "hero links to Projects");
   });
 
-  it("hero renders a summary card beside it with real skill chips", () => {
+  it("hero shows an inline metadata strip with real skills instead of a heavy side card", () => {
     const content = hero();
-    assert.ok(content.includes("Portfolio at a glance"), "summary card present");
-    assert.ok(content.includes("content/skills.json"), "skill chips sourced from skills.json");
+    assert.ok(!content.includes("Portfolio at a glance"), "summary card removed per approved redesign");
+    assert.ok(content.includes("content/skills.json"), "top stack sourced from skills.json");
   });
 
   it("Projects and Contact sections still exist on the home page", () => {
@@ -296,9 +296,9 @@ describe("Navbar section links", () => {
     }
   });
 
-  it("navbar renders no brand logo or home link", () => {
+  it("navbar renders the Karun brand mark without .ai domain", () => {
     const navbar = readSource("src/components/layout/navbar.tsx");
-    assert.ok(!navbar.includes("Karun"), "navbar brand removed");
+    assert.ok(navbar.includes("Karun"), "navbar brand mark present");
     assert.ok(!navbar.includes(".ai"), "navbar brand domain removed");
   });
 

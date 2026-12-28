@@ -77,10 +77,6 @@ export function Projects() {
     },
   };
 
-  const filterVariants = {
-    hidden: { opacity: 0, scale: 0.9 },
-    visible: { opacity: 1, scale: 1, transition: springQuick },
-  };
 
   return (
     <section className="scroll-mt-24 border-t border-border/40 px-4 py-20 sm:px-6 sm:py-28">
@@ -96,65 +92,58 @@ export function Projects() {
           project to see its details.
         </p>
 
-        <AnimatePresence mode="wait">
-          <m.div
-            key={selectedCategory}
-            className="flex flex-wrap gap-2 mb-10"
-            role="group"
-            aria-label="Filter projects by category"
-            initial="hidden"
-            animate="visible"
-            exit="hidden"
-            variants={filterVariants}
-          >
-            {categories.map((category) => {
-              const pressed = selectedCategory === category;
-              const count =
-                category === ALL_CATEGORIES
-                  ? all.length
-                  : all.filter((p) => (p.category?.trim() || "Uncategorized") === category).length;
-              return (
-                <m.button
-                  key={category}
-                  type="button"
-                  aria-pressed={pressed}
-                  aria-label={`${category} (${count} ${count === 1 ? "project" : "projects"})`}
-                  onClick={() => {
-                    setSelectedCategory(category);
-                    setExpandedId(null);
-                    setVisibleCount(INITIAL_VISIBLE_COUNT);
-                  }}
-                  variants={filterVariants}
-                  whileHover={pressed ? undefined : { scale: 1.02, transition: springQuick }}
-                  whileTap={{ scale: 0.97, transition: springQuick }}
-                  className={`min-h-[44px] rounded-full px-4 py-2 text-sm font-medium transition-all ${
-                    pressed
-                      ? "bg-primary text-primary-foreground shadow-[0_0_0_1px_rgba(20,184,166,0.3)]"
-                      : "border border-border bg-[#0A0C12]/50 text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-[#101218]"
-                  }`}
-                >
-                  {category}{" "}
-                  <span aria-hidden="true" className="opacity-70">
-                    ({count})
-                  </span>
-                </m.button>
-              );
-            })}
-          </m.div>
-        </AnimatePresence>
+        <div
+          className="flex flex-wrap gap-2 mb-10"
+          role="group"
+          aria-label="Filter projects by category"
+        >
+          {categories.map((category) => {
+            const pressed = selectedCategory === category;
+            const count =
+              category === ALL_CATEGORIES
+                ? all.length
+                : all.filter((p) => (p.category?.trim() || "Uncategorized") === category).length;
+            return (
+              <m.button
+                key={category}
+                type="button"
+                aria-pressed={pressed}
+                aria-label={`${category} (${count} ${count === 1 ? "project" : "projects"})`}
+                onClick={() => {
+                  setSelectedCategory(category);
+                  setExpandedId(null);
+                  setVisibleCount(INITIAL_VISIBLE_COUNT);
+                }}
+                whileHover={pressed ? undefined : { scale: 1.02, transition: springQuick }}
+                whileTap={{ scale: 0.97, transition: springQuick }}
+                className={`min-h-[44px] rounded-full px-4 py-2 text-sm font-medium transition-all focus-visible-ring ${
+                  pressed
+                    ? "bg-primary text-primary-foreground shadow-[0_0_0_1px_rgba(20,184,166,0.3)]"
+                    : "border border-border bg-[#0A0C12]/50 text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-[#101218]"
+                }`}
+              >
+                {category}{" "}
+                <span aria-hidden="true" className="opacity-70">
+                  ({count})
+                </span>
+              </m.button>
+            );
+          })}
+        </div>
 
         {visible.length === 0 ? (
           <p className="text-muted-foreground">No projects in this category yet.</p>
         ) : (
           <>
-            <AnimatePresence mode="popLayout">
+            <AnimatePresence mode="wait">
               <m.div
                 key={selectedCategory}
                 id="projects-grid"
                 className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3"
                 variants={containerVariants}
                 initial="hidden"
-                animate="visible"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.05 }}
               >
                 {shown.map((project, index) => {
                   const expanded = expandedId === project.id;
@@ -169,11 +158,8 @@ export function Projects() {
                         />
                         <CardContent>
                           {project.featured && (
-                            <span className="inline-flex items-center gap-1 rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary mb-3">
-                              <span className="relative flex h-1.5 w-1.5">
-                                <span className="absolute inline-flex h-full w-full animate-pulse rounded-full bg-primary opacity-75" />
-                                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-primary" />
-                              </span>
+                            <span className="inline-flex w-fit self-start items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary mb-1">
+                              <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
                               Featured
                             </span>
                           )}
