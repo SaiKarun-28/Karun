@@ -159,6 +159,16 @@ export async function handleChatRequest(
     return errorResponse(parsed.status, parsed.error);
   }
 
+  const greetingRegex = /^\s*(hi|hello|hey|greetings|good\s+(morning|afternoon|evening))\b/i;
+  if (greetingRegex.test(parsed.message)) {
+    return NextResponse.json({
+      answer: "Hello! I am Karun's AI Portfolio Assistant. How can I help you explore Karun's projects, technical skills, certificates, or background today?",
+      sources: [{ title: "Portfolio", url: "/#about" }],
+      provider: null,
+      requestId: crypto.randomUUID(),
+    });
+  }
+
   const { chunks, hasUnconfirmed, hasConflicts, hasNotVerified, hasStale } = doRetrieve(parsed.message);
 
   if (chunks.length === 0) {

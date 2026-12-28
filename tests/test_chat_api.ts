@@ -185,6 +185,15 @@ describe("handleChatRequest", () => {
     );
   });
 
+  it("responds formally to greetings like 'Hi' or 'Hello'", async () => {
+    const res = await handleChatRequest(makeRequest(JSON.stringify({ message: "Hi there!" })), {
+      limiter: allowAll,
+    });
+    assert.strictEqual(res.status, 200);
+    const data = await res.json();
+    assert.ok(data.answer.includes("AI Portfolio Assistant"), "should greet professionally");
+  });
+
   it("passes owner-confirmation caveats into the prompt for unconfirmed evidence", async () => {
     let capturedSystem = "";
     const res = await handleChatRequest(makeRequest(JSON.stringify({ message: "MSME internship data analyst" })), {
