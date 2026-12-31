@@ -37,13 +37,6 @@ function stripSourceLines(content: string): string {
     .trimEnd();
 }
 
-const SUGGESTED_QUESTIONS = [
-  "What projects has Karun built?",
-  "Tell me about the AI Research Agent",
-  "What is Karun's technical focus?",
-  "How can I contact Karun?",
-];
-
 const MAX_HISTORY_TURNS = 6;
 
 interface Message {
@@ -156,11 +149,6 @@ export function Chatbot() {
     [input, loading, messages, addMessage]
   );
 
-  const handleSuggestion = useCallback((q: string) => {
-    setInput(q);
-    inputRef.current?.focus();
-  }, []);
-
   const toggleLabel = open ? "Close assistant" : "Open Karun's AI Portfolio Assistant";
 
   return (
@@ -254,29 +242,19 @@ export function Chatbot() {
             >
               {messages.length === 0 && (
                 <m.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
+                  initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 12 }}
+                  animate={prefersReducedMotion ? { opacity: 1 } : { opacity: 1, y: 0 }}
                   transition={springCard}
-                  className="flex flex-col items-center justify-center h-full text-center"
+                  className="flex flex-col items-center justify-center h-full px-4 text-center"
                 >
-                  <p className="text-muted-foreground text-sm mb-6">
-                    Ask me about Karun&apos;s verified portfolio.
-                  </p>
-                  <div className="flex flex-col gap-2 w-full">
-                    {SUGGESTED_QUESTIONS.map((q, i) => (
-                      <m.button
-                        key={q}
-                        onClick={() => handleSuggestion(q)}
-                        initial={{ opacity: 0, x: -20 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ ...springCard, delay: i * 0.05 }}
-                        whileHover={prefersReducedMotion ? undefined : { x: 4, transition: springQuick }}
-                        whileTap={prefersReducedMotion ? undefined : { scale: 0.98, transition: springQuick }}
-                        className="text-left px-4 py-2 min-h-[44px] rounded-lg border border-border/60 bg-[#0A0C12]/60 text-sm text-foreground transition-colors hover:border-primary/50 hover:text-primary hover:bg-[#101218]/80"
-                      >
-                        {q}
-                      </m.button>
-                    ))}
+                  <div className="max-w-[280px] space-y-2.5 rounded-2xl border border-border/60 bg-[#0A0C12]/60 px-5 py-6">
+                    <p className="text-lg font-semibold tracking-tight text-foreground">
+                      Welcome! <span aria-hidden="true">👋</span>
+                    </p>
+                    <p className="text-sm leading-relaxed text-muted-foreground">
+                      Thanks for stopping by. Ask me anything about Karun&apos;s work,
+                      background, or contact details.
+                    </p>
                   </div>
                 </m.div>
               )}
