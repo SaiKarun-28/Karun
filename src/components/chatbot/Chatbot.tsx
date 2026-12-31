@@ -171,23 +171,34 @@ export function Chatbot() {
         aria-label={toggleLabel}
         aria-expanded={open}
         aria-controls="chat-panel"
-        className={`fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-[60] flex min-h-[48px] min-w-[48px] items-center justify-center rounded-full border border-border bg-primary px-3.5 text-primary-foreground shadow-[0_10px_35px_rgba(20,184,166,0.35)] transition-all ${open ? "scale-95" : "scale-100"} hover-glow-teal`}
-        whileHover={prefersReducedMotion ? undefined : { scale: 1.05, transition: springQuick }}
+        className={`fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-[60] flex h-12 w-12 items-center justify-center rounded-full border border-border bg-primary text-primary-foreground shadow-[0_10px_35px_rgba(20,184,166,0.35)] transition-all ${open ? "scale-95" : "scale-100"} ${!open && !prefersReducedMotion ? "bot-wave-active bot-float" : ""} hover-glow-teal focus-visible-ring`}
+        whileHover={prefersReducedMotion ? undefined : { scale: 1.07, transition: springQuick }}
         whileTap={prefersReducedMotion ? undefined : { scale: 0.95, transition: springQuick }}
       >
         <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
+          width="28"
+          height="28"
           viewBox="0 0 24 24"
           fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
           aria-hidden="true"
         >
-          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          {/* Antenna */}
+          <line x1="12" y1="3" x2="12" y2="6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+          <circle cx="12" cy="2.6" r="1.2" fill="currentColor" />
+          {/* Head */}
+          <rect x="6" y="6" width="12" height="10" rx="3.5" fill="currentColor" />
+          {/* Eyes */}
+          <circle className="bot-eye" cx="9.8" cy="11" r="1.15" fill="var(--primary)" />
+          <circle className="bot-eye" cx="14.2" cy="11" r="1.15" fill="var(--primary)" />
+          {/* Left arm */}
+          <line x1="6" y1="13.5" x2="4" y2="15.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+          {/* Right waving arm */}
+          <g className="bot-arm">
+            <line x1="18" y1="14" x2="21.2" y2="10.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <circle cx="21.4" cy="10.1" r="1.1" fill="currentColor" />
+          </g>
+          {/* Body */}
+          <path d="M8.5 17.5h7a2 2 0 0 1 2 2v1H6.5v-1a2 2 0 0 1 2-2z" fill="currentColor" />
         </svg>
         <span className="sr-only">{toggleLabel}</span>
       </m.button>
