@@ -137,13 +137,13 @@ function CertificateCard({ cert }: { cert: Certificate }) {
             {tags.slice(0, 3).map((tag) => (
               <span
                 key={tag}
-                className="rounded-md border border-border/60 bg-[#0A0C12]/50 px-2.5 py-1 text-xs text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary"
+                className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground"
               >
                 {tag}
               </span>
             ))}
             {tags.length > 3 && (
-              <span className="rounded-md border border-border/60 bg-[#0A0C12]/50 px-2.5 py-1 text-xs text-muted-foreground">
+              <span className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground">
                 +{tags.length - 3} more
               </span>
             )}

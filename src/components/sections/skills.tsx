@@ -71,7 +71,7 @@ export function Skills() {
                     custom={groupIndex * 10 + itemIndex}
                     whileHover={{ scale: 1.05, y: -1, transition: springCard }}
                     whileTap={{ scale: 0.95, transition: { type: "spring", stiffness: 500, damping: 35, mass: 0.7 } }}
-                    className="rounded-md border border-border/60 bg-[#0A0C12]/50 px-3 py-1.5 text-xs font-mono font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary hover:bg-[#101218]"
+                    className="rounded-full border border-black/[0.08] bg-white px-3.5 py-1.5 text-[13px] font-medium text-foreground shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-colors hover:border-primary/40 hover:text-primary"
                   >
                     {item.name}
                   </m.span>

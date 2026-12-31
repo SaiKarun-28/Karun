@@ -72,10 +72,10 @@ export function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-[55] px-4 pt-3 pb-2 sm:px-6">
+    <header className="sticky top-0 z-[55] border-b border-black/[0.06] bg-white/80 backdrop-blur-xl supports-[backdrop-filter]:bg-white/70">
       <nav
         aria-label="Main navigation"
-        className="relative mx-auto flex max-w-[82rem] items-center justify-between gap-4 rounded-2xl border border-border/80 bg-[#0A0C12]/75 px-4 py-2.5 shadow-2xl backdrop-blur-xl sm:px-5 sm:py-2.5"
+        className="section-shell relative flex h-14 items-center justify-between gap-4"
       >
         <Link
           href="/"
@@ -87,15 +87,12 @@ export function Navbar() {
               window.history.replaceState(null, "", "/");
             }
           }}
-          className="inline-flex items-center gap-2.5 rounded-lg pr-2 text-foreground transition-opacity hover:opacity-90 focus-visible-ring"
+          className="inline-flex items-center gap-2 rounded-md text-[15px] font-semibold tracking-[-0.02em] text-foreground transition-opacity hover:opacity-75 focus-visible-ring"
         >
-          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-primary/35 bg-primary/10 font-mono text-xs font-semibold text-primary">
-            K.
-          </span>
-          <span className="text-sm font-semibold tracking-tight">Karun</span>
+          Karun
         </Link>
 
-        <div className="hidden items-center gap-1 lg:flex">
+        <div className="hidden items-center gap-6 lg:flex">
           {NAV_LINKS.map((link) => {
             const active = isHome && activeId === link.id;
             return (
@@ -104,10 +101,10 @@ export function Navbar() {
                 href={`/${link.href}`}
                 onClick={(event) => goToSection(link.id, event)}
                 aria-current={active ? "true" : undefined}
-                className={`whitespace-nowrap rounded-lg px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible-ring ${
+                className={`whitespace-nowrap text-[13px] transition-colors focus-visible-ring rounded-sm ${
                   active
-                    ? "bg-primary/12 text-primary border border-primary/25"
-                    : "border border-transparent text-muted-foreground hover:bg-[#131720]/80 hover:text-foreground"
+                    ? "font-semibold text-foreground"
+                    : "font-normal text-muted-foreground hover:text-foreground"
                 }`}
               >
                 {link.label}
@@ -116,33 +113,19 @@ export function Navbar() {
           })}
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
           <button
             type="button"
             onClick={openAssistant}
-            className="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-border/80 bg-[#0E1118]/80 px-3.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:border-primary/45 hover:text-primary focus-visible-ring"
+            className="hidden sm:inline-flex items-center gap-1 rounded-full text-[13px] font-medium text-primary transition-opacity hover:opacity-80 focus-visible-ring"
           >
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.9"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-              className="text-primary"
-            >
-              <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z" />
-            </svg>
-            Ask AI
+            Ask AI <span aria-hidden="true">→</span>
           </button>
 
           <button
             type="button"
             onClick={() => setOpen((value) => !value)}
-            className="rounded-lg border border-border p-2 text-foreground transition-colors hover:border-primary/40 hover:text-primary focus-visible-ring lg:hidden"
+            className="rounded-lg p-2 text-foreground transition-colors hover:bg-black/[0.04] focus-visible-ring lg:hidden"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
           >
@@ -166,7 +149,7 @@ export function Navbar() {
 
         {open && (
           <div
-            className="absolute top-[calc(100%+10px)] right-0 z-[60] flex w-[250px] flex-col gap-1 rounded-2xl border border-border bg-[#0A0C12]/95 p-3 shadow-2xl backdrop-blur-xl lg:hidden"
+            className="absolute top-[calc(100%+8px)] right-0 z-[60] flex w-[230px] flex-col gap-0.5 rounded-2xl border border-black/[0.08] bg-white/95 p-2 shadow-[0_12px_32px_rgba(0,0,0,0.1)] backdrop-blur-xl lg:hidden"
             role="menu"
           >
             {NAV_LINKS.map((link) => {
@@ -178,10 +161,10 @@ export function Navbar() {
                   onClick={(event) => goToSection(link.id, event)}
                   role="menuitem"
                   aria-current={active ? "true" : undefined}
-                  className={`rounded-lg px-3 py-2.5 text-sm transition-colors ${
+                  className={`rounded-xl px-3.5 py-2.5 text-sm transition-colors ${
                     active
-                      ? "bg-primary/12 text-primary font-medium"
-                      : "text-muted-foreground hover:bg-[#131720] hover:text-foreground"
+                      ? "bg-black/[0.05] font-medium text-foreground"
+                      : "text-muted-foreground hover:bg-black/[0.04] hover:text-foreground"
                   }`}
                 >
                   {link.label}
@@ -192,9 +175,9 @@ export function Navbar() {
               type="button"
               role="menuitem"
               onClick={openAssistant}
-              className="mt-1 flex items-center gap-2 rounded-lg border border-primary/30 bg-primary/10 px-3 py-2.5 text-left text-sm font-medium text-primary transition-colors hover:bg-primary/15 sm:hidden"
+              className="mt-1 rounded-xl bg-primary/10 px-3.5 py-2.5 text-left text-sm font-medium text-primary transition-colors hover:bg-primary/15 sm:hidden"
             >
-              Ask AI Assistant
+              Ask AI Assistant →
             </button>
           </div>
         )}

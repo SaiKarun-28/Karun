@@ -67,21 +67,17 @@ export function FeaturedProjects() {
                 transition={{ type: "spring", stiffness: 320, damping: 26 }}
               >
                 <div className="material-medium hover-glow-teal relative flex h-full flex-col overflow-hidden rounded-2xl p-6 sm:p-7">
-                  <span
-                    className="absolute top-0 left-0 h-[2px] w-10 bg-primary/80 transition-all duration-300 group-hover:w-full"
-                    aria-hidden="true"
-                  />
                   <div className="relative z-10 flex flex-1 flex-col">
                     {project.category && (
-                      <p className="mb-3 inline-flex w-fit rounded-md border border-primary/20 bg-primary/10 px-2.5 py-0.5 font-mono text-[0.68rem] font-semibold uppercase tracking-wider text-primary">
+                      <p className="mb-2.5 text-[12px] font-medium text-muted-foreground">
                         {project.category}
                       </p>
                     )}
-                    <h3 className="text-xl font-bold text-foreground transition-colors group-hover:text-primary">
+                    <h3 className="text-[19px] font-semibold tracking-[-0.02em] text-foreground transition-colors group-hover:text-primary">
                       {project.name}
                     </h3>
                     {project.description && (
-                      <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground line-clamp-3">
+                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground line-clamp-3">
                         {project.description}
                       </p>
                     )}
@@ -90,7 +86,7 @@ export function FeaturedProjects() {
                         {chips.map((chip) => (
                           <span
                             key={chip}
-                            className="rounded-md border border-border/60 bg-[#0A0C12]/60 px-2.5 py-1 font-mono text-xs text-muted-foreground"
+                            className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground"
                           >
                             {chip}
                           </span>

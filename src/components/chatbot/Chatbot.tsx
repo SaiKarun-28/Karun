@@ -12,7 +12,7 @@ const assistantMarkdownComponents: Components = {
   li: ({ children }) => <li className="mb-1">{children}</li>,
   strong: ({ children }) => <strong className="font-semibold text-foreground">{children}</strong>,
   code: ({ children }) => (
-    <code className="rounded bg-[#161A24] px-1 font-mono text-xs text-foreground">{children}</code>
+    <code className="rounded bg-[#F5F5F7] px-1 font-mono text-xs text-foreground">{children}</code>
   ),
   h3: ({ children }) => <h3 className="mb-1 mt-2 font-semibold text-foreground first:mt-0">{children}</h3>,
   a: ({ href, children }) => {
@@ -159,7 +159,7 @@ export function Chatbot() {
         aria-label={toggleLabel}
         aria-expanded={open}
         aria-controls="chat-panel"
-        className={`fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-[60] flex h-12 w-12 items-center justify-center rounded-full border border-border bg-primary text-primary-foreground shadow-[0_10px_35px_rgba(20,184,166,0.35)] transition-all ${open ? "scale-95" : "scale-100"} ${!open && !prefersReducedMotion ? "bot-wave-active bot-float" : ""} hover-glow-teal focus-visible-ring`}
+        className={`fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-[60] flex h-12 w-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[0_8px_24px_rgba(0,113,227,0.32)] transition-all ${open ? "scale-95" : "scale-100"} ${!open && !prefersReducedMotion ? "bot-wave-active bot-float" : ""} focus-visible-ring`}
         whileHover={prefersReducedMotion ? undefined : { scale: 1.07, transition: springQuick }}
         whileTap={prefersReducedMotion ? undefined : { scale: 0.95, transition: springQuick }}
       >
@@ -210,7 +210,7 @@ export function Chatbot() {
               <div><p className="section-kicker">Portfolio assistant</p><h3 className="mt-0.5 text-sm font-semibold text-foreground">Ask me anything</h3></div>
               <m.button
                 onClick={closeChat}
-                className="flex min-h-[44px] min-w-[44px] items-center justify-center p-1 text-muted-foreground hover:text-foreground rounded hover:bg-[#131720]"
+                className="flex min-h-[44px] min-w-[44px] items-center justify-center p-1 text-muted-foreground hover:text-foreground rounded-lg hover:bg-[#F5F5F7]"
                 aria-label="Close assistant"
                 whileHover={prefersReducedMotion ? undefined : { scale: 1.05, transition: springQuick }}
                 whileTap={prefersReducedMotion ? undefined : { scale: 0.95, transition: springQuick }}
@@ -247,7 +247,7 @@ export function Chatbot() {
                   transition={springCard}
                   className="flex flex-col items-center justify-center h-full px-4 text-center"
                 >
-                  <div className="max-w-[280px] space-y-2.5 rounded-2xl border border-border/60 bg-[#0A0C12]/60 px-5 py-6">
+                  <div className="max-w-[280px] space-y-2.5 rounded-2xl border border-black/[0.06] bg-[#F5F5F7] px-5 py-6">
                     <p className="text-lg font-semibold tracking-tight text-foreground">
                       Welcome! <span aria-hidden="true">👋</span>
                     </p>
@@ -278,7 +278,7 @@ export function Chatbot() {
                       className={`inline-block max-w-full break-words rounded-2xl px-4 py-2.5 text-sm [overflow-wrap:anywhere] ${
                         msg.role === "user"
                           ? "bg-primary text-primary-foreground"
-                          : "border border-border bg-[#101218] text-foreground"
+                          : "border border-black/[0.06] bg-[#F5F5F7] text-foreground"
                       }`}
                     >
                       {msg.role === "assistant" ? (
@@ -336,7 +336,7 @@ export function Chatbot() {
                   role="status"
                   aria-live="polite"
                 >
-                  <div className="flex h-6 w-6 flex-col justify-center items-center gap-1.5 rounded-full border border-border bg-[#161A24] p-1" aria-hidden="true">
+                  <div className="flex h-6 w-6 flex-col justify-center items-center gap-1.5 rounded-full border border-black/[0.06] bg-[#F5F5F7] p-1" aria-hidden="true">
                     {[0, 1, 2].map((i) => (
                       <m.div
                         key={i}
@@ -364,7 +364,7 @@ export function Chatbot() {
 
             <form
               onSubmit={handleSend}
-              className="border-t border-border bg-[#0A0C12]/60 p-3"
+              className="border-t border-black/[0.06] bg-[#F5F5F7]/70 p-3"
             >
               <div className="flex gap-2">
                 <label htmlFor="chat-assistant-input" className="sr-only">
@@ -378,7 +378,7 @@ export function Chatbot() {
                   onChange={(e) => setInput(e.target.value)}
                   placeholder="Ask about the portfolio…"
                   autoComplete="off"
-                  className="min-w-0 flex-1 rounded-lg border border-border bg-[#101218] px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/70 focus-visible-ring disabled:opacity-50"
+                  className="min-w-0 flex-1 rounded-full border border-black/[0.1] bg-white px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/75 focus-visible-ring disabled:opacity-50"
                   disabled={loading}
                 />
                 <Button

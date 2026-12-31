@@ -42,7 +42,7 @@ export function Resume() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Open Karun's resume PDF in a new tab"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-8 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible-ring"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-7 text-[15px] font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible-ring"
                   whileHover={{ y: -1 }}
                   whileTap={{ scale: 0.98 }}
                 >
@@ -51,7 +51,7 @@ export function Resume() {
                 <m.a
                   href={filePath}
                   download
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border/80 bg-[#0E1118]/80 px-6 text-sm font-medium text-foreground transition-colors hover:border-primary/45 hover:text-primary focus-visible-ring"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-black/[0.12] bg-white px-6 text-[15px] font-medium text-foreground transition-colors hover:bg-[#F5F5F7] focus-visible-ring"
                   whileHover={{ y: -1 }}
                   whileTap={{ scale: 0.98 }}
                 >

@@ -44,14 +44,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${geist.variable} ${jetbrainsMono.variable} h-full antialiased`}>
-      <body className="relative min-h-full flex flex-col bg-radial-glow antialiased overflow-x-clip">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none fixed inset-0 -z-10 bg-grid-pattern opacity-80"
-        />
+      <body className="relative min-h-full flex flex-col bg-background text-foreground antialiased overflow-x-clip">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[70] focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[70] focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-full"
         >
           Skip to main content
         </a>
@@ -65,4 +61,3 @@ export default function RootLayout({
     </html>
   );
 }
-

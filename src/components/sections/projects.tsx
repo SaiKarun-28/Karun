@@ -116,10 +116,10 @@ export function Projects() {
                 }}
                 whileHover={pressed ? undefined : { scale: 1.02, transition: springQuick }}
                 whileTap={{ scale: 0.97, transition: springQuick }}
-                className={`min-h-[44px] rounded-full px-4 py-2 text-sm font-medium transition-all focus-visible-ring ${
+                className={`min-h-[40px] rounded-full px-4 py-1.5 text-[13px] font-medium transition-all focus-visible-ring ${
                   pressed
-                    ? "bg-primary text-primary-foreground shadow-[0_0_0_1px_rgba(20,184,166,0.3)]"
-                    : "border border-border bg-[#0A0C12]/50 text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-[#101218]"
+                    ? "bg-primary text-primary-foreground shadow-[0_2px_8px_rgba(0,113,227,0.22)]"
+                    : "border border-black/[0.08] bg-white text-muted-foreground hover:text-foreground hover:border-black/[0.16]"
                 }`}
               >
                 {category}{" "}
@@ -169,17 +169,17 @@ export function Projects() {
                             </p>
                           )}
                           {topics.length > 0 && (
-                            <div className="flex flex-wrap gap-2 mb-4">
+                            <div className="flex flex-wrap gap-1.5 mb-2">
                               {topics.slice(0, 5).map((topic) => (
                                 <span
                                   key={topic}
-                                  className="rounded-md border border-border/60 bg-[#0A0C12]/50 px-2.5 py-1 text-xs font-mono text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary"
+                                  className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground"
                                 >
                                   {topic}
                                 </span>
                               ))}
                               {topics.length > 5 && (
-                                <span className="rounded-md border border-border/60 bg-[#0A0C12]/50 px-2.5 py-1 text-xs font-mono text-muted-foreground">
+                                <span className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground">
                                   +{topics.length - 5} more
                                 </span>
                               )}
@@ -196,7 +196,7 @@ export function Projects() {
                                 animate={{ opacity: 1, height: "auto", y: 0 }}
                                 exit={{ opacity: 0, height: 0, y: -10 }}
                                 transition={springCard}
-                                className="mb-4 rounded-xl border border-border/60 bg-[#101218]/60 p-4 text-sm text-muted-foreground space-y-2"
+                                className="mb-3 rounded-xl border border-black/[0.06] bg-[#F5F5F7] p-4 text-sm text-muted-foreground space-y-2"
                               >
                                 <p>{project.readmeSummary || project.description || "No further details available."}</p>
                                 <dl className="space-y-1 text-xs">
@@ -276,7 +276,7 @@ export function Projects() {
                   aria-expanded={!hasMore}
                   aria-controls="projects-grid"
                   onClick={() => setVisibleCount(visible.length)}
-                  className="min-h-[44px] rounded-full border border-border bg-card px-5 py-2 text-sm font-medium text-foreground transition-all hover:border-primary/50 hover:bg-[#101218] disabled:cursor-default disabled:opacity-50 focus-visible-ring"
+                  className="min-h-[44px] rounded-full border border-black/[0.1] bg-white px-6 py-2 text-sm font-medium text-foreground shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-all hover:bg-[#F5F5F7] hover:border-black/[0.18] disabled:cursor-default disabled:opacity-50 focus-visible-ring"
                 >
                   {hasMore
                     ? `Load more (${visible.length - visibleCount} more)`

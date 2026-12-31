@@ -35,7 +35,7 @@ export function About() {
             {focusAreas.map((area) => (
               <span
                 key={area}
-                className="rounded-md border border-border/60 bg-[#0A0C12]/50 px-3 py-1.5 text-xs font-mono font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary"
+                className="rounded-full border border-black/[0.08] bg-white px-3.5 py-1.5 text-[13px] font-medium text-foreground shadow-[0_1px_2px_rgba(0,0,0,0.03)]"
               >
                 {area}
               </span>

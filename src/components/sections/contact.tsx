@@ -107,13 +107,14 @@ export function Contact() {
 
           {contactLinks.length > 0 && (
             <m.ul
-              className="divide-y divide-border/60 border border-border bg-[#0A0C12]/60 rounded-2xl overflow-hidden glow-teal"
+              className="divide-y divide-black/[0.06] border border-black/[0.07] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.03),0_8px_24px_rgba(0,0,0,0.035)]"
               variants={{
                 hidden: { opacity: 0 },
                 visible: { opacity: 1, transition: { staggerChildren: 0.05 } },
               }}
               initial="hidden"
-              animate="visible"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.2 }}
             >
               {contactLinks.map((link) => {
                 const isExternal = /^https?:\/\//.test(link.href);
@@ -132,10 +133,10 @@ export function Contact() {
   {...(isExternal && link.label !== "Phone"
     ? { target: "_blank", rel: "noopener noreferrer" }
     : {})}
-  className="group flex min-h-[56px] items-center gap-4 rounded-sm px-4 py-4 transition-colors hover:bg-[#131720]/80 focus-visible-ring"
+  className="group flex min-h-[56px] items-center gap-4 px-5 py-4 transition-colors hover:bg-[#F5F5F7]/80 focus-visible-ring"
 >
                       <span
-                        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border/60 bg-[#101218] font-mono text-xs text-foreground"
+                        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-black/[0.08] bg-[#F5F5F7] font-mono text-xs text-foreground"
                         aria-hidden="true"
                       >
                         {link.icon}
