@@ -16,8 +16,7 @@ const materialClasses: Record<string, string> = {
   editorial: "material-medium",
 };
 
-// Spring configs
-const springConfig = { type: "spring" as const, stiffness: 300, damping: 25, mass: 0.8 };
+const springConfig = { type: "spring" as const, stiffness: 300, damping: 26, mass: 0.8 };
 const springQuick = { type: "spring" as const, stiffness: 400, damping: 30, mass: 0.7 };
 
 export function Card({
@@ -30,13 +29,13 @@ export function Card({
 }: CardProps) {
   const matClass = materialClasses[material] || materialClasses.medium;
 
-  const springHover = { y: -4, scale: 1.005, transition: springConfig };
-  const springTap = { scale: 0.99, transition: springQuick };
+  const springHover = { y: -3, transition: springConfig };
+  const springTap = { scale: 0.995, transition: springQuick };
 
   return (
     <m.div
-      className={`relative flex h-full flex-col rounded-xl border overflow-hidden motion-safe ${padded ? "p-6" : "p-4"} ${matClass} ${className}`}
-      whileHover={elevated ? springHover : { y: -2, transition: springConfig }}
+      className={`relative flex h-full flex-col rounded-lg border border-border overflow-hidden motion-safe ${padded ? "p-6" : "p-4"} ${matClass} ${className}`}
+      whileHover={elevated ? springHover : { y: -1, transition: springConfig }}
       whileTap={springTap}
       {...(props as Record<string, unknown>)}
     >
@@ -57,14 +56,14 @@ export function CardHeader({
   children,
 }: CardHeaderProps) {
   return (
-    <div className={`grid grid-cols-1 gap-1 ${className}`}>
+    <div className={`grid grid-cols-1 gap-1.5 ${className}`}>
       {title && (
-        <h3 className="text-lg font-semibold tracking-tight font-heading">
+        <h3 className="text-xl font-bold tracking-[-0.02em] font-heading text-foreground">
           {title}
         </h3>
       )}
       {description && (
-        <p className="text-sm text-muted-foreground font-sans">
+        <p className="text-xs font-medium uppercase tracking-[0.06em] text-muted-foreground font-sans">
           {description}
         </p>
       )}
@@ -78,7 +77,7 @@ export function CardContent({
   children,
 }: HTMLAttributes<HTMLDivElement> & { children: React.ReactNode }) {
   return (
-    <div className={`mt-2 flex flex-1 flex-col gap-3 ${className}`}>{children}</div>
+    <div className={`mt-3 flex flex-1 flex-col gap-3 ${className}`}>{children}</div>
   );
 }
 
@@ -88,7 +87,7 @@ export function CardFooter({
 }: HTMLAttributes<HTMLDivElement> & { children: React.ReactNode }) {
   return (
     <div
-      className={`mt-auto flex flex-row items-center justify-between gap-2 border-t border-border/50 pt-4 ${className}`}
+      className={`mt-auto flex flex-row items-center justify-between gap-2 border-t border-border pt-4 ${className}`}
     >
       {children}
     </div>

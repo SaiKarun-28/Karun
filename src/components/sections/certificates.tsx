@@ -19,8 +19,8 @@ interface Certificate {
 
 const INITIAL_COUNT = 3;
 
-const springConfig = { type: "spring", stiffness: 280, damping: 26, mass: 1 } as const;
-const springCard = { type: "spring", stiffness: 300, damping: 25, mass: 0.8 } as const;
+const springConfig = { type: "spring", stiffness: 280, damping: 28, mass: 1 } as const;
+const springCard = { type: "spring", stiffness: 300, damping: 26, mass: 0.8 } as const;
 const springQuick = { type: "spring", stiffness: 400, damping: 30, mass: 0.7 } as const;
 
 function credentialHrefFor(cert: Certificate): string | null {
@@ -37,23 +37,24 @@ export function Certificates() {
   const remainingCertificates = certificates.slice(INITIAL_COUNT);
 
   return (
-    <section className="scroll-mt-24 border-t border-border/40 px-4 py-20 sm:px-6 sm:py-28">
+    <section className="scroll-mt-24 border-t border-border px-4 py-16 sm:px-6 sm:py-24">
       <div className="section-shell">
-        <div className="section-accent mb-10">
-          <h2 className="font-heading text-3xl font-bold tracking-[var(--tracking-display)] leading-[var(--leading-display)] text-foreground sm:text-4xl">
+        <div className="section-accent mb-4">
+          <span className="section-kicker shrink-0 text-[#C83C12]">06 / Credentials</span>
+          <h2 className="shrink-0 font-heading text-[clamp(1.9rem,3.4vw,2.6rem)] font-bold tracking-[-0.025em] text-foreground">
             Certificates
           </h2>
           <span className="rule" aria-hidden="true" />
         </div>
         {certificates.length > 0 && (
-          <p className="text-muted-foreground mb-2">
+          <p className="mb-10 max-w-2xl text-[15.5px] text-muted-foreground">
             {certificates.length} certificates from Google Cloud, HackerRank, and NPTEL.
           </p>
         )}
 
         {certificates.length === 0 ? (
           <div className="material-medium p-8">
-            <div className="text-center py-12">
+            <div className="py-12 text-center">
               <p className="text-muted-foreground">
                 No certificates available.
               </p>
@@ -61,11 +62,14 @@ export function Certificates() {
           </div>
         ) : (
           <>
-            <m.div
-              className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
-            >
+            <m.div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {initialCertificates.map((cert, index) => (
-                <m.div key={cert.id} initial={{ opacity: 0, y: 20, scale: 0.95 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ ...springCard, delay: index * 0.05 }}>
+                <m.div
+                  key={cert.id}
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ ...springCard, delay: index * 0.05 }}
+                >
                   <CertificateCard cert={cert} />
                 </m.div>
               ))}
@@ -78,13 +82,18 @@ export function Certificates() {
                   id="certificates-more"
                   role="region"
                   aria-label="All remaining certificates"
-                  className="mt-6 grid md:grid-cols-2 lg:grid-cols-3 gap-6"
-                  initial={{ opacity: 0, y: 20 }}
+                  className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3"
+                  initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
                 >
                   {remainingCertificates.map((cert, index) => (
-                    <m.div key={cert.id} initial={{ opacity: 0, y: 20, scale: 0.95 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ ...springCard, delay: index * 0.05 }}>
+                    <m.div
+                      key={cert.id}
+                      initial={{ opacity: 0, y: 16 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ ...springCard, delay: index * 0.05 }}
+                    >
                       <CertificateCard cert={cert} />
                     </m.div>
                   ))}
@@ -94,19 +103,19 @@ export function Certificates() {
 
             {remainingCertificates.length > 0 && (
               <m.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ ...springConfig, delay: 0.2 }}
-                className="mt-8 flex justify-center"
+                transition={{ ...springConfig, delay: 0.15 }}
+                className="mt-10 flex justify-center"
               >
                 <m.button
                   type="button"
                   onClick={() => setExpanded((v) => !v)}
                   aria-expanded={expanded}
                   aria-controls="certificates-more"
-                  whileHover={{ scale: 1.02, transition: springQuick }}
+                  whileHover={{ y: -1, transition: springQuick }}
                   whileTap={{ scale: 0.98, transition: springQuick }}
-                  className="min-h-11 rounded-full border border-border bg-card px-6 py-2.5 text-sm font-medium text-foreground transition-all hover:border-primary/50 hover:text-primary focus-visible-ring"
+                  className="min-h-11 rounded-full border border-foreground/30 bg-card px-7 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-foreground hover:bg-secondary focus-visible-ring"
                 >
                   {expanded
                     ? "Show less"
@@ -126,24 +135,26 @@ function CertificateCard({ cert }: { cert: Certificate }) {
   const tags = cert.tags ?? [];
 
   return (
-    <Card padded elevated material="medium" className="rounded-2xl hover-glow-teal">
+    <Card padded elevated material="editorial" className="rounded-lg hover-glow-teal">
       <CardHeader title={cert.title} description={cert.issuer} />
       <CardContent>
         {cert.issueDate && (
-          <p className="text-xs text-muted-foreground mb-3">Issued {cert.issueDate}</p>
+          <p className="mb-2 text-xs font-medium text-muted-foreground">
+            Issued {cert.issueDate}
+          </p>
         )}
         {tags.length > 0 && (
-          <div className="flex flex-wrap gap-2 mb-4">
+          <div className="mb-3 flex flex-wrap gap-1.5">
             {tags.slice(0, 3).map((tag) => (
               <span
                 key={tag}
-                className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground"
+                className="rounded-sm border border-border bg-secondary/70 px-2.5 py-0.5 text-[11.5px] text-foreground/85"
               >
                 {tag}
               </span>
             ))}
             {tags.length > 3 && (
-              <span className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground">
+              <span className="rounded-sm border border-border bg-secondary/70 px-2.5 py-0.5 text-[11.5px] text-muted-foreground">
                 +{tags.length - 3} more
               </span>
             )}
@@ -154,10 +165,21 @@ function CertificateCard({ cert }: { cert: Certificate }) {
             href={credentialHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+            className="editorial-link inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[#C83C12] focus-visible-ring rounded-sm"
           >
             View Credential
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
               <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
               <polyline points="15 3 21 3 21 9" />
               <line x1="10" y1="14" x2="21" y2="3" />
@@ -166,7 +188,7 @@ function CertificateCard({ cert }: { cert: Certificate }) {
         )}
       </CardContent>
       <CardFooter>
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
+        <span className="inline-flex items-center gap-1.5 rounded-sm border border-[#F4511E]/35 bg-[#F4511E]/10 px-2.5 py-0.5 text-xs font-semibold text-[#C83C12]">
           <svg
             width="12"
             height="12"

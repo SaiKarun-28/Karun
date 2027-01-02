@@ -8,78 +8,59 @@ interface SkillGroup {
   items: Array<{ name: string; evidence: string[] }>;
 }
 
-const springConfig = { type: "spring", stiffness: 280, damping: 26, mass: 1 } as const;
-const springCard = { type: "spring", stiffness: 300, damping: 25, mass: 0.8 } as const;
+const springConfig = { type: "spring", stiffness: 280, damping: 28, mass: 1 } as const;
 
 export function Skills() {
   const groups: SkillGroup[] = (skillsData as { groups: SkillGroup[] }).groups;
 
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: { opacity: 1, transition: { staggerChildren: 0.03 } },
-  };
-
-  const groupVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: { opacity: 1, y: 0, transition: springConfig },
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, scale: 0.9 },
-    visible: { opacity: 1, scale: 1, transition: springCard },
-  };
-
   return (
-    <section className="scroll-mt-24 border-t border-border/40 px-4 py-20 sm:px-6 sm:py-28">
+    <section className="scroll-mt-24 border-t border-border bg-secondary/40 px-4 py-16 sm:px-6 sm:py-24">
       <div className="section-shell">
-        <m.div
-          variants={groupVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
-          className="mb-14"
-        >
-          <div className="section-accent mb-4">
-            <h2 className="font-heading text-3xl font-bold tracking-[var(--tracking-display)] leading-[var(--leading-display)] text-foreground sm:text-4xl">
-              Technical Focus
+        <div className="mb-12">
+          <div className="section-accent mb-3">
+            <span className="section-kicker shrink-0 text-[#C83C12]">03 / Capabilities</span>
+            <h2 className="min-w-0 font-heading text-[clamp(1.9rem,3.4vw,2.6rem)] font-bold tracking-[-0.025em] text-foreground sm:shrink-0">
+              Skills &amp; <em className="font-normal italic text-[#F4511E]">Technologies</em>
             </h2>
             <span className="rule" aria-hidden="true" />
           </div>
-          <p className="text-muted-foreground">
-            The tools and methods behind the projects below.
+          <p className="max-w-xl text-[15.5px] text-muted-foreground">
+            The languages, analytics tools, machine-learning methods, and AI automation frameworks behind the work.
           </p>
-        </m.div>
+        </div>
 
-        <m.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.1 }}
-          className="grid gap-10 lg:grid-cols-2"
-        >
+        <div className="divide-y divide-border border-y border-border">
           {groups.map((group, groupIndex) => (
-            <m.div key={group.category} variants={groupVariants} custom={groupIndex}>
-              <div className="section-accent mb-6">
-                <h3 className="text-xl font-semibold text-foreground font-heading">{group.category}</h3>
-                <span className="rule" aria-hidden="true" />
+            <m.div
+              key={group.category}
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ ...springConfig, delay: groupIndex * 0.04 }}
+              className="grid grid-cols-1 gap-4 py-7 md:grid-cols-[0.38fr_0.62fr] md:items-center md:gap-8"
+            >
+              <div className="flex items-baseline gap-3">
+                <span className="font-mono text-xs font-medium text-[#C83C12]">
+                  0{groupIndex + 1}
+                </span>
+                <h3 className="font-heading text-xl font-bold text-foreground sm:text-[22px]">
+                  {group.category}
+                </h3>
               </div>
-              <div className="flex flex-wrap gap-3">
-                {group.items.map((item, itemIndex) => (
-                  <m.span
+
+              <div className="flex flex-wrap gap-2.5">
+                {group.items.map((item) => (
+                  <span
                     key={item.name}
-                    variants={itemVariants}
-                    custom={groupIndex * 10 + itemIndex}
-                    whileHover={{ scale: 1.05, y: -1, transition: springCard }}
-                    whileTap={{ scale: 0.95, transition: { type: "spring", stiffness: 500, damping: 35, mass: 0.7 } }}
-                    className="rounded-full border border-black/[0.08] bg-white px-3.5 py-1.5 text-[13px] font-medium text-foreground shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-colors hover:border-primary/40 hover:text-primary"
+                    className="inline-flex items-center rounded-full border border-border bg-card px-4 py-1.5 text-[13.5px] font-medium text-foreground transition-colors hover:border-[#F4511E] hover:text-[#C83C12]"
                   >
                     {item.name}
-                  </m.span>
+                  </span>
                 ))}
               </div>
             </m.div>
           ))}
-        </m.div>
+        </div>
       </div>
     </section>
   );

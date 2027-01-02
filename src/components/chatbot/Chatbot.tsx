@@ -12,16 +12,16 @@ const assistantMarkdownComponents: Components = {
   li: ({ children }) => <li className="mb-1">{children}</li>,
   strong: ({ children }) => <strong className="font-semibold text-foreground">{children}</strong>,
   code: ({ children }) => (
-    <code className="rounded bg-[#F5F5F7] px-1 font-mono text-xs text-foreground">{children}</code>
+    <code className="rounded bg-secondary px-1 font-mono text-xs text-foreground">{children}</code>
   ),
-  h3: ({ children }) => <h3 className="mb-1 mt-2 font-semibold text-foreground first:mt-0">{children}</h3>,
+  h3: ({ children }) => <h3 className="mb-1 mt-2 font-heading text-sm font-bold text-foreground first:mt-0">{children}</h3>,
   a: ({ href, children }) => {
     const external = href?.startsWith("http");
     return (
       <a
         href={href}
         {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-        className="text-primary underline underline-offset-4 hover:text-accent"
+        className="font-medium text-[#C83C12] underline underline-offset-4 hover:text-[#171717]"
       >
         {children}
       </a>
@@ -51,9 +51,9 @@ interface SourceLink {
   url: string;
 }
 
-const springPanel = { type: "spring" as const, stiffness: 300, damping: 25, mass: 0.8 };
+const springPanel = { type: "spring" as const, stiffness: 300, damping: 26, mass: 0.8 };
 const springQuick = { type: "spring" as const, stiffness: 400, damping: 30, mass: 0.7 };
-const springCard = { type: "spring" as const, stiffness: 300, damping: 25, mass: 0.8 };
+const springCard = { type: "spring" as const, stiffness: 300, damping: 26, mass: 0.8 };
 
 export function Chatbot() {
   const [open, setOpen] = useState(false);
@@ -159,25 +159,25 @@ export function Chatbot() {
         aria-label={toggleLabel}
         aria-expanded={open}
         aria-controls="chat-panel"
-        className={`fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-[60] flex h-12 w-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[0_8px_24px_rgba(0,113,227,0.32)] transition-all ${open ? "scale-95" : "scale-100"} ${!open && !prefersReducedMotion ? "bot-wave-active bot-float" : ""} focus-visible-ring`}
-        whileHover={prefersReducedMotion ? undefined : { scale: 1.07, transition: springQuick }}
-        whileTap={prefersReducedMotion ? undefined : { scale: 0.95, transition: springQuick }}
+        className={`fixed right-5 bottom-5 z-[60] flex h-13 w-13 items-center justify-center rounded-full border border-[#171717]/15 bg-[#171717] text-[#FAF6F0] shadow-[0_10px_24px_rgba(23,23,23,0.22)] transition-colors hover:bg-[#F4511E] hover:border-[#F4511E] sm:right-7 sm:bottom-7 ${open ? "scale-95 bg-[#F4511E] border-[#F4511E]" : "scale-100"} ${!open && !prefersReducedMotion ? "bot-wave-active bot-float" : ""} focus-visible-ring`}
+        whileHover={prefersReducedMotion ? undefined : { scale: 1.05, transition: springQuick }}
+        whileTap={prefersReducedMotion ? undefined : { scale: 0.96, transition: springQuick }}
       >
         <svg
-          width="28"
-          height="28"
+          width="26"
+          height="26"
           viewBox="0 0 24 24"
           fill="none"
           aria-hidden="true"
         >
           {/* Antenna */}
           <line x1="12" y1="3" x2="12" y2="6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-          <circle cx="12" cy="2.6" r="1.2" fill="currentColor" />
+          <circle cx="12" cy="2.6" r="1.2" fill="#F4511E" />
           {/* Head */}
           <rect x="6" y="6" width="12" height="10" rx="3.5" fill="currentColor" />
           {/* Eyes */}
-          <circle className="bot-eye" cx="9.8" cy="11" r="1.15" fill="var(--primary)" />
-          <circle className="bot-eye" cx="14.2" cy="11" r="1.15" fill="var(--primary)" />
+          <circle className="bot-eye" cx="9.8" cy="11" r="1.15" fill="#171717" />
+          <circle className="bot-eye" cx="14.2" cy="11" r="1.15" fill="#171717" />
           {/* Left arm */}
           <line x1="6" y1="13.5" x2="4" y2="15.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           {/* Right waving arm */}
@@ -199,21 +199,26 @@ export function Chatbot() {
             role="dialog"
             aria-modal="false"
             aria-label="Karun's AI Portfolio Assistant"
-            initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.95, y: 16 }}
+            initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.96, y: 14 }}
             animate={prefersReducedMotion ? { opacity: 1 } : { opacity: 1, scale: 1, y: 0 }}
-            exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.95, y: 16 }}
+            exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, scale: 0.96, y: 14 }}
             transition={springPanel}
             style={{ transformOrigin: "bottom right" }}
-            className="fixed inset-x-3 bottom-[5.25rem] z-[60] flex h-[min(34rem,calc(100dvh-7rem))] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl sm:inset-x-auto sm:bottom-24 sm:right-7 sm:w-[420px] glow-teal"
+            className="fixed inset-x-3 bottom-[5.25rem] z-[60] flex h-[min(34rem,calc(100dvh-7rem))] flex-col overflow-hidden rounded-lg border border-foreground/20 bg-card shadow-[0_20px_50px_rgba(23,23,23,0.18)] sm:inset-x-auto sm:right-7 sm:bottom-24 sm:w-[420px]"
           >
-            <div className="flex items-center justify-between border-b border-border px-4 py-3.5">
-              <div><p className="section-kicker">Portfolio assistant</p><h3 className="mt-0.5 text-sm font-semibold text-foreground">Ask me anything</h3></div>
+            <div className="flex items-center justify-between border-b border-border bg-secondary/70 px-4 py-3.5">
+              <div>
+                <p className="section-kicker text-[#C83C12]">Portfolio assistant</p>
+                <h3 className="mt-0.5 font-heading text-base font-bold text-foreground">
+                  Ask me anything
+                </h3>
+              </div>
               <m.button
                 onClick={closeChat}
-                className="flex min-h-[44px] min-w-[44px] items-center justify-center p-1 text-muted-foreground hover:text-foreground rounded-lg hover:bg-[#F5F5F7]"
+                className="flex min-h-[40px] min-w-[40px] items-center justify-center rounded-md border border-transparent text-muted-foreground transition-colors hover:border-border hover:bg-card hover:text-foreground focus-visible-ring"
                 aria-label="Close assistant"
-                whileHover={prefersReducedMotion ? undefined : { scale: 1.05, transition: springQuick }}
-                whileTap={prefersReducedMotion ? undefined : { scale: 0.95, transition: springQuick }}
+                whileHover={prefersReducedMotion ? undefined : { scale: 1.04, transition: springQuick }}
+                whileTap={prefersReducedMotion ? undefined : { scale: 0.96, transition: springQuick }}
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -234,7 +239,7 @@ export function Chatbot() {
             </div>
 
             <div
-              className="flex-1 overflow-y-auto p-4 space-y-4"
+              className="flex-1 space-y-4 overflow-y-auto p-4"
               ref={scrollRef}
               role="log"
               aria-live="polite"
@@ -245,15 +250,15 @@ export function Chatbot() {
                   initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 12 }}
                   animate={prefersReducedMotion ? { opacity: 1 } : { opacity: 1, y: 0 }}
                   transition={springCard}
-                  className="flex flex-col items-center justify-center h-full px-4 text-center"
+                  className="flex h-full flex-col items-center justify-center px-4 text-center"
                 >
-                  <div className="max-w-[280px] space-y-2.5 rounded-2xl border border-black/[0.06] bg-[#F5F5F7] px-5 py-6">
-                    <p className="text-lg font-semibold tracking-tight text-foreground">
-                      Welcome! <span aria-hidden="true">👋</span>
+                  <div className="max-w-[290px] space-y-2.5 rounded-lg border border-border bg-secondary/55 px-6 py-7">
+                    <p className="font-heading text-xl font-bold text-foreground">
+                      Welcome<span className="text-[#F4511E]">.</span>
                     </p>
                     <p className="text-sm leading-relaxed text-muted-foreground">
-                      Thanks for stopping by. Ask me anything about Karun&apos;s work,
-                      background, or contact details.
+                      Ask me anything about Karun&apos;s projects, skills,
+                      experience, or contact details.
                     </p>
                   </div>
                 </m.div>
@@ -263,22 +268,22 @@ export function Chatbot() {
                 {messages.map((msg) => (
                   <m.div
                     key={msg.id}
-                    initial={{ opacity: 0, y: 20 }}
+                    initial={{ opacity: 0, y: 14 }}
                     animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -10, height: 0 }}
+                    exit={{ opacity: 0, y: -8, height: 0 }}
                     transition={springCard}
-                    className={`flex flex-col gap-2 max-w-[85%] ${
+                    className={`flex max-w-[86%] flex-col gap-2 ${
                       msg.role === "user" ? "ml-auto text-right" : "mr-auto"
                     }`}
                   >
                     <m.div
-                      initial={{ opacity: 0, scale: 0.9 }}
+                      initial={{ opacity: 0, scale: 0.96 }}
                       animate={{ opacity: 1, scale: 1 }}
                       transition={springCard}
-                      className={`inline-block max-w-full break-words rounded-2xl px-4 py-2.5 text-sm [overflow-wrap:anywhere] ${
+                      className={`inline-block max-w-full break-words rounded-lg px-4 py-2.5 text-sm [overflow-wrap:anywhere] ${
                         msg.role === "user"
-                          ? "bg-primary text-primary-foreground"
-                          : "border border-black/[0.06] bg-[#F5F5F7] text-foreground"
+                          ? "bg-[#171717] text-[#FAF6F0]"
+                          : "border border-border bg-secondary/65 text-foreground"
                       }`}
                     >
                       {msg.role === "assistant" ? (
@@ -293,9 +298,9 @@ export function Chatbot() {
                     </m.div>
                     {msg.sources && msg.sources.length > 0 && msg.role === "assistant" && (
                       <m.div
-                        initial={{ opacity: 0, y: 10 }}
+                        initial={{ opacity: 0, y: 8 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ ...springCard, delay: 0.1 }}
+                        transition={{ ...springCard, delay: 0.08 }}
                         className="flex flex-wrap gap-2"
                       >
                         {(msg.sources as SourceLink[]).map((s) => (
@@ -304,7 +309,7 @@ export function Chatbot() {
                             href={s.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-xs font-mono text-primary underline underline-offset-4 hover:text-accent"
+                            className="font-mono text-xs text-[#C83C12] underline underline-offset-4 hover:text-foreground"
                           >
                             {s.title}
                           </a>
@@ -317,11 +322,11 @@ export function Chatbot() {
 
               {error && (
                 <m.div
-                  initial={{ opacity: 0, y: 10 }}
+                  initial={{ opacity: 0, y: 8 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={springCard}
                   role="alert"
-                  className="rounded-lg bg-destructive/10 border border-destructive/20 p-3 text-xs text-destructive"
+                  className="rounded-md border border-destructive/25 bg-destructive/10 p-3 text-xs text-destructive"
                 >
                   {error}
                 </m.div>
@@ -329,18 +334,21 @@ export function Chatbot() {
 
               {loading && (
                 <m.div
-                  initial={{ opacity: 0, y: 10 }}
+                  initial={{ opacity: 0, y: 8 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={springCard}
-                  className="flex gap-2 items-center"
+                  className="flex items-center gap-2"
                   role="status"
                   aria-live="polite"
                 >
-                  <div className="flex h-6 w-6 flex-col justify-center items-center gap-1.5 rounded-full border border-black/[0.06] bg-[#F5F5F7] p-1" aria-hidden="true">
+                  <div
+                    className="flex h-6 w-6 flex-col items-center justify-center gap-1 rounded-full border border-border bg-secondary p-1"
+                    aria-hidden="true"
+                  >
                     {[0, 1, 2].map((i) => (
                       <m.div
                         key={i}
-                        className="h-1 w-1 rounded-full bg-primary"
+                        className="h-1 w-1 rounded-full bg-[#F4511E]"
                         animate={
                           prefersReducedMotion
                             ? undefined
@@ -364,7 +372,7 @@ export function Chatbot() {
 
             <form
               onSubmit={handleSend}
-              className="border-t border-black/[0.06] bg-[#F5F5F7]/70 p-3"
+              className="border-t border-border bg-secondary/55 p-3"
             >
               <div className="flex gap-2">
                 <label htmlFor="chat-assistant-input" className="sr-only">
@@ -378,20 +386,20 @@ export function Chatbot() {
                   onChange={(e) => setInput(e.target.value)}
                   placeholder="Ask about the portfolio…"
                   autoComplete="off"
-                  className="min-w-0 flex-1 rounded-full border border-black/[0.1] bg-white px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/75 focus-visible-ring disabled:opacity-50"
+                  className="min-w-0 flex-1 rounded-full border border-border bg-card px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/80 focus-visible-ring disabled:opacity-50"
                   disabled={loading}
                 />
                 <Button
                   type="submit"
                   disabled={loading || !input.trim()}
                   variant="primary"
-                  className="px-4 min-h-[44px] min-w-[44px]"
+                  className="min-h-[44px] min-w-[44px] px-4"
                   aria-label="Send message"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    width="18"
-                    height="18"
+                    width="17"
+                    height="17"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"

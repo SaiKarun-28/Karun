@@ -2,6 +2,7 @@ import { Hero } from "@/components/sections/hero";
 import { FeaturedProjects } from "@/components/sections/featured-projects";
 import { About } from "@/components/sections/about";
 import { Skills } from "@/components/sections/skills";
+import { Experience } from "@/components/sections/experience";
 import { Projects } from "@/components/sections/projects";
 import { Certificates } from "@/components/sections/certificates";
 import { Resume } from "@/components/sections/resume";
@@ -27,6 +28,9 @@ export default function Home() {
       </section>
       <section id="skills">
         <Skills />
+      </section>
+      <section id="experience">
+        <Experience />
       </section>
       <section id="projects">
         <Projects />

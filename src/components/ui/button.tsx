@@ -12,40 +12,35 @@ interface ButtonProps extends Omit<HTMLMotionProps<"button">, "onAnimationStart"
 }
 
 const variants: Record<string, string> = {
-  primary: "bg-primary text-primary-foreground px-5 py-2.5 font-semibold border border-transparent",
-  secondary: "bg-secondary text-secondary-foreground border border-border px-5 py-2.5",
-  outline: "bg-transparent text-foreground border border-border px-5 py-2.5",
-  ghost: "bg-transparent text-foreground px-5 py-2.5",
+  primary: "bg-primary text-primary-foreground px-5 py-2.5 font-semibold border border-primary hover:bg-[#D94314]",
+  secondary: "bg-secondary text-secondary-foreground border border-border px-5 py-2.5 hover:border-foreground",
+  outline: "bg-transparent text-foreground border border-foreground/25 px-5 py-2.5 hover:border-foreground hover:bg-secondary/60",
+  ghost: "bg-transparent text-foreground px-5 py-2.5 hover:bg-secondary/70",
   destructive: "bg-destructive text-destructive-foreground border border-destructive px-5 py-2.5",
 };
 
 const sizes: Record<string, string> = {
   sm: "text-sm px-4 py-1.5 gap-1.5",
-  default: "text-base px-5 py-2.5 gap-2",
-  lg: "text-lg px-6 py-3 gap-2",
+  default: "text-sm px-5 py-2.5 gap-2",
+  lg: "text-base px-7 py-3 gap-2",
 };
 
-/* Apple-style spring configurations:
-   - Default UI: critically damped (damping: 1, response: 0.35)
-   - Press feedback: instant response, no bounce
-   - Hover: subtle lift with spring
-*/
-const springConfig = { type: "spring" as const, stiffness: 300, damping: 25, mass: 0.8 };
+const springConfig = { type: "spring" as const, stiffness: 320, damping: 28, mass: 0.8 };
 
 const variantHover: Record<string, object> = {
-  primary: { boxShadow: "0 4px 14px rgba(0,113,227,0.28)", scale: 1.01, y: -1 },
-  secondary: { backgroundColor: "var(--muted)", borderColor: "rgba(0,0,0,0.14)", scale: 1.01, y: -1 },
-  outline: { backgroundColor: "var(--muted)", borderColor: "rgba(0,0,0,0.2)", scale: 1.01, y: -1 },
-  ghost: { backgroundColor: "var(--muted)", scale: 1.01, y: -1 },
-  destructive: { backgroundColor: "rgba(215,0,21,0.92)", scale: 1.01, y: -1 },
+  primary: { y: -1 },
+  secondary: { y: -1 },
+  outline: { y: -1 },
+  ghost: { y: -1 },
+  destructive: { y: -1 },
 };
 
 const variantTap: Record<string, object> = {
-  primary: { boxShadow: "0 2px 6px rgba(0,113,227,0.2)", scale: 0.97 },
-  secondary: { backgroundColor: "var(--muted)", scale: 0.97 },
-  outline: { backgroundColor: "var(--muted)", scale: 0.97 },
-  ghost: { backgroundColor: "var(--muted)", scale: 0.97 },
-  destructive: { backgroundColor: "rgba(215,0,21,0.8)", scale: 0.97 },
+  primary: { scale: 0.98 },
+  secondary: { scale: 0.98 },
+  outline: { scale: 0.98 },
+  ghost: { scale: 0.98 },
+  destructive: { scale: 0.98 },
 };
 
 const Comp = forwardRef<HTMLButtonElement, ButtonProps>(
@@ -66,7 +61,7 @@ const Comp = forwardRef<HTMLButtonElement, ButtonProps>(
     const Tag = asChild ? m.span : m.button;
 
     const base =
-      "relative inline-flex items-center justify-center gap-2 rounded-md font-medium transition-colors focus-visible-ring disabled:opacity-50 disabled:pointer-events-none motion-safe";
+      "relative inline-flex items-center justify-center gap-2 rounded-full font-medium transition-colors focus-visible-ring disabled:opacity-50 disabled:pointer-events-none motion-safe";
 
     const vHover = variantHover[variant] || variantHover.primary;
     const vTap = variantTap[variant] || variantTap.primary;

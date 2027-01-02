@@ -1,56 +1,57 @@
 @import "tailwindcss";
 
 @theme {
-  /* Cupertino Light — clean neutral canvas, elevated white cards, Apple System Blue */
-  --color-background: #F5F5F7;
-  --color-foreground: #1D1D1F;
+  /* Premium Editorial / Modern Magazine Palette */
+  --color-background: #F5EFE7;
+  --color-foreground: #171717;
 
-  --color-card: #FFFFFF;
-  --color-card-foreground: #1D1D1F;
+  --color-card: #FAF6F0;
+  --color-card-foreground: #171717;
 
-  --color-popover: #FFFFFF;
-  --color-popover-foreground: #1D1D1F;
+  --color-popover: #FAF6F0;
+  --color-popover-foreground: #171717;
 
-  --color-primary: #0071E3;       /* Apple System Blue */
+  --color-primary: #F4511E;          /* Burnt Orange Accent */
+  --color-primary-deep: #C83C12;     /* High-contrast orange for small text links (>5.1:1 on #F5EFE7) */
   --color-primary-foreground: #FFFFFF;
 
-  --color-secondary: #ECECF0;
-  --color-secondary-foreground: #1D1D1F;
+  --color-secondary: #EDE4D8;        /* Warm Paper Secondary */
+  --color-secondary-foreground: #171717;
 
-  --color-muted: #EFEFF4;
-  --color-muted-foreground: #6E6E73;
+  --color-muted: #EDE4D8;
+  --color-muted-foreground: #625D57; /* Accessible warm stone gray */
 
-  --color-accent: #0071E3;
+  --color-accent: #C83C12;
   --color-accent-foreground: #FFFFFF;
 
-  --color-success: #248A3D;
+  --color-success: #246E3A;
   --color-success-foreground: #FFFFFF;
 
-  --color-destructive: #D70015;
+  --color-destructive: #B42318;
   --color-destructive-foreground: #FFFFFF;
 
-  --color-border: #E5E5EA;
-  --color-border-soft: #D2D2D7;
-  --color-input: #D2D2D7;
-  --color-ring: #0071E3;
+  --color-border: #D6CCC0;
+  --color-border-soft: #E5DCD0;
+  --color-input: #C9BCAE;
+  --color-ring: #C83C12;
 
-  --radius: 0.625rem;
-  --radius-lg: 1rem;
-  --radius-xl: 1.25rem;
+  --radius: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
   --radius-full: 9999px;
 
-  --font-sans: var(--font-geist), -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, "Segoe UI", Roboto, sans-serif;
-  --font-heading: var(--font-geist), -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, "Segoe UI", Roboto, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: var(--font-dm-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: var(--font-playfair), Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-serif: var(--font-playfair), Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  --leading-body: 1.6;
-  --leading-display: 1.1;
-  --leading-tight: 1.06;
+  --leading-body: 1.65;
+  --leading-display: 1.05;
+  --leading-tight: 1.0;
   --tracking-body: -0.005em;
-  --tracking-display: -0.03em;
-  --tracking-tight: -0.025em;
-  --tracking-mono: 0.01em;
+  --tracking-display: -0.025em;
+  --tracking-tight: -0.02em;
+  --tracking-mono: 0.02em;
 
   --spring-response-ui: 0.35;
   --spring-response-quick: 0.25;
@@ -62,27 +63,31 @@
 
 :root {
   color-scheme: light;
-  --background: #F5F5F7;
-  --foreground: #1D1D1F;
-  --card: #FFFFFF;
-  --card-foreground: #1D1D1F;
-  --primary: #0071E3;
+  --background: #F5EFE7;
+  --foreground: #171717;
+  --card: #FAF6F0;
+  --card-foreground: #171717;
+  --primary: #F4511E;
+  --primary-deep: #C83C12;
   --primary-foreground: #FFFFFF;
-  --muted: #EFEFF4;
-  --muted-foreground: #6E6E73;
-  --border: rgba(0, 0, 0, 0.08);
-  --ring: #0071E3;
-  --surface-light: #FFFFFF;
-  --surface-light-hover: #F5F5F7;
-  --text-charcoal: #1D1D1F;
-  --text-muted: #6E6E73;
-  --border-light: rgba(0, 0, 0, 0.08);
+  --secondary: #EDE4D8;
+  --muted: #EDE4D8;
+  --muted-foreground: #625D57;
+  --border: #D6CCC0;
+  --border-soft: #E5DCD0;
+  --ring: #C83C12;
+  --surface-editorial: #EDE4D8;
+  --surface-light: #FAF6F0;
+  --surface-light-hover: #F2EBE0;
+  --text-charcoal: #171717;
+  --text-muted: #625D57;
+  --border-light: #D6CCC0;
 }
 
 html {
   scroll-behavior: smooth;
   scrollbar-width: thin;
-  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+  scrollbar-color: rgba(23, 23, 23, 0.22) transparent;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -92,7 +97,11 @@ html {
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
+  /* Subtle warm editorial paper grain — non-distracting */
+  background-image:
+    radial-gradient(rgba(23, 23, 23, 0.024) 0.5px, transparent 0.5px);
+  background-size: 14px 14px;
   color: var(--foreground);
   font-family: var(--font-sans);
   font-size: 100%;
@@ -103,26 +112,37 @@ body {
   margin: 0;
 }
 
-.section-shell { width: min(100% - 3rem, 74rem); margin-inline: auto; }
-.section-kicker { color: var(--muted-foreground); font: 600 .72rem/1.4 var(--font-sans); letter-spacing: .04em; text-transform: uppercase; }
+.section-shell {
+  width: min(100% - 3rem, 76rem);
+  margin-inline: auto;
+}
+
+.section-kicker {
+  color: var(--muted-foreground);
+  font: 600 0.72rem/1.4 var(--font-sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
 
 @media (max-width: 640px) {
-  .section-shell { width: min(100% - 1.5rem, 74rem); }
+  .section-shell {
+    width: min(100% - 1.75rem, 76rem);
+  }
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
-  font-weight: 600;
+  font-weight: 700;
   line-height: var(--leading-display);
   letter-spacing: var(--tracking-display);
   color: var(--foreground);
   font-optical-sizing: auto;
 }
 
-h1 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: var(--leading-tight); }
-h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); line-height: var(--leading-tight); }
-h3 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
-h4 { font-size: clamp(1rem, 1.6vw, 1.25rem); }
+h1 { font-size: clamp(2.85rem, 6.2vw, 5.2rem); line-height: var(--leading-tight); }
+h2 { font-size: clamp(1.9rem, 3.4vw, 2.75rem); line-height: 1.08; }
+h3 { font-size: clamp(1.18rem, 1.9vw, 1.55rem); line-height: 1.2; }
+h4 { font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.3; }
 
 code, kbd, samp, pre {
   font-family: var(--font-mono);
@@ -133,40 +153,39 @@ code, kbd, samp, pre {
   font-family: var(--font-mono);
 }
 
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-heading em,
+.font-editorial em,
+.font-heading .italic,
+.font-editorial .italic {
+  font-family: var(--font-playfair-italic), var(--font-serif);
+  font-style: italic;
+}
+
 /* ==========================================================================
-   Cupertino elevated surfaces — matte white cards & frosted glass chrome
+   Editorial Surfaces — crisp hairlines, warm ivory stock, no glassmorphism
    ========================================================================== */
 
 .material-heavy {
-  background: rgba(255, 255, 255, 0.82);
-  backdrop-filter: saturate(180%) blur(20px);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  border-radius: var(--radius-xl);
-}
-
-.material-medium {
-  background: #FFFFFF;
-  border: 1px solid rgba(0, 0, 0, 0.07);
-  border-radius: var(--radius-xl);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.035);
-}
-
-.material-light {
-  background: #FFFFFF;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: #FAF6F0;
+  border: 1px solid #D6CCC0;
   border-radius: var(--radius-lg);
 }
 
-@media (prefers-reduced-transparency: reduce) {
-  .material-heavy,
-  .material-medium,
-  .material-light {
-    background: #FFFFFF;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    border: 1px solid #D2D2D7;
-  }
+.material-medium {
+  background: #FAF6F0;
+  border: 1px solid #D6CCC0;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 0 rgba(23, 23, 23, 0.03);
+}
+
+.material-light {
+  background: #EDE4D8;
+  border: 1px solid #D6CCC0;
+  border-radius: var(--radius);
 }
 
 @media (prefers-contrast: more) {
@@ -174,45 +193,78 @@ code, kbd, samp, pre {
   .material-medium,
   .material-light {
     background: #FFFFFF;
-    border: 1px solid #1D1D1F;
+    border: 1px solid #171717;
   }
 }
 
-/* Kept as neutral aliases so existing classes never introduce dark neon glow */
+/* Refined editorial hover interactions (no neon glow) */
 .glow-teal {
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 10px 30px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 10px 30px rgba(23, 23, 23, 0.06);
 }
 
 .hover-glow-teal {
-  transition: box-shadow 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-              border-color 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-              transform 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition: border-color 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .hover-glow-teal:hover {
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05), 0 16px 36px rgba(0, 0, 0, 0.07);
-  border-color: rgba(0, 0, 0, 0.14);
+  border-color: #171717;
+  box-shadow: 0 12px 28px rgba(23, 23, 23, 0.07);
 }
 
-/* Calm hairline divider for section headers */
+/* Editorial hairline divider rule for section headers */
 .section-accent {
   display: flex;
+  flex-wrap: wrap;
   width: 100%;
   align-items: center;
-  gap: 1.25rem;
+  column-gap: 1rem;
+  row-gap: 0.25rem;
 }
 
 .section-accent .rule {
-  flex: 1;
-  min-width: 2rem;
+  flex: 1 1 2rem;
+  min-width: 1.5rem;
   height: 1px;
-  background: rgba(0, 0, 0, 0.08);
+  background: #D6CCC0;
 }
 
-/* Focus Visible — Accessible Apple Blue ring */
+@media (max-width: 639px) {
+  .section-accent .section-kicker {
+    flex-basis: 100%;
+  }
+}
+
+/* Accessible high-contrast burnt orange focus ring */
 .focus-visible-ring:focus-visible {
   outline: 2px solid var(--ring);
   outline-offset: 2px;
+}
+
+/* Editorial link underline reveal */
+.editorial-link {
+  position: relative;
+  text-decoration: none;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 1.5px;
+  width: 100%;
+  background-color: #F4511E;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
 }
 
 /* Motion Helpers */
@@ -220,9 +272,24 @@ code, kbd, samp, pre {
   will-change: transform, opacity;
 }
 
-.reduced-motion-off {
-  @media (prefers-reduced-motion: reduce) {
-    display: none !important;
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe {
+    will-change: auto;
+  }
+  .editorial-link::after {
+    transition: none;
+  }
+}
+
+/* Subtle editorial contour drift for hero graphic (opted in only when motion is allowed) */
+@keyframes contourDrift {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.hero-art-float {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: contourDrift 9s ease-in-out infinite;
   }
 }
 
@@ -242,25 +309,25 @@ code, kbd, samp, pre {
 }
 
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: #F5EFE7;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.18);
+  background: #C4B8A9;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(0, 0, 0, 0.32);
+  background: #9E9284;
 }
 
 ::selection {
-  background: rgba(0, 113, 227, 0.16);
-  color: #1D1D1F;
+  background: rgba(244, 81, 30, 0.2);
+  color: #171717;
 }
 
 /* ==========================================================================
-   Chatbot Launcher — Minimal Bot Wave Animation
+   Chatbot Launcher — Subtle Editorial Bot Wave Animation
    ========================================================================== */
 
 @keyframes botArmWave {
@@ -278,32 +345,32 @@ code, kbd, samp, pre {
 
 @keyframes botFloat {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-2.5px); }
+  50% { transform: translateY(-2px); }
 }
 
 .bot-wave-active .bot-arm {
   transform-origin: 18px 14px;
-  animation: botArmWave 3.6s ease-in-out infinite;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: botArmWave 3.8s ease-in-out infinite;
+  }
 }
 
 .bot-wave-active:hover .bot-arm {
-  animation-duration: 1.4s;
+  @media (prefers-reduced-motion: no-preference) {
+    animation-duration: 1.4s;
+  }
 }
 
 .bot-wave-active .bot-eye {
   transform-origin: center;
   transform-box: fill-box;
-  animation: botBlink 3.6s ease-in-out infinite;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: botBlink 3.8s ease-in-out infinite;
+  }
 }
 
 .bot-wave-active.bot-float {
-  animation: botFloat 2.4s ease-in-out infinite;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .bot-wave-active .bot-arm,
-  .bot-wave-active .bot-eye,
-  .bot-wave-active.bot-float {
-    animation: none;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: botFloat 2.8s ease-in-out infinite;
   }
 }

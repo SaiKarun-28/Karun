@@ -25,8 +25,8 @@ interface Project {
 const ALL_CATEGORIES = "All";
 const INITIAL_VISIBLE_COUNT = 3;
 
-const springConfig = { type: "spring", stiffness: 280, damping: 26, mass: 1 } as const;
-const springCard = { type: "spring", stiffness: 300, damping: 25, mass: 0.8 } as const;
+const springConfig = { type: "spring", stiffness: 280, damping: 28, mass: 1 } as const;
+const springCard = { type: "spring", stiffness: 300, damping: 26, mass: 0.8 } as const;
 const springQuick = { type: "spring", stiffness: 400, damping: 30, mass: 0.7 } as const;
 
 export function Projects() {
@@ -59,41 +59,23 @@ export function Projects() {
   const shown = visible.slice(0, visibleCount);
   const hasMore = visibleCount < visible.length;
 
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: { staggerChildren: 0.05 },
-    },
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 30, scale: 0.95 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      scale: 1,
-      transition: springCard,
-    },
-  };
-
-
   return (
-    <section className="scroll-mt-24 border-t border-border/40 px-4 py-20 sm:px-6 sm:py-28">
+    <section className="scroll-mt-24 border-t border-border bg-secondary/40 px-4 py-16 sm:px-6 sm:py-24">
       <div className="section-shell">
-        <div className="section-accent mb-10">
-          <h2 className="font-heading text-3xl font-bold tracking-[var(--tracking-display)] leading-[var(--leading-display)] text-foreground sm:text-4xl">
+        <div className="section-accent mb-4">
+          <span className="section-kicker shrink-0 text-[#C83C12]">05 / Archive</span>
+          <h2 className="shrink-0 font-heading text-[clamp(1.9rem,3.4vw,2.6rem)] font-bold tracking-[-0.025em] text-foreground">
             Projects
           </h2>
           <span className="rule" aria-hidden="true" />
         </div>
-        <p className="text-muted-foreground mb-2">
+        <p className="mb-8 max-w-2xl text-[15.5px] text-muted-foreground">
           Verified work with working repository links. Filter by category or open a
           project to see its details.
         </p>
 
         <div
-          className="flex flex-wrap gap-2 mb-10"
+          className="mb-10 flex flex-wrap gap-2"
           role="group"
           aria-label="Filter projects by category"
         >
@@ -114,16 +96,16 @@ export function Projects() {
                   setExpandedId(null);
                   setVisibleCount(INITIAL_VISIBLE_COUNT);
                 }}
-                whileHover={pressed ? undefined : { scale: 1.02, transition: springQuick }}
-                whileTap={{ scale: 0.97, transition: springQuick }}
-                className={`min-h-[40px] rounded-full px-4 py-1.5 text-[13px] font-medium transition-all focus-visible-ring ${
+                whileHover={pressed ? undefined : { y: -1, transition: springQuick }}
+                whileTap={{ scale: 0.98, transition: springQuick }}
+                className={`min-h-[40px] rounded-full px-4 py-1.5 text-[13px] font-medium transition-colors focus-visible-ring ${
                   pressed
-                    ? "bg-primary text-primary-foreground shadow-[0_2px_8px_rgba(0,113,227,0.22)]"
-                    : "border border-black/[0.08] bg-white text-muted-foreground hover:text-foreground hover:border-black/[0.16]"
+                    ? "bg-[#171717] text-[#FAF6F0]"
+                    : "border border-border bg-card text-muted-foreground hover:border-foreground hover:text-foreground"
                 }`}
               >
                 {category}{" "}
-                <span aria-hidden="true" className="opacity-70">
+                <span aria-hidden="true" className={pressed ? "text-[#F4511E]" : "opacity-65"}>
                   ({count})
                 </span>
               </m.button>
@@ -139,47 +121,56 @@ export function Projects() {
               <m.div
                 key={selectedCategory}
                 id="projects-grid"
-                className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3"
-                variants={containerVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, amount: 0.05 }}
+                className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.25 }}
               >
                 {shown.map((project, index) => {
                   const expanded = expandedId === project.id;
                   const detailId = `project-detail-${project.id}`;
                   const topics = project.topics ?? [];
                   return (
-                    <m.div key={project.id} variants={itemVariants} custom={index}>
-                      <Card padded elevated material="medium" className="rounded-2xl hover-glow-teal">
+                    <m.div
+                      key={project.id}
+                      initial={{ opacity: 0, y: 14 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ ...springCard, delay: Math.min(index, 5) * 0.04 }}
+                    >
+                      <Card padded elevated material="editorial" className="group rounded-lg hover-glow-teal">
+                        <div className="mb-3 flex items-center justify-between gap-2">
+                          <span className="font-mono text-[11px] font-medium text-[#C83C12]">
+                            {String(index + 1).padStart(2, "0")}
+                          </span>
+                          {project.featured && (
+                            <span className="inline-flex items-center gap-1.5 rounded-sm border border-[#F4511E]/35 bg-[#F4511E]/10 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-[0.06em] text-[#C83C12]">
+                              <span className="h-1.5 w-1.5 rounded-full bg-[#F4511E]" aria-hidden="true" />
+                              Featured
+                            </span>
+                          )}
+                        </div>
                         <CardHeader
                           title={project.name}
                           description={project.primaryLanguage || project.category}
                         />
                         <CardContent>
-                          {project.featured && (
-                            <span className="inline-flex w-fit self-start items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary mb-1">
-                              <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
-                              Featured
-                            </span>
-                          )}
                           {project.description && (
-                            <p className="text-sm text-muted-foreground mb-4 line-clamp-3">
+                            <p className="mb-3 text-sm leading-relaxed text-muted-foreground line-clamp-3">
                               {project.description}
                             </p>
                           )}
                           {topics.length > 0 && (
-                            <div className="flex flex-wrap gap-1.5 mb-2">
+                            <div className="mb-2 flex flex-wrap gap-1.5">
                               {topics.slice(0, 5).map((topic) => (
                                 <span
                                   key={topic}
-                                  className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground"
+                                  className="rounded-sm border border-border bg-secondary/70 px-2 py-0.5 text-[11.5px] text-foreground/85"
                                 >
                                   {topic}
                                 </span>
                               ))}
                               {topics.length > 5 && (
-                                <span className="rounded-full bg-[#F5F5F7] px-2.5 py-0.5 text-[12px] text-muted-foreground">
+                                <span className="rounded-sm border border-border bg-secondary/70 px-2 py-0.5 text-[11.5px] text-muted-foreground">
                                   +{topics.length - 5} more
                                 </span>
                               )}
@@ -192,29 +183,31 @@ export function Projects() {
                                 id={detailId}
                                 role="region"
                                 aria-label={`Details for ${project.name}`}
-                                initial={{ opacity: 0, height: 0, y: -10 }}
-                                animate={{ opacity: 1, height: "auto", y: 0 }}
-                                exit={{ opacity: 0, height: 0, y: -10 }}
+                                initial={{ opacity: 0, height: 0 }}
+                                animate={{ opacity: 1, height: "auto" }}
+                                exit={{ opacity: 0, height: 0 }}
                                 transition={springCard}
-                                className="mb-3 rounded-xl border border-black/[0.06] bg-[#F5F5F7] p-4 text-sm text-muted-foreground space-y-2"
+                                className="mb-3 space-y-2.5 overflow-hidden rounded-md border border-border bg-secondary/60 p-4 text-sm text-muted-foreground"
                               >
-                                <p>{project.readmeSummary || project.description || "No further details available."}</p>
-                                <dl className="space-y-1 text-xs">
+                                <p className="leading-relaxed">
+                                  {project.readmeSummary || project.description || "No further details available."}
+                                </p>
+                                <dl className="space-y-1.5 border-t border-border pt-2.5 text-xs">
                                   {project.category && (
                                     <div className="flex gap-2">
-                                      <dt className="font-medium text-foreground">Category</dt>
+                                      <dt className="font-semibold text-foreground">Category</dt>
                                       <dd>{project.category}</dd>
                                     </div>
                                   )}
                                   {project.primaryLanguage && (
                                     <div className="flex gap-2">
-                                      <dt className="font-medium text-foreground">Primary language</dt>
+                                      <dt className="font-semibold text-foreground">Primary language</dt>
                                       <dd>{project.primaryLanguage}</dd>
                                     </div>
                                   )}
                                   {project.lastUpdatedAt && (
                                     <div className="flex gap-2">
-                                      <dt className="font-medium text-foreground">Last updated</dt>
+                                      <dt className="font-semibold text-foreground">Last updated</dt>
                                       <dd>{project.lastUpdatedAt}</dd>
                                     </div>
                                   )}
@@ -224,7 +217,7 @@ export function Projects() {
                                     href={project.demoUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+                                    className="editorial-link inline-flex items-center gap-1 text-sm font-semibold text-[#C83C12]"
                                   >
                                     View live demo <span aria-hidden="true">&rarr;</span>
                                   </Link>
@@ -234,13 +227,13 @@ export function Projects() {
                           </AnimatePresence>
                         </CardContent>
                         <CardFooter>
-                          <div className="flex flex-wrap items-center gap-4">
+                          <div className="flex w-full flex-wrap items-center justify-between gap-3">
                             <button
                               type="button"
                               aria-expanded={expanded}
                               aria-controls={detailId}
                               onClick={() => setExpandedId(expanded ? null : project.id)}
-                              className="inline-flex min-h-[44px] items-center gap-1 text-sm font-medium text-primary hover:underline"
+                              className="inline-flex min-h-[40px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.06em] text-foreground transition-colors hover:text-[#C83C12] focus-visible-ring rounded-sm"
                             >
                               {expanded ? "Hide details" : "Details"}
                               <span aria-hidden="true">{expanded ? "▲" : "▼"}</span>
@@ -250,7 +243,7 @@ export function Projects() {
                                 href={project.url}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex min-h-[44px] items-center gap-1 text-sm font-medium text-primary hover:underline"
+                                className="inline-flex min-h-[40px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#C83C12] hover:underline focus-visible-ring rounded-sm"
                               >
                                 View on GitHub <span aria-hidden="true">&rarr;</span>
                               </Link>
@@ -265,10 +258,10 @@ export function Projects() {
             </AnimatePresence>
             {visible.length > INITIAL_VISIBLE_COUNT && (
               <m.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ ...springConfig, delay: 0.2 }}
-                className="mt-8 flex justify-center"
+                transition={{ ...springConfig, delay: 0.15 }}
+                className="mt-10 flex justify-center"
               >
                 <button
                   type="button"
@@ -276,7 +269,7 @@ export function Projects() {
                   aria-expanded={!hasMore}
                   aria-controls="projects-grid"
                   onClick={() => setVisibleCount(visible.length)}
-                  className="min-h-[44px] rounded-full border border-black/[0.1] bg-white px-6 py-2 text-sm font-medium text-foreground shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-all hover:bg-[#F5F5F7] hover:border-black/[0.18] disabled:cursor-default disabled:opacity-50 focus-visible-ring"
+                  className="min-h-[44px] rounded-full border border-foreground/30 bg-card px-7 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-foreground hover:bg-secondary disabled:cursor-default disabled:opacity-50 focus-visible-ring"
                 >
                   {hasMore
                     ? `Load more (${visible.length - visibleCount} more)`
